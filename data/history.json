@@ -461,5 +461,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261129-1328-video",
+  "local_date": "2026-11-29",
+  "created_at": "2026-11-29T12:28:48+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "tales_piramide",
+  "title": "Tales midió la Gran Pirámide sin subirse",
+  "caption": "Tales midió la Gran Pirámide con una sombra y un bastón 📐 #dibujotecnico #geometria #tales #curiosidades #PAU",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7713568311375562775",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
