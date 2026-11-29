@@ -155,28 +155,55 @@ export const Etiqueta: React.FC<{
 
 export type Frase = { desde: number; hasta: number; texto: string; destacar?: string[] };
 
-/** Subtítulos arriba, palabra a palabra. */
+/** Subtítulos arriba: una sola línea corta; la palabra que se dice va resaltada con un recuadro. */
+const MAX_CHARS = 20;
+const trozos = (palabras: string[]) => {
+  const out: number[][] = [];
+  let cur: number[] = [], len = 0;
+  palabras.forEach((p, i) => {
+    if (cur.length && len + 1 + p.length > MAX_CHARS) { out.push(cur); cur = []; len = 0; }
+    cur.push(i); len += (len ? 1 : 0) + p.length;
+  });
+  if (cur.length) out.push(cur);
+  // evita una palabra suelta al final: la junta con la línea anterior
+  if (out.length > 1 && out[out.length - 1].length === 1) out[out.length - 2].push(...out.pop()!);
+  return out;
+};
+
 export const Subtitulos: React.FC<{ frases: Frase[] }> = ({ frases }) => {
   const t = useT();
   const f = frases.find((x) => t >= x.desde && t < x.hasta);
   if (!f) return null;
   const palabras = f.texto.split(" ");
-  const dur = f.hasta - f.desde - 0.35;
-  const entrada = interpolate(t, [f.desde, f.desde + 0.18], [0, 1], { extrapolateRight: "clamp" });
+  const dur = f.hasta - f.desde - 0.3;
+  // tiempo de cada palabra proporcional a su longitud (con la voz real vendrá de ElevenLabs)
+  const pesos = palabras.map((p) => p.length + 2);
+  const total = pesos.reduce((a, b) => a + b, 0);
+  const inicio: number[] = [];
+  let acc = 0;
+  pesos.forEach((w) => { inicio.push(f.desde + (acc / total) * dur); acc += w; });
+  const fin = (i: number) => (i + 1 < palabras.length ? inicio[i + 1] : f.desde + dur);
+  let actual = palabras.findIndex((_, i) => t >= inicio[i] && t < fin(i));
+  if (actual < 0) actual = palabras.length - 1;
+  const grupo = trozos(palabras).find((g) => g.includes(actual))!;
+  const tg = inicio[grupo[0]];
+  const entrada = interpolate(t, [tg, tg + 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <div style={{ position: "absolute", top: 250, left: 70, right: 70, textAlign: "center", transform: `translateY(${(1 - entrada) * 30}px)`, opacity: entrada }}>
-      {palabras.map((p, i) => {
-        const tw = f.desde + (i / palabras.length) * dur;
-        const dicha = t >= tw;
-        const actual = dicha && t < f.desde + ((i + 1) / palabras.length) * dur;
+    <div style={{ position: "absolute", top: 300, left: 40, right: 40, display: "flex", justifyContent: "center", whiteSpace: "nowrap",
+      transform: `scale(${0.92 + 0.08 * entrada})`, opacity: entrada }}>
+      {grupo.map((i) => {
+        const p = palabras[i];
+        const es = i === actual;
         const clave = (f.destacar || []).some((d) => p.toLowerCase().includes(d.toLowerCase()));
         return (
           <span key={i} style={{
-            display: "inline-block", margin: "0 10px", fontFamily: "Subtitulo", fontSize: 74, lineHeight: 1.18,
-            color: clave && dicha ? "#ffd43b" : "white", opacity: dicha ? 1 : 0.55,
-            transform: `scale(${actual ? 1.12 : 1})`,
-            WebkitTextStroke: "14px #1d1a22", paintOrder: "stroke fill",
-            textShadow: "0 8px 0 rgba(0,0,0,0.35)",
+            display: "inline-block", margin: "0 5px", padding: "4px 14px", borderRadius: 16,
+            fontFamily: "Subtitulo", fontSize: 60, lineHeight: 1.1,
+            background: es ? "#ffd43b" : "transparent",
+            color: es ? "#1d1a22" : clave ? "#ffd43b" : "white",
+            transform: `scale(${es ? 1.08 : 1}) rotate(${es ? -2 : 0}deg)`,
+            WebkitTextStroke: es ? "0px" : "10px #1d1a22", paintOrder: "stroke fill",
+            boxShadow: es ? "6px 6px 0 #1d1a22" : "none",
           }}>{p}</span>
         );
       })}
