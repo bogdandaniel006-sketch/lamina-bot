@@ -476,5 +476,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261129-1334-video",
+  "local_date": "2026-11-29",
+  "created_at": "2026-11-29T12:34:11+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "torre_eiffel",
+  "title": "La Torre Eiffel crece en verano",
+  "caption": "La Torre Eiffel no mide siempre lo mismo 🗼☀️ #dibujotecnico #ingenieria #curiosidades #torreeiffel #PAU",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7713570384678995990",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
