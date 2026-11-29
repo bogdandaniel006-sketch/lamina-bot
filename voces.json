@@ -1,0 +1,50 @@
+[
+  {
+    "n": 1,
+    "nombre": "Luca - Surprising Facts",
+    "voice_id": "tPj27q4aRdkqwcZ2tKGY",
+    "acento": "peninsular",
+    "edad": "middle_aged",
+    "descripcion": "Luca is an expressive male voice for surprising facts, fascinating discoveries and social media storytelling. Clear diction, dramatic emphasis and a sense of suspense bring unexpected stories to life,"
+  },
+  {
+    "n": 2,
+    "nombre": "Daniel - Natural & Versatile",
+    "voice_id": "cYUwsivXsYhRnPTjXRI4",
+    "acento": "peninsular",
+    "edad": "middle-aged",
+    "descripcion": "A warm, natural and versatile male voice with clear diction and a relaxed, conversational delivery. Suitable for narration, everyday content, explainers and general storytelling. Authentic, approachab"
+  },
+  {
+    "n": 3,
+    "nombre": "Salva - The Spanish Narrator",
+    "voice_id": "hyKxCTlAqtnW188CgltM",
+    "acento": "peninsular",
+    "edad": "middle_aged",
+    "descripcion": "A deep, evocative and warm Spanish voice with a natural sense of authority and trust. Perfect for narrations and ads."
+  },
+  {
+    "n": 4,
+    "nombre": "Ciro - Deep, Cheerful and Warm",
+    "voice_id": "ZmOvXLYy49UISWCUznMW",
+    "acento": "peninsular",
+    "edad": "middle_aged",
+    "descripcion": "A warm and approachable voice crafted for your AI agent. Professionally trained to sound fluent, friendly, and ready to connect with users in every conversation."
+  },
+  {
+    "n": 5,
+    "nombre": "Pepe López - Castilian Spanish",
+    "voice_id": "zwSWYVxFlUKxjj6xOUAx",
+    "acento": "peninsular",
+    "edad": "middle_aged",
+    "descripcion": "Warm and Friendly Voice for E-learning, Corporate and Audioguide Use."
+  },
+  {
+    "n": 6,
+    "nombre": "Rodrigo - Spanish Commercial",
+    "voice_id": "HfvB83WfJmz9muzlBPPN",
+    "acento": "peninsular",
+    "edad": "young",
+    "descripcion": "Warm and confident Peninsular Spanish male voice. Natural, engaging and persuasive, with a modern commercial tone. Ideal for advertising, branded content, product videos, social media and corporate ca"
+  }
+]
