@@ -1,25 +1,7 @@
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, Easing, useCurrentFrame } from "remotion";
-import { Etiqueta, Frase, Personaje, Subtitulos, fuentes, s2f, tramos, useT, usePop, FPS, Reloj, mapa } from "./lib";
-import voz from "../public/voz/tales_piramide.tiempos.json";
-
-// ---------- Guion (tiempos provisionales; con ElevenLabs saldrán de la voz) ----------
-export const FRASES: Frase[] = [
-  { desde: 0.0, hasta: 4.2, texto: "¿Sabías que hace más de 2.500 años alguien midió la Gran Pirámide sin subirse a ella?", destacar: ["Pirámide"] },
-  { desde: 4.2, hasta: 8.4, texto: "Fue Tales de Mileto, un sabio griego que viajó hasta Egipto.", destacar: ["Tales", "Mileto"] },
-  { desde: 8.4, hasta: 12.0, texto: "Según cuentan, quiso saber cuánto medía la pirámide.", destacar: ["medía"] },
-  { desde: 12.0, hasta: 15.5, texto: "Clavó su bastón en la arena y se puso a esperar.", destacar: ["bastón"] },
-  { desde: 15.5, hasta: 20.5, texto: "Esperó al momento exacto en que la sombra del bastón medía igual que el bastón.", destacar: ["sombra", "igual"] },
-  { desde: 20.5, hasta: 25.0, texto: "Justo entonces, la sombra de la pirámide también medía igual que su altura.", destacar: ["también", "altura"] },
-  { desde: 25.0, hasta: 29.5, texto: "Midió la sombra desde el centro de la base… ¡y ya tenía la altura!", destacar: ["altura"] },
-  { desde: 29.5, hasta: 34.0, texto: "Son triángulos semejantes: la idea del teorema de Tales.", destacar: ["semejantes", "Tales"] },
-];
-// Tiempos de diseño de cada frase → tiempos reales de la voz de Luca
-const D = [0, 4.2, 8.4, 12.0, 15.5, 20.5, 25.0, 29.5, 34.0];
-const R = [0, ...voz.frases.slice(1).map((f) => f.desde - 0.15), voz.frases[voz.frases.length - 1].hasta + 0.5];
-export const { aDiseno, aReal } = mapa(D, R);
-export const DURACION = aReal(37.5);
-const DESTACAR = FRASES.flatMap((f) => f.destacar || []);
+import { interpolate, Easing } from "remotion";
+import { Etiqueta, Personaje, tramos, useT, usePop } from "../lib";
+import { DefVideo } from "../marco";
 
 // ---------- Mundo ----------
 const G = 1400; // línea del suelo
@@ -301,72 +283,28 @@ const Rotulos: React.FC = () => {
   );
 };
 
-const Cierre: React.FC = () => {
-  const t = useT();
-  const d = 34.0;
-  if (t < d) return null;
-  const p = interpolate(t, [d, d + 0.45], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const p2 = interpolate(t, [d + 0.4, d + 0.9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) });
-  return (
-    <AbsoluteFill style={{ background: "#5b3cc4", transform: `translateY(${(1 - p) * 1920}px)`, justifyContent: "center", alignItems: "center", flexDirection: "column" }}>
-      <div style={{ fontFamily: "Rotulo", fontSize: 76, color: "white", textAlign: "center", padding: "0 80px", lineHeight: 1.15 }}>¿Practicas Dibujo Técnico para la PAU?</div>
-      <div style={{ marginTop: 60, transform: `scale(${p2})`, background: "#ffd43b", border: "8px solid #2b2233", borderRadius: 36, padding: "26px 54px", fontFamily: "Rotulo", fontSize: 96, color: "#2b2233", boxShadow: "14px 14px 0 #2b2233" }}>danidemiguel.com</div>
-      <div style={{ marginTop: 44, fontFamily: "Sans800", fontSize: 46, color: "#e5dbff" }}>Láminas y ejercicios gratis</div>
-    </AbsoluteFill>
-  );
-};
+const TodoElMundo: React.FC = () => (<><Mundo /><Rotulos /></>);
 
-const Sonidos: React.FC = () => {
-  const ev: [number, string, number?][] = [
+export const tales_piramide: DefVideo = {
+  id: "tales_piramide",
+  // inicio (de diseño) de cada frase del guion de voz + final
+  D: [0, 4.2, 8.4, 12.0, 15.5, 20.5, 25.0, 29.5, 34.0],
+  destacar: ["Pirámide", "Tales", "Mileto", "medía", "bastón", "sombra", "igual", "también", "altura", "semejantes"],
+  fondo: (t) => {
+    const a = interpolate(t, [15.8, 19.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    return `linear-gradient(rgb(${120 + 60 * a},${190 - 30 * a},${235 - 60 * a}), #fde2b5 70%)`;
+  },
+  camara,
+  Mundo: TodoElMundo,
+  defs: (
+    <linearGradient id="arena" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#f6d08c" /><stop offset="1" stopColor="#e2a85c" />
+    </linearGradient>
+  ),
+  sonidos: [
     [0, "whoosh"], [1.0, "pop"], [2.4, "pop"], [4.2, "whoosh"], [5.6, "pop"], [8.4, "whoosh", 0.6], [9.0, "pop"], [10.4, "pop"],
     [12.6, "golpe"], [12.9, "pop"], [16.2, "whoosh", 0.5], [17.4, "pop"], [17.9, "pop"], [19.4, "ding"], [20.5, "whoosh"],
-    [22.0, "pop"], [22.6, "pop"], [23.4, "ding"], [25.4, "pop"], [28.3, "ding"], [29.5, "whoosh"], [30.6, "pop"], [32.0, "ding"], [34.0, "whoosh"], [34.5, "pop"],
-  ];
-  const pasos: number[] = [];
-  for (let s = 4.5; s < 7.2; s += 0.35) pasos.push(s);
-  for (let s = 9.0; s < 9.6; s += 0.35) pasos.push(s);
-  for (let s = 25.1; s < 28.0; s += 0.35) pasos.push(s);
-  return (
-    <>
-      <Audio src={staticFile("sfx/musica.wav")} volume={0.16} />
-      <Audio src={staticFile("voz/tales_piramide.mp3")} volume={1} />
-      {ev.map(([s, n, v], i) => (
-        <Sequence key={i} from={s2f(aReal(s))} durationInFrames={s2f(1.5)}><Audio src={staticFile(`sfx/${n}.wav`)} volume={(v ?? 0.9) * 0.6} /></Sequence>
-      ))}
-      {pasos.map((s, i) => (
-        <Sequence key={`p${i}`} from={s2f(aReal(s))} durationInFrames={s2f(0.2)}><Audio src={staticFile("sfx/paso.wav")} volume={0.4} /></Sequence>
-      ))}
-    </>
-  );
-};
-
-export const TalesPiramide: React.FC = () => {
-  const frame = useCurrentFrame();
-  const t = aDiseno(frame / FPS);
-  const c = camara(t);
-  const atardecer = interpolate(t, [15.8, 19.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const cielo1 = atardecer ? `rgb(${120 + 60 * atardecer},${190 - 30 * atardecer},${235 - 60 * atardecer})` : "rgb(120,190,235)";
-  const tr = `translate(540px,960px) scale(${c.s}) translate(${-c.x}px,${-c.y}px)`;
-  return (
-    <Reloj.Provider value={aDiseno}>
-    <AbsoluteFill style={{ background: `linear-gradient(${cielo1}, #fde2b5 70%)` }}>
-      <style>{fuentes}</style>
-      <svg width={1080} height={1920} style={{ position: "absolute" }}>
-        <defs>
-          <linearGradient id="arena" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#f6d08c" /><stop offset="1" stopColor="#e2a85c" />
-          </linearGradient>
-        </defs>
-        <g style={{ transform: tr }}>
-          <Mundo />
-          <Rotulos />
-        </g>
-      </svg>
-      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 700, background: "linear-gradient(rgba(20,10,30,0.35), rgba(20,10,30,0))" }} />
-      <Subtitulos frases={voz.frases} destacar={DESTACAR} />
-      <Cierre />
-      <Sonidos />
-    </AbsoluteFill>
-    </Reloj.Provider>
-  );
+    [22.0, "pop"], [22.6, "pop"], [23.4, "ding"], [25.4, "pop"], [28.3, "ding"], [29.5, "whoosh"], [30.6, "pop"], [32.0, "ding"],
+  ],
+  pasos: [[4.5, 7.2], [9.0, 9.6], [25.1, 28.0]],
 };

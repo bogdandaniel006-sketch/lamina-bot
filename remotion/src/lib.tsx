@@ -46,7 +46,7 @@ const TINTA = "#2b2233";
 
 /** Personaje ilustrado. Origen en los pies. */
 export const Personaje: React.FC<{
-  x: number; y: number; tipo: "tales" | "egipcio"; mira?: 1 | -1; andando?: boolean;
+  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina"; mira?: 1 | -1; andando?: boolean;
   brazo?: "abajo" | "señalar" | "arriba" | "baston"; boca?: "cerrada" | "hablando" | "sonrisa" | "o";
   escala?: number; aparece?: number;
 }> = ({ x, y, tipo, mira = 1, andando = false, brazo = "abajo", boca = "cerrada", escala = 1, aparece }) => {
@@ -59,9 +59,14 @@ export const Personaje: React.FC<{
   const hablando = boca === "hablando" ? 0.4 + Math.abs(Math.sin(t * 14)) * 0.8 : 0;
   const pop = aparece !== undefined ? spring({ frame: frame - s2f(aparece), fps: FPS, config: { damping: 12 } }) : 1;
 
-  const piel = tipo === "tales" ? "#eeb98f" : "#b97a4b";
-  const sombraPiel = tipo === "tales" ? "#d89b70" : "#9a6038";
+  const PIEL: Record<string, [string, string]> = {
+    tales: ["#eeb98f", "#d89b70"], egipcio: ["#b97a4b", "#9a6038"], ingeniero: ["#f1c6a0", "#d9a37c"],
+    obrero: ["#d79d6e", "#b97f52"], nina: ["#8d5a3b", "#6f4329"],
+  };
+  const [piel, sombraPiel] = PIEL[tipo];
   const ropa = tipo === "tales" ? "#f4f1ea" : "#fbf7ee";
+  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel };
+  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel };
 
   const anguloDelantero =
     brazo === "señalar" ? -100 : brazo === "arriba" ? -155 : brazo === "baston" ? -25 : -swing * 0.8 + 6;
@@ -69,7 +74,7 @@ export const Personaje: React.FC<{
 
   const Brazo = ({ ang, delante }: { ang: number; delante: boolean }) => (
     <g transform={`translate(${delante ? 22 : -18},-168) rotate(${ang})`}>
-      <path d="M-11,0 Q-14,40 -9,72 L9,72 Q14,40 11,0 Z" fill={tipo === "tales" ? ropa : piel} stroke={TINTA} strokeWidth={4} />
+      <path d="M-11,0 Q-14,40 -9,72 L9,72 Q14,40 11,0 Z" fill={MANGA[tipo]} stroke={TINTA} strokeWidth={4} />
       <circle cx={0} cy={80} r={12} fill={piel} stroke={TINTA} strokeWidth={4} />
     </g>
   );
@@ -79,28 +84,53 @@ export const Personaje: React.FC<{
       <ellipse cx={0} cy={4 - bob} rx={48} ry={9} fill="rgba(60,30,10,0.25)" />
       {/* piernas */}
       <g transform={`translate(-10,-62) rotate(${swing})`}>
-        <rect x={-8} y={0} width={16} height={58} rx={7} fill={piel} stroke={TINTA} strokeWidth={4} />
+        <rect x={-8} y={0} width={16} height={58} rx={7} fill={PIERNA[tipo]} stroke={TINTA} strokeWidth={4} />
         <path d="M-10,52 h28 a6,6 0 0 1 0,12 h-28 z" fill="#7a4a2a" stroke={TINTA} strokeWidth={4} />
       </g>
       <g transform={`translate(10,-62) rotate(${-swing})`}>
-        <rect x={-8} y={0} width={16} height={58} rx={7} fill={piel} stroke={TINTA} strokeWidth={4} />
+        <rect x={-8} y={0} width={16} height={58} rx={7} fill={PIERNA[tipo]} stroke={TINTA} strokeWidth={4} />
         <path d="M-10,52 h28 a6,6 0 0 1 0,12 h-28 z" fill="#7a4a2a" stroke={TINTA} strokeWidth={4} />
       </g>
       <Brazo ang={anguloTrasero} delante={false} />
       {/* cuerpo */}
-      {tipo === "tales" ? (
+      {tipo === "tales" && (
         <g>
           <path d="M-36,-178 Q-46,-110 -52,-48 Q0,-38 52,-48 Q46,-110 36,-178 Q0,-192 -36,-178 Z" fill={ropa} stroke={TINTA} strokeWidth={4} />
           <path d="M-30,-176 Q8,-120 44,-60" fill="none" stroke="#3b6fd8" strokeWidth={16} strokeLinecap="round" />
           <path d="M-20,-120 Q-24,-80 -30,-52 M10,-110 Q8,-80 12,-50" fill="none" stroke="#d8d2c4" strokeWidth={3} />
         </g>
-      ) : (
+      )}
+      {tipo === "egipcio" && (
         <g>
           <path d="M-30,-178 Q-34,-130 -30,-100 L30,-100 Q34,-130 30,-178 Q0,-188 -30,-178 Z" fill={piel} stroke={TINTA} strokeWidth={4} />
           <path d="M-30,-104 L-42,-50 Q0,-42 42,-50 L30,-104 Z" fill={ropa} stroke={TINTA} strokeWidth={4} />
           <path d="M-8,-102 L0,-52 L8,-102" fill="#e9d9b0" stroke={TINTA} strokeWidth={3} />
           <path d="M-30,-176 Q0,-150 30,-176" fill="none" stroke="#e7b424" strokeWidth={13} />
           <path d="M-30,-176 Q0,-150 30,-176" fill="none" stroke="#2e7dd1" strokeWidth={4} strokeDasharray="6 8" />
+        </g>
+      )}
+      {tipo === "ingeniero" && (
+        <g>
+          <path d="M-34,-178 Q-38,-120 -36,-56 L36,-56 Q38,-120 34,-178 Q0,-190 -34,-178 Z" fill="#34384f" stroke={TINTA} strokeWidth={4} />
+          <path d="M-12,-180 L0,-130 L12,-180 Z" fill="white" stroke={TINTA} strokeWidth={3} />
+          <path d="M-4,-170 L4,-170 L6,-136 L0,-128 L-6,-136 Z" fill="#c92a2a" stroke={TINTA} strokeWidth={2} />
+          <circle cx={0} cy={-110} r={3} fill="#e9ecef" /><circle cx={0} cy={-88} r={3} fill="#e9ecef" />
+          <path d="M-36,-60 L36,-60 L34,-52 L-34,-52 Z" fill="#2b2e40" />
+        </g>
+      )}
+      {tipo === "obrero" && (
+        <g>
+          <path d="M-34,-178 Q-38,-120 -34,-56 L34,-56 Q38,-120 34,-178 Q0,-190 -34,-178 Z" fill="#3d6fb6" stroke={TINTA} strokeWidth={4} />
+          <path d="M-24,-176 L-20,-120 M24,-176 L20,-120" stroke="#6b5a46" strokeWidth={9} />
+          <path d="M-26,-124 L26,-124 L32,-56 L-32,-56 Z" fill="#6b5a46" stroke={TINTA} strokeWidth={4} />
+          <rect x={-12} y={-112} width={24} height={16} rx={3} fill="#8a7458" stroke={TINTA} strokeWidth={2} />
+        </g>
+      )}
+      {tipo === "nina" && (
+        <g>
+          <path d="M-26,-178 Q-30,-140 -50,-56 Q0,-46 50,-56 Q30,-140 26,-178 Q0,-188 -26,-178 Z" fill="#e8384f" stroke={TINTA} strokeWidth={4} />
+          <path d="M-20,-180 Q0,-160 20,-180" fill="white" stroke={TINTA} strokeWidth={3} />
+          <path d="M-40,-80 Q0,-72 40,-80" fill="none" stroke="#ffd43b" strokeWidth={6} />
         </g>
       )}
       {/* cabeza */}
@@ -118,6 +148,28 @@ export const Personaje: React.FC<{
         )}
         {tipo === "egipcio" && (
           <path d="M-38,-14 Q-36,-46 0,-46 Q36,-46 38,-14 Q20,-30 0,-28 Q-20,-30 -38,-14 Z" fill="#1d1a22" />
+        )}
+        {tipo === "ingeniero" && (
+          <>
+            <path d="M-2,4 Q10,-2 26,4 Q30,12 22,10 Q12,6 10,8 Q4,12 -2,4 Z" fill="#5a3a22" stroke={TINTA} strokeWidth={2} />
+            <path d="M-48,-30 L48,-30 Q46,-24 0,-22 Q-46,-24 -48,-30 Z" fill="#1d1a22" />
+            <path d="M-30,-30 Q-32,-74 0,-74 Q32,-74 30,-30 Z" fill="#1d1a22" stroke={TINTA} strokeWidth={3} />
+            <rect x={-30} y={-40} width={60} height={8} fill="#7a4a2a" />
+          </>
+        )}
+        {tipo === "obrero" && (
+          <>
+            <path d="M-38,-18 Q-38,-50 0,-50 Q36,-50 40,-24 L62,-20 Q60,-14 38,-16 Z" fill="#6b4a2a" stroke={TINTA} strokeWidth={4} />
+            <path d="M-36,-6 Q-38,10 -30,18" fill="none" stroke="#3b2a1a" strokeWidth={6} />
+          </>
+        )}
+        {tipo === "nina" && (
+          <>
+            <path d="M-38,-6 Q-40,-46 0,-46 Q38,-46 38,-10 Q20,-30 -6,-26 Q-26,-24 -38,-6 Z" fill="#2a1a12" />
+            <circle cx={-44} cy={-2} r={16} fill="#2a1a12" stroke={TINTA} strokeWidth={3} />
+            <circle cx={42} cy={-26} r={15} fill="#2a1a12" stroke={TINTA} strokeWidth={3} />
+            <circle cx={-34} cy={-12} r={6} fill="#e8384f" /><circle cx={32} cy={-34} r={6} fill="#e8384f" />
+          </>
         )}
         {/* ojos */}
         <ellipse cx={-6} cy={-10} rx={5} ry={7 * parpadeo} fill={TINTA} />
