@@ -32,13 +32,31 @@ export const tiemposVideo = (def: DefVideo, voz: Voz) => {
 const Cierre: React.FC<{ d: number }> = ({ d }) => {
   const t = useT();
   if (t < d) return null;
-  const p = interpolate(t, [d, d + 0.45], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const p2 = interpolate(t, [d + 0.4, d + 0.9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) });
+  const e = t - d;
+  const p = interpolate(e, [0, 0.45], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const p2 = interpolate(e, [0.4, 0.9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) });
+  const latido = 1 + 0.04 * Math.sin(e * 6);
+  const brillo = ((e * 0.8) % 1.4) - 0.2; // barrido de brillo sobre la URL
+  const ICONOS = [
+    <path d="M10,90 L10,10 L90,90 Z M28,72 L28,52 L48,72 Z" fill="white" fillRule="evenodd" />,
+    <g><rect x={40} y={5} width={20} height={70} fill="white" /><path d="M40,75 L50,95 L60,75 Z" fill="white" /></g>,
+    <g><rect x={5} y={35} width={90} height={30} fill="white" />{[15, 30, 45, 60, 75].map((x) => <rect key={x} x={x} y={35} width={4} height={12} fill="#5b3cc4" />)}</g>,
+    <g fill="none" stroke="white" strokeWidth={8}><path d="M50,10 L20,90 M50,10 L80,90" /><circle cx={50} cy={12} r={8} fill="white" /></g>,
+  ];
   return (
-    <AbsoluteFill style={{ background: "#5b3cc4", transform: `translateY(${(1 - p) * 1920}px)`, justifyContent: "center", alignItems: "center", flexDirection: "column" }}>
-      <div style={{ fontFamily: "Rotulo", fontSize: 76, color: "white", textAlign: "center", padding: "0 80px", lineHeight: 1.15 }}>¿Practicas Dibujo Técnico para la PAU?</div>
-      <div style={{ marginTop: 60, transform: `scale(${p2})`, background: "#ffd43b", border: "8px solid #2b2233", borderRadius: 36, padding: "26px 54px", fontFamily: "Rotulo", fontSize: 96, color: "#2b2233", boxShadow: "14px 14px 0 #2b2233" }}>danidemiguel.com</div>
-      <div style={{ marginTop: 44, fontFamily: "Sans800", fontSize: 46, color: "#e5dbff" }}>Láminas y ejercicios gratis</div>
+    <AbsoluteFill style={{ background: "#5b3cc4", transform: `translateY(${(1 - p) * 1920}px)`, justifyContent: "center", alignItems: "center", flexDirection: "column", overflow: "hidden" }}>
+      {Array.from({ length: 8 }, (_, i) => (
+        <svg key={i} width={110} height={110} viewBox="0 0 100 100" style={{ position: "absolute", left: 80 + (i % 4) * 250, top: (((i * 410 + e * 160) % 2200) - 200), opacity: 0.22, transform: `rotate(${Math.sin(e * 2 + i) * 20}deg)` }}>{ICONOS[i % 4]}</svg>
+      ))}
+      <div style={{ fontFamily: "Rotulo", fontSize: 76, color: "white", textAlign: "center", padding: "0 80px", lineHeight: 1.15, transform: `translateY(${Math.sin(e * 3) * 6}px)` }}>¿Practicas Dibujo Técnico para la PAU?</div>
+      <div style={{ position: "relative", overflow: "hidden", marginTop: 60, transform: `scale(${p2 * latido})`, background: "#ffd43b", border: "8px solid #2b2233", borderRadius: 36, padding: "26px 54px", fontFamily: "Rotulo", fontSize: 96, color: "#2b2233", boxShadow: "14px 14px 0 #2b2233" }}>
+        danidemiguel.com
+        <div style={{ position: "absolute", top: 0, bottom: 0, left: `${brillo * 100}%`, width: 90, background: "rgba(255,255,255,0.55)", transform: "skewX(-20deg)" }} />
+      </div>
+      <svg width={90} height={110} viewBox="0 0 90 110" style={{ marginTop: 30, transform: `translateY(${Math.abs(Math.sin(e * 5)) * -24}px)` }}>
+        <path d="M45,5 L85,55 L60,55 L60,105 L30,105 L30,55 L5,55 Z" fill="#ffd43b" stroke="#2b2233" strokeWidth={7} strokeLinejoin="round" />
+      </svg>
+      <div style={{ marginTop: 10, fontFamily: "Sans800", fontSize: 46, color: "#e5dbff" }}>Mesa de dibujo técnico gratis</div>
     </AbsoluteFill>
   );
 };

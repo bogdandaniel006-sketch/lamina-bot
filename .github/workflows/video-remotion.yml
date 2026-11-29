@@ -50,7 +50,7 @@ jobs:
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
       - name: Renderizar vídeo
         working-directory: remotion
-        run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=20
+        run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709
       - if: inputs.modo == 'vista_previa'
         name: Guardar la vista previa en la rama 'vista-previa'
         run: |
