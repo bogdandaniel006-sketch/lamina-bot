@@ -55,7 +55,7 @@ jobs:
         name: Guardar la vista previa en la rama 'vista-previa'
         run: |
           mkdir -p /tmp/vp && cp "remotion/out/$VIDEO.mp4" /tmp/vp/ && cd /tmp/vp
-          git init -q -b vista-previa && git add -A && git commit -qm "Vista previa: $VIDEO"
+          git init -q -b vista-previa && git add -A && git -c user.name=lamina-bot -c user.email=lamina-bot@users.noreply.github.com commit -qm "Vista previa: $VIDEO"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vista-previa
       - if: inputs.modo == 'tiktok'
         run: pip install -r requirements.txt
