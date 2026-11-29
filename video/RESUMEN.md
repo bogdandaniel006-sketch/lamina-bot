@@ -52,3 +52,5 @@ verdaderos y bien establecidos · alternar el tipo respecto al último guion.
 - dato · dato_panal · por qué las abejas usan hexágonos, teselaciones regulares
 - explicacion · explica_tangencias · qué es una tangencia, radio perpendicular a la tangente
 - historia · ejemplo_compas_roto · se rompen los compases antes de la PAU
+- explicacion · 20261129_explica_tales_division · dividir un segmento en partes iguales con el teorema de Tales
+- dato · 20261129_dato_aureo_pentagono · diagonal/lado del pentágono regular = número áureo, pentagrama
