@@ -1,0 +1,27 @@
+name: Narrar guion (ElevenLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: "Guion de voz/guiones (sin .json)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Narrar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python voz/narrar.py "voz/guiones/${{ inputs.guion }}.json" /tmp/voz
+      - name: Guardar en la rama 'voz-salida'
+        run: |
+          git fetch -q origin voz-salida && git worktree add -q /tmp/vs origin/voz-salida || (git worktree add -q --detach /tmp/vs && cd /tmp/vs && git checkout -q --orphan voz-salida && git rm -rqf .)
+          cp /tmp/voz/* /tmp/vs/ && cd /tmp/vs && git add -A
+          git -c user.name=lamina-bot -c user.email=lamina-bot@users.noreply.github.com commit -qm "Voz: ${{ inputs.guion }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:voz-salida
