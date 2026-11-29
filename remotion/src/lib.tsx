@@ -15,13 +15,25 @@ export const tramos = (t: number, keys: [number, number][], ease = Easing.inOut(
   return keys[keys.length - 1][1];
 };
 
-export const useT = () => useCurrentFrame() / FPS;
+/** Reloj: convierte el tiempo real (el de la voz) al tiempo "de diseño" de la animación. */
+export const Reloj = React.createContext<(t: number) => number>((t) => t);
+export const useT = () => React.useContext(Reloj)(useCurrentFrame() / FPS);
+
+/** Mapa a tramos entre tiempos de diseño (D) y tiempos reales (R). */
+export const mapa = (D: number[], R: number[]) => {
+  const f = (a: number[], b: number[]) => (t: number) => {
+    if (t <= a[0]) return b[0] + (t - a[0]);
+    for (let i = 0; i < a.length - 1; i++) if (t <= a[i + 1]) return b[i] + ((t - a[i]) / (a[i + 1] - a[i])) * (b[i + 1] - b[i]);
+    return b[b.length - 1] + (t - a[a.length - 1]);
+  };
+  return { aDiseno: f(R, D), aReal: f(D, R) };
+};
 
 /** Valor 0→1 con rebote que empieza en el segundo `desde`. */
 export const usePop = (desde: number, damping = 11) => {
-  const frame = useCurrentFrame();
+  const t = useT();
   const { fps } = useVideoConfig();
-  return spring({ frame: frame - s2f(desde), fps, config: { damping, stiffness: 160, mass: 0.7 } });
+  return spring({ frame: Math.round((t - desde) * FPS), fps, config: { damping, stiffness: 160, mass: 0.7 } });
 };
 
 export const fuentes = `
@@ -170,31 +182,28 @@ const trozos = (palabras: string[]) => {
   return out;
 };
 
-export const Subtitulos: React.FC<{ frases: Frase[] }> = ({ frases }) => {
-  const t = useT();
-  const f = frases.find((x) => t >= x.desde && t < x.hasta);
-  if (!f) return null;
-  const palabras = f.texto.split(" ");
-  const dur = f.hasta - f.desde - 0.3;
-  // tiempo de cada palabra proporcional a su longitud (con la voz real vendrá de ElevenLabs)
-  const pesos = palabras.map((p) => p.length + 2);
-  const total = pesos.reduce((a, b) => a + b, 0);
-  const inicio: number[] = [];
-  let acc = 0;
-  pesos.forEach((w) => { inicio.push(f.desde + (acc / total) * dur); acc += w; });
-  const fin = (i: number) => (i + 1 < palabras.length ? inicio[i + 1] : f.desde + dur);
-  let actual = palabras.findIndex((_, i) => t >= inicio[i] && t < fin(i));
-  if (actual < 0) actual = palabras.length - 1;
+export type Palabra = { p: string; desde: number; hasta: number };
+export type FraseVoz = { texto: string; desde: number; hasta: number; palabras: Palabra[] };
+
+export const Subtitulos: React.FC<{ frases: FraseVoz[]; destacar?: string[] }> = ({ frases, destacar = [] }) => {
+  const t = useCurrentFrame() / FPS; // tiempo real de la voz
+  const k = frases.findIndex((f, i) => t >= f.desde - 0.05 && t < (i + 1 < frases.length ? frases[i + 1].desde - 0.05 : f.hasta + 0.6));
+  if (k < 0) return null;
+  const f = frases[k];
+  const palabras = f.palabras.map((w) => w.p);
+  let actual = -1;
+  f.palabras.forEach((w, i) => { if (t >= w.desde - 0.03) actual = i; });
+  if (actual < 0) actual = 0;
   const grupo = trozos(palabras).find((g) => g.includes(actual))!;
-  const tg = inicio[grupo[0]];
-  const entrada = interpolate(t, [tg, tg + 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const tg = f.palabras[grupo[0]].desde;
+  const entrada = interpolate(t, [tg - 0.05, tg + 0.08], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <div style={{ position: "absolute", top: 300, left: 40, right: 40, display: "flex", justifyContent: "center", whiteSpace: "nowrap",
       transform: `scale(${0.92 + 0.08 * entrada})`, opacity: entrada }}>
       {grupo.map((i) => {
         const p = palabras[i];
-        const es = i === actual;
-        const clave = (f.destacar || []).some((d) => p.toLowerCase().includes(d.toLowerCase()));
+        const es = i === actual && t <= f.palabras[i].hasta + 0.25;
+        const clave = destacar.some((d) => p.toLowerCase().includes(d.toLowerCase()));
         return (
           <span key={i} style={{
             display: "inline-block", margin: "0 5px", padding: "4px 14px", borderRadius: 16,

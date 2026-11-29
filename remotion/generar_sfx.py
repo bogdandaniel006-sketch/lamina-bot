@@ -23,7 +23,7 @@ a = t(0.25); save("golpe", 0.8 * np.sin(2*np.pi*110*a) * np.exp(-a*25) + 0.2*rng
 # tic (medir)
 a = t(0.05); save("tic", 0.4 * np.sin(2*np.pi*2000*a) * np.exp(-a*80))
 # base musical: arpegio suave en La menor, 40 s
-dur = 40; a = t(dur); x = np.zeros(len(a))
+dur = 46; a = t(dur); x = np.zeros(len(a))
 notas = [220, 261.63, 329.63, 392, 329.63, 261.63, 196, 246.94]
 paso = 0.375
 for i in range(int(dur / paso)):

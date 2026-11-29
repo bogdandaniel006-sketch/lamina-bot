@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, Easing, useCurrentFrame } from "remotion";
-import { Etiqueta, Frase, Personaje, Subtitulos, fuentes, s2f, tramos, useT, usePop, FPS } from "./lib";
+import { Etiqueta, Frase, Personaje, Subtitulos, fuentes, s2f, tramos, useT, usePop, FPS, Reloj, mapa } from "./lib";
+import voz from "../public/voz/tales_piramide.tiempos.json";
 
 // ---------- Guion (tiempos provisionales; con ElevenLabs saldrán de la voz) ----------
 export const FRASES: Frase[] = [
@@ -13,7 +14,12 @@ export const FRASES: Frase[] = [
   { desde: 25.0, hasta: 29.5, texto: "Midió la sombra desde el centro de la base… ¡y ya tenía la altura!", destacar: ["altura"] },
   { desde: 29.5, hasta: 34.0, texto: "Son triángulos semejantes: la idea del teorema de Tales.", destacar: ["semejantes", "Tales"] },
 ];
-export const DURACION = 37.5;
+// Tiempos de diseño de cada frase → tiempos reales de la voz de Luca
+const D = [0, 4.2, 8.4, 12.0, 15.5, 20.5, 25.0, 29.5, 34.0];
+const R = [0, ...voz.frases.slice(1).map((f) => f.desde - 0.15), voz.frases[voz.frases.length - 1].hasta + 0.5];
+export const { aDiseno, aReal } = mapa(D, R);
+export const DURACION = aReal(37.5);
+const DESTACAR = FRASES.flatMap((f) => f.destacar || []);
 
 // ---------- Mundo ----------
 const G = 1400; // línea del suelo
@@ -322,12 +328,13 @@ const Sonidos: React.FC = () => {
   for (let s = 25.1; s < 28.0; s += 0.35) pasos.push(s);
   return (
     <>
-      <Audio src={staticFile("sfx/musica.wav")} volume={0.45} />
+      <Audio src={staticFile("sfx/musica.wav")} volume={0.16} />
+      <Audio src={staticFile("voz/tales_piramide.mp3")} volume={1} />
       {ev.map(([s, n, v], i) => (
-        <Sequence key={i} from={s2f(s)} durationInFrames={s2f(1.5)}><Audio src={staticFile(`sfx/${n}.wav`)} volume={v ?? 0.9} /></Sequence>
+        <Sequence key={i} from={s2f(aReal(s))} durationInFrames={s2f(1.5)}><Audio src={staticFile(`sfx/${n}.wav`)} volume={(v ?? 0.9) * 0.6} /></Sequence>
       ))}
       {pasos.map((s, i) => (
-        <Sequence key={`p${i}`} from={s2f(s)} durationInFrames={s2f(0.2)}><Audio src={staticFile("sfx/paso.wav")} volume={0.7} /></Sequence>
+        <Sequence key={`p${i}`} from={s2f(aReal(s))} durationInFrames={s2f(0.2)}><Audio src={staticFile("sfx/paso.wav")} volume={0.4} /></Sequence>
       ))}
     </>
   );
@@ -335,12 +342,13 @@ const Sonidos: React.FC = () => {
 
 export const TalesPiramide: React.FC = () => {
   const frame = useCurrentFrame();
-  const t = frame / FPS;
+  const t = aDiseno(frame / FPS);
   const c = camara(t);
   const atardecer = interpolate(t, [15.8, 19.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const cielo1 = atardecer ? `rgb(${120 + 60 * atardecer},${190 - 30 * atardecer},${235 - 60 * atardecer})` : "rgb(120,190,235)";
   const tr = `translate(540px,960px) scale(${c.s}) translate(${-c.x}px,${-c.y}px)`;
   return (
+    <Reloj.Provider value={aDiseno}>
     <AbsoluteFill style={{ background: `linear-gradient(${cielo1}, #fde2b5 70%)` }}>
       <style>{fuentes}</style>
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
@@ -355,9 +363,10 @@ export const TalesPiramide: React.FC = () => {
         </g>
       </svg>
       <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 700, background: "linear-gradient(rgba(20,10,30,0.35), rgba(20,10,30,0))" }} />
-      <Subtitulos frases={FRASES} />
+      <Subtitulos frases={voz.frases} destacar={DESTACAR} />
       <Cierre />
       <Sonidos />
     </AbsoluteFill>
+    </Reloj.Provider>
   );
 };

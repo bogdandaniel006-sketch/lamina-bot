@@ -1,0 +1,546 @@
+{
+ "duracion": 37.755,
+ "frases": [
+  {
+   "texto": "¿Sabías que hace más de 2.500 años alguien midió la Gran Pirámide sin subirse a ella?",
+   "desde": 0.0,
+   "hasta": 5.433,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.522
+    },
+    {
+     "p": "que",
+     "desde": 0.58,
+     "hasta": 0.673
+    },
+    {
+     "p": "hace",
+     "desde": 0.708,
+     "hasta": 0.894
+    },
+    {
+     "p": "más",
+     "desde": 0.952,
+     "hasta": 1.103
+    },
+    {
+     "p": "de",
+     "desde": 1.161,
+     "hasta": 1.231
+    },
+    {
+     "p": "2.500",
+     "desde": 1.324,
+     "hasta": 2.113
+    },
+    {
+     "p": "años",
+     "desde": 2.183,
+     "hasta": 2.461
+    },
+    {
+     "p": "alguien",
+     "desde": 2.531,
+     "hasta": 2.786
+    },
+    {
+     "p": "midió",
+     "desde": 2.844,
+     "hasta": 3.158
+    },
+    {
+     "p": "la",
+     "desde": 3.228,
+     "hasta": 3.297
+    },
+    {
+     "p": "Gran",
+     "desde": 3.344,
+     "hasta": 3.518
+    },
+    {
+     "p": "Pirámide",
+     "desde": 3.599,
+     "hasta": 4.087
+    },
+    {
+     "p": "sin",
+     "desde": 4.133,
+     "hasta": 4.284
+    },
+    {
+     "p": "subirse",
+     "desde": 4.331,
+     "hasta": 4.783
+    },
+    {
+     "p": "a",
+     "desde": 4.83,
+     "hasta": 4.853
+    },
+    {
+     "p": "ella?",
+     "desde": 4.911,
+     "hasta": 5.433
+    }
+   ]
+  },
+  {
+   "texto": "Fue Tales de Mileto, un sabio griego que viajó hasta Egipto.",
+   "desde": 6.095,
+   "hasta": 10.612,
+   "palabras": [
+    {
+     "p": "Fue",
+     "desde": 6.095,
+     "hasta": 6.362
+    },
+    {
+     "p": "Tales",
+     "desde": 6.42,
+     "hasta": 6.815
+    },
+    {
+     "p": "de",
+     "desde": 6.861,
+     "hasta": 6.943
+    },
+    {
+     "p": "Mileto,",
+     "desde": 7.001,
+     "hasta": 7.744
+    },
+    {
+     "p": "un",
+     "desde": 8.162,
+     "hasta": 8.266
+    },
+    {
+     "p": "sabio",
+     "desde": 8.348,
+     "hasta": 8.649
+    },
+    {
+     "p": "griego",
+     "desde": 8.696,
+     "hasta": 9.021
+    },
+    {
+     "p": "que",
+     "desde": 9.079,
+     "hasta": 9.183
+    },
+    {
+     "p": "viajó",
+     "desde": 9.23,
+     "hasta": 9.567
+    },
+    {
+     "p": "hasta",
+     "desde": 9.613,
+     "hasta": 9.938
+    },
+    {
+     "p": "Egipto.",
+     "desde": 9.961,
+     "hasta": 10.612
+    }
+   ]
+  },
+  {
+   "texto": "Según cuentan, quiso saber cuánto medía la pirámide.",
+   "desde": 10.774,
+   "hasta": 14.222,
+   "palabras": [
+    {
+     "p": "Según",
+     "desde": 10.774,
+     "hasta": 11.076
+    },
+    {
+     "p": "cuentan,",
+     "desde": 11.134,
+     "hasta": 11.749
+    },
+    {
+     "p": "quiso",
+     "desde": 12.016,
+     "hasta": 12.272
+    },
+    {
+     "p": "saber",
+     "desde": 12.318,
+     "hasta": 12.597
+    },
+    {
+     "p": "cuánto",
+     "desde": 12.678,
+     "hasta": 13.05
+    },
+    {
+     "p": "medía",
+     "desde": 13.096,
+     "hasta": 13.386
+    },
+    {
+     "p": "la",
+     "desde": 13.444,
+     "hasta": 13.502
+    },
+    {
+     "p": "pirámide.",
+     "desde": 13.537,
+     "hasta": 14.222
+    }
+   ]
+  },
+  {
+   "texto": "Clavó su bastón en la arena y se puso a esperar.",
+   "desde": 14.536,
+   "hasta": 17.38,
+   "palabras": [
+    {
+     "p": "Clavó",
+     "desde": 14.536,
+     "hasta": 14.919
+    },
+    {
+     "p": "su",
+     "desde": 14.988,
+     "hasta": 15.093
+    },
+    {
+     "p": "bastón",
+     "desde": 15.139,
+     "hasta": 15.523
+    },
+    {
+     "p": "en",
+     "desde": 15.604,
+     "hasta": 15.65
+    },
+    {
+     "p": "la",
+     "desde": 15.72,
+     "hasta": 15.79
+    },
+    {
+     "p": "arena",
+     "desde": 15.813,
+     "hasta": 16.126
+    },
+    {
+     "p": "y",
+     "desde": 16.161,
+     "hasta": 16.184
+    },
+    {
+     "p": "se",
+     "desde": 16.265,
+     "hasta": 16.358
+    },
+    {
+     "p": "puso",
+     "desde": 16.428,
+     "hasta": 16.718
+    },
+    {
+     "p": "a",
+     "desde": 16.741,
+     "hasta": 16.765
+    },
+    {
+     "p": "esperar.",
+     "desde": 16.788,
+     "hasta": 17.38
+    }
+   ]
+  },
+  {
+   "texto": "Esperó al momento exacto en que la sombra del bastón medía igual que el bastón.",
+   "desde": 17.96,
+   "hasta": 23.046,
+   "palabras": [
+    {
+     "p": "Esperó",
+     "desde": 17.96,
+     "hasta": 18.413
+    },
+    {
+     "p": "al",
+     "desde": 18.46,
+     "hasta": 18.518
+    },
+    {
+     "p": "momento",
+     "desde": 18.587,
+     "hasta": 18.994
+    },
+    {
+     "p": "exacto",
+     "desde": 19.052,
+     "hasta": 19.667
+    },
+    {
+     "p": "en",
+     "desde": 19.725,
+     "hasta": 19.783
+    },
+    {
+     "p": "que",
+     "desde": 19.841,
+     "hasta": 19.923
+    },
+    {
+     "p": "la",
+     "desde": 19.969,
+     "hasta": 20.039
+    },
+    {
+     "p": "sombra",
+     "desde": 20.097,
+     "hasta": 20.41
+    },
+    {
+     "p": "del",
+     "desde": 20.457,
+     "hasta": 20.573
+    },
+    {
+     "p": "bastón",
+     "desde": 20.631,
+     "hasta": 21.084
+    },
+    {
+     "p": "medía",
+     "desde": 21.501,
+     "hasta": 21.873
+    },
+    {
+     "p": "igual",
+     "desde": 21.919,
+     "hasta": 22.198
+    },
+    {
+     "p": "que",
+     "desde": 22.268,
+     "hasta": 22.337
+    },
+    {
+     "p": "el",
+     "desde": 22.361,
+     "hasta": 22.419
+    },
+    {
+     "p": "bastón.",
+     "desde": 22.465,
+     "hasta": 23.046
+    }
+   ]
+  },
+  {
+   "texto": "Justo entonces, la sombra de la pirámide también medía igual que su altura.",
+   "desde": 23.707,
+   "hasta": 28.258,
+   "palabras": [
+    {
+     "p": "Justo",
+     "desde": 23.707,
+     "hasta": 24.044
+    },
+    {
+     "p": "entonces,",
+     "desde": 24.09,
+     "hasta": 24.822
+    },
+    {
+     "p": "la",
+     "desde": 25.089,
+     "hasta": 25.193
+    },
+    {
+     "p": "sombra",
+     "desde": 25.24,
+     "hasta": 25.553
+    },
+    {
+     "p": "de",
+     "desde": 25.588,
+     "hasta": 25.646
+    },
+    {
+     "p": "la",
+     "desde": 25.681,
+     "hasta": 25.739
+    },
+    {
+     "p": "pirámide",
+     "desde": 25.786,
+     "hasta": 26.227
+    },
+    {
+     "p": "también",
+     "desde": 26.296,
+     "hasta": 26.656
+    },
+    {
+     "p": "medía",
+     "desde": 26.703,
+     "hasta": 27.016
+    },
+    {
+     "p": "igual",
+     "desde": 27.051,
+     "hasta": 27.33
+    },
+    {
+     "p": "que",
+     "desde": 27.399,
+     "hasta": 27.481
+    },
+    {
+     "p": "su",
+     "desde": 27.539,
+     "hasta": 27.608
+    },
+    {
+     "p": "altura.",
+     "desde": 27.655,
+     "hasta": 28.258
+    }
+   ]
+  },
+  {
+   "texto": "Midió la sombra desde el centro de la base… ¡y ya tenía la altura!",
+   "desde": 28.746,
+   "hasta": 33.332,
+   "palabras": [
+    {
+     "p": "Midió",
+     "desde": 28.746,
+     "hasta": 29.06
+    },
+    {
+     "p": "la",
+     "desde": 29.118,
+     "hasta": 29.199
+    },
+    {
+     "p": "sombra",
+     "desde": 29.245,
+     "hasta": 29.57
+    },
+    {
+     "p": "desde",
+     "desde": 29.617,
+     "hasta": 29.884
+    },
+    {
+     "p": "el",
+     "desde": 29.919,
+     "hasta": 30.0
+    },
+    {
+     "p": "centro",
+     "desde": 30.07,
+     "hasta": 30.476
+    },
+    {
+     "p": "de",
+     "desde": 30.511,
+     "hasta": 30.569
+    },
+    {
+     "p": "la",
+     "desde": 30.615,
+     "hasta": 30.673
+    },
+    {
+     "p": "base…",
+     "desde": 30.708,
+     "hasta": 31.289
+    },
+    {
+     "p": "¡y",
+     "desde": 31.776,
+     "hasta": 32.032
+    },
+    {
+     "p": "ya",
+     "desde": 32.113,
+     "hasta": 32.241
+    },
+    {
+     "p": "tenía",
+     "desde": 32.299,
+     "hasta": 32.612
+    },
+    {
+     "p": "la",
+     "desde": 32.659,
+     "hasta": 32.717
+    },
+    {
+     "p": "altura!",
+     "desde": 32.74,
+     "hasta": 33.332
+    }
+   ]
+  },
+  {
+   "texto": "Son triángulos semejantes: la idea del teorema de Tales.",
+   "desde": 33.645,
+   "hasta": 37.755,
+   "palabras": [
+    {
+     "p": "Son",
+     "desde": 33.645,
+     "hasta": 33.854
+    },
+    {
+     "p": "triángulos",
+     "desde": 33.912,
+     "hasta": 34.516
+    },
+    {
+     "p": "semejantes:",
+     "desde": 34.539,
+     "hasta": 35.352
+    },
+    {
+     "p": "la",
+     "desde": 35.584,
+     "hasta": 35.666
+    },
+    {
+     "p": "idea",
+     "desde": 35.7,
+     "hasta": 36.002
+    },
+    {
+     "p": "del",
+     "desde": 36.06,
+     "hasta": 36.2
+    },
+    {
+     "p": "teorema",
+     "desde": 36.316,
+     "hasta": 36.861
+    },
+    {
+     "p": "de",
+     "desde": 36.908,
+     "hasta": 36.978
+    },
+    {
+     "p": "Tales.",
+     "desde": 37.047,
+     "hasta": 37.755
+    }
+   ]
+  }
+ ]
+}
