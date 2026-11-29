@@ -1,0 +1,86 @@
+name: Hacer vídeo (Remotion + ElevenLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Id del vídeo (remotion/src/videos/<id>.tsx y voz/guiones/<id>.json)"
+        required: true
+      modo:
+        description: "vista_previa = solo generar · tiktok = publicar en privado en TikTok"
+        type: choice
+        options: [vista_previa, tiktok]
+        default: vista_previa
+concurrency: lamina-bot
+permissions:
+  contents: write
+  issues: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      VIDEO: ${{ inputs.video }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+      PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - run: |
+          git config user.name "lamina-bot"
+          git config user.email "lamina-bot@users.noreply.github.com"
+      - name: Voz con ElevenLabs (solo si aún no existe)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          if [ -f "remotion/public/voz/$VIDEO.tiempos.json" ]; then echo "Voz ya generada, no se gastan créditos"; exit 0; fi
+          python voz/narrar.py "voz/guiones/$VIDEO.json" remotion/public/voz
+          git add remotion/public/voz && git commit -qm "Voz: $VIDEO" && git pull -q --rebase && git push -q
+      - name: Instalar Remotion
+        working-directory: remotion
+        run: npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Renderizar vídeo
+        working-directory: remotion
+        run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=20
+      - if: inputs.modo == 'vista_previa'
+        name: Guardar la vista previa en la rama 'vista-previa'
+        run: |
+          mkdir -p /tmp/vp && cp "remotion/out/$VIDEO.mp4" /tmp/vp/ && cd /tmp/vp
+          git init -q -b vista-previa && git add -A && git commit -qm "Vista previa: $VIDEO"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vista-previa
+      - if: inputs.modo == 'tiktok'
+        run: pip install -r requirements.txt
+      - if: inputs.modo == 'tiktok'
+        id: subir
+        name: Enviar a TikTok
+        run: python -m bot.main upload-video "remotion/out/$VIDEO.mp4" "voz/guiones/$VIDEO.json"
+      - if: always() && inputs.modo == 'tiktok'
+        run: git add data && (git diff --cached --quiet || git commit -m "Vídeo enviado a TikTok"); git pull --rebase && git push
+      - if: success() && inputs.modo == 'tiktok'
+        name: Avisar por email (issue de GitHub)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            if [ "${{ steps.subir.outputs.modo }}" = "privado" ]; then
+              echo "🎬 **Vídeo nuevo publicado en privado en TikTok**, ya con su texto y hashtags. Abre la app con @danidemiguel_ → tu perfil → el vídeo (con el candado) → ··· → Configuración de privacidad → Todos, para hacerlo público."
+            else
+              echo "🎬 **Tienes un vídeo nuevo en la bandeja de TikTok** (borrador). Abre la app con @danidemiguel_ → Bandeja de entrada → Notificaciones del sistema, pega el texto de abajo y publícalo."
+            fi
+            echo
+            echo "**Texto de la publicación:**"
+            echo
+            echo '```'
+            python3 -c "import json;g=json.load(open('voz/guiones/$VIDEO.json'));print(g.get('descripcion_tiktok') or g.get('titulo',''))"
+            echo '```'
+          } > aviso.md
+          gh issue create --title "🎬 Vídeo nuevo en TikTok - $(TZ=Europe/Madrid date +%d/%m)" --body-file aviso.md --assignee "${{ github.repository_owner }}"

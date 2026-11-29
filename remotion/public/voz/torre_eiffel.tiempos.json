@@ -1,0 +1,521 @@
+{
+ "duracion": 38.452,
+ "frases": [
+  {
+   "texto": "¿Sabías que la Torre Eiffel crece en verano?",
+   "desde": 0.0,
+   "hasta": 2.485,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.43
+    },
+    {
+     "p": "que",
+     "desde": 0.488,
+     "hasta": 0.557
+    },
+    {
+     "p": "la",
+     "desde": 0.604,
+     "hasta": 0.673
+    },
+    {
+     "p": "Torre",
+     "desde": 0.731,
+     "hasta": 0.975
+    },
+    {
+     "p": "Eiffel",
+     "desde": 0.998,
+     "hasta": 1.335
+    },
+    {
+     "p": "crece",
+     "desde": 1.405,
+     "hasta": 1.741
+    },
+    {
+     "p": "en",
+     "desde": 1.765,
+     "hasta": 1.823
+    },
+    {
+     "p": "verano?",
+     "desde": 1.869,
+     "hasta": 2.485
+    }
+   ]
+  },
+  {
+   "texto": "Se levantó en París para la Exposición Universal de 1889.",
+   "desde": 2.798,
+   "hasta": 7.43,
+   "palabras": [
+    {
+     "p": "Se",
+     "desde": 2.798,
+     "hasta": 2.914
+    },
+    {
+     "p": "levantó",
+     "desde": 2.961,
+     "hasta": 3.274
+    },
+    {
+     "p": "en",
+     "desde": 3.309,
+     "hasta": 3.355
+    },
+    {
+     "p": "París",
+     "desde": 3.402,
+     "hasta": 3.727
+    },
+    {
+     "p": "para",
+     "desde": 3.796,
+     "hasta": 4.017
+    },
+    {
+     "p": "la",
+     "desde": 4.075,
+     "hasta": 4.133
+    },
+    {
+     "p": "Exposición",
+     "desde": 4.168,
+     "hasta": 4.841
+    },
+    {
+     "p": "Universal",
+     "desde": 4.899,
+     "hasta": 5.422
+    },
+    {
+     "p": "de",
+     "desde": 5.492,
+     "hasta": 5.573
+    },
+    {
+     "p": "1889.",
+     "desde": 5.654,
+     "hasta": 7.43
+    }
+   ]
+  },
+  {
+   "texto": "Para diseñarla, el equipo de Gustave Eiffel dibujó miles de planos, pieza a pieza.",
+   "desde": 7.848,
+   "hasta": 13.793,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 7.848,
+     "hasta": 8.069
+    },
+    {
+     "p": "diseñarla,",
+     "desde": 8.127,
+     "hasta": 8.893
+    },
+    {
+     "p": "el",
+     "desde": 9.009,
+     "hasta": 9.149
+    },
+    {
+     "p": "equipo",
+     "desde": 9.195,
+     "hasta": 9.485
+    },
+    {
+     "p": "de",
+     "desde": 9.532,
+     "hasta": 9.601
+    },
+    {
+     "p": "Gustave",
+     "desde": 9.671,
+     "hasta": 10.147
+    },
+    {
+     "p": "Eiffel",
+     "desde": 10.17,
+     "hasta": 10.588
+    },
+    {
+     "p": "dibujó",
+     "desde": 10.948,
+     "hasta": 11.389
+    },
+    {
+     "p": "miles",
+     "desde": 11.505,
+     "hasta": 11.865
+    },
+    {
+     "p": "de",
+     "desde": 11.912,
+     "hasta": 11.97
+    },
+    {
+     "p": "planos,",
+     "desde": 12.016,
+     "hasta": 12.55
+    },
+    {
+     "p": "pieza",
+     "desde": 12.666,
+     "hasta": 13.073
+    },
+    {
+     "p": "a",
+     "desde": 13.119,
+     "hasta": 13.142
+    },
+    {
+     "p": "pieza.",
+     "desde": 13.189,
+     "hasta": 13.793
+    }
+   ]
+  },
+  {
+   "texto": "Unieron más de 18.000 piezas de hierro con unos dos millones y medio de remaches.",
+   "desde": 14.106,
+   "hasta": 19.157,
+   "palabras": [
+    {
+     "p": "Unieron",
+     "desde": 14.106,
+     "hasta": 14.571
+    },
+    {
+     "p": "más",
+     "desde": 14.629,
+     "hasta": 14.849
+    },
+    {
+     "p": "de",
+     "desde": 14.896,
+     "hasta": 14.965
+    },
+    {
+     "p": "18.000",
+     "desde": 15.058,
+     "hasta": 15.627
+    },
+    {
+     "p": "piezas",
+     "desde": 15.685,
+     "hasta": 16.045
+    },
+    {
+     "p": "de",
+     "desde": 16.091,
+     "hasta": 16.173
+    },
+    {
+     "p": "hierro",
+     "desde": 16.231,
+     "hasta": 16.521
+    },
+    {
+     "p": "con",
+     "desde": 16.579,
+     "hasta": 16.695
+    },
+    {
+     "p": "unos",
+     "desde": 16.776,
+     "hasta": 16.997
+    },
+    {
+     "p": "dos",
+     "desde": 17.055,
+     "hasta": 17.206
+    },
+    {
+     "p": "millones",
+     "desde": 17.287,
+     "hasta": 17.705
+    },
+    {
+     "p": "y",
+     "desde": 17.763,
+     "hasta": 17.787
+    },
+    {
+     "p": "medio",
+     "desde": 17.845,
+     "hasta": 18.146
+    },
+    {
+     "p": "de",
+     "desde": 18.193,
+     "hasta": 18.263
+    },
+    {
+     "p": "remaches.",
+     "desde": 18.332,
+     "hasta": 19.157
+    }
+   ]
+  },
+  {
+   "texto": "Pero el hierro tiene un secreto: con el calor, se dilata.",
+   "desde": 19.574,
+   "hasta": 24.393,
+   "palabras": [
+    {
+     "p": "Pero",
+     "desde": 19.574,
+     "hasta": 19.818
+    },
+    {
+     "p": "el",
+     "desde": 19.853,
+     "hasta": 19.934
+    },
+    {
+     "p": "hierro",
+     "desde": 20.004,
+     "hasta": 20.376
+    },
+    {
+     "p": "tiene",
+     "desde": 20.573,
+     "hasta": 20.944
+    },
+    {
+     "p": "un",
+     "desde": 21.003,
+     "hasta": 21.084
+    },
+    {
+     "p": "secreto:",
+     "desde": 21.153,
+     "hasta": 21.92
+    },
+    {
+     "p": "con",
+     "desde": 22.187,
+     "hasta": 22.361
+    },
+    {
+     "p": "el",
+     "desde": 22.419,
+     "hasta": 22.5
+    },
+    {
+     "p": "calor,",
+     "desde": 22.57,
+     "hasta": 23.162
+    },
+    {
+     "p": "se",
+     "desde": 23.475,
+     "hasta": 23.603
+    },
+    {
+     "p": "dilata.",
+     "desde": 23.661,
+     "hasta": 24.393
+    }
+   ]
+  },
+  {
+   "texto": "En los días de mucho calor, la torre puede crecer hasta unos 15 centímetros.",
+   "desde": 24.753,
+   "hasta": 29.617,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 24.753,
+     "hasta": 24.88
+    },
+    {
+     "p": "los",
+     "desde": 24.927,
+     "hasta": 25.078
+    },
+    {
+     "p": "días",
+     "desde": 25.124,
+     "hasta": 25.345
+    },
+    {
+     "p": "de",
+     "desde": 25.391,
+     "hasta": 25.438
+    },
+    {
+     "p": "mucho",
+     "desde": 25.484,
+     "hasta": 25.728
+    },
+    {
+     "p": "calor,",
+     "desde": 25.774,
+     "hasta": 26.25
+    },
+    {
+     "p": "la",
+     "desde": 26.448,
+     "hasta": 26.54
+    },
+    {
+     "p": "torre",
+     "desde": 26.599,
+     "hasta": 26.877
+    },
+    {
+     "p": "puede",
+     "desde": 26.947,
+     "hasta": 27.225
+    },
+    {
+     "p": "crecer",
+     "desde": 27.272,
+     "hasta": 27.678
+    },
+    {
+     "p": "hasta",
+     "desde": 27.736,
+     "hasta": 27.957
+    },
+    {
+     "p": "unos",
+     "desde": 28.015,
+     "hasta": 28.224
+    },
+    {
+     "p": "15",
+     "desde": 28.305,
+     "hasta": 28.607
+    },
+    {
+     "p": "centímetros.",
+     "desde": 28.723,
+     "hasta": 29.617
+    }
+   ]
+  },
+  {
+   "texto": "Y en invierno, con el frío, vuelve a encogerse.",
+   "desde": 29.884,
+   "hasta": 33.39,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 29.884,
+     "hasta": 29.965
+    },
+    {
+     "p": "en",
+     "desde": 30.023,
+     "hasta": 30.082
+    },
+    {
+     "p": "invierno,",
+     "desde": 30.14,
+     "hasta": 30.743
+    },
+    {
+     "p": "con",
+     "desde": 30.813,
+     "hasta": 30.975
+    },
+    {
+     "p": "el",
+     "desde": 31.034,
+     "hasta": 31.103
+    },
+    {
+     "p": "frío,",
+     "desde": 31.184,
+     "hasta": 31.8
+    },
+    {
+     "p": "vuelve",
+     "desde": 31.997,
+     "hasta": 32.392
+    },
+    {
+     "p": "a",
+     "desde": 32.427,
+     "hasta": 32.45
+    },
+    {
+     "p": "encogerse.",
+     "desde": 32.508,
+     "hasta": 33.39
+    }
+   ]
+  },
+  {
+   "texto": "Por eso los ingenieros siempre calculan cuánto se dilata cada material.",
+   "desde": 33.878,
+   "hasta": 38.452,
+   "palabras": [
+    {
+     "p": "Por",
+     "desde": 33.878,
+     "hasta": 34.052
+    },
+    {
+     "p": "eso",
+     "desde": 34.11,
+     "hasta": 34.284
+    },
+    {
+     "p": "los",
+     "desde": 34.331,
+     "hasta": 34.458
+    },
+    {
+     "p": "ingenieros",
+     "desde": 34.528,
+     "hasta": 35.027
+    },
+    {
+     "p": "siempre",
+     "desde": 35.051,
+     "hasta": 35.329
+    },
+    {
+     "p": "calculan",
+     "desde": 35.364,
+     "hasta": 35.794
+    },
+    {
+     "p": "cuánto",
+     "desde": 35.887,
+     "hasta": 36.316
+    },
+    {
+     "p": "se",
+     "desde": 36.386,
+     "hasta": 36.467
+    },
+    {
+     "p": "dilata",
+     "desde": 36.525,
+     "hasta": 36.931
+    },
+    {
+     "p": "cada",
+     "desde": 37.048,
+     "hasta": 37.349
+    },
+    {
+     "p": "material.",
+     "desde": 37.396,
+     "hasta": 38.452
+    }
+   ]
+  }
+ ]
+}
