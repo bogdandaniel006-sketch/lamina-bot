@@ -43,9 +43,7 @@ def main(guion_path, salida):
     out, pos = [], 0
     for f in frases:
         a, b = pos, pos + len(f)
-        ps = [p for p in palabras if a <= p["c"] < b]
-        for p in ps:
-            p.pop("c")
+        ps = [{k: v for k, v in p.items() if k != "c"} for p in palabras if a <= p["c"] < b]
         out.append({"texto": f, "desde": ps[0]["desde"], "hasta": ps[-1]["hasta"], "palabras": ps})
         pos = b + 1
     Path(salida).mkdir(parents=True, exist_ok=True)
