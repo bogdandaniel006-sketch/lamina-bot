@@ -442,5 +442,24 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261129-1046-video",
+  "local_date": "2026-11-29",
+  "created_at": "2026-11-29T09:46:16+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "20261129_dato_aureo_pentagono",
+  "title": "El número áureo escondido en el pentágono",
+  "caption": "Cada estrella de cinco puntas esconde el número áureo ⭐ #dibujotecnico #geometria #numeroaureo #2bachillerato #PAU",
+  "texts": [
+   "Dentro de cada estrella de cinco puntas se esconde un número muy famoso.",
+   "Dibuja un pentágono regular y traza sus diagonales: forman un pentagrama.",
+   "Divide lo que mide una diagonal entre lo que mide un lado."
+  ],
+  "publish_id": "v_inbox_file~v2.7713527281158817794",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
