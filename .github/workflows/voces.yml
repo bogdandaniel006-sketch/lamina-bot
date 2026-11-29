@@ -1,0 +1,27 @@
+name: Muestras de voz (ElevenLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      max_voces:
+        description: "Cuántas voces probar"
+        default: "6"
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar muestras
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          MAX_VOCES: ${{ inputs.max_voces }}
+        run: python voz/muestras.py /tmp/muestras
+      - name: Guardar en la rama 'muestras-voz'
+        run: |
+          cd /tmp/muestras && git init -q -b muestras-voz && git add -A
+          git -c user.name=lamina-bot -c user.email=lamina-bot@users.noreply.github.com commit -qm "Muestras de voz"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" muestras-voz
