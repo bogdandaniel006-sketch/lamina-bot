@@ -4,7 +4,7 @@ Estilo que le gusta a Daniel (ver `src/videos/tales_piramide.tsx` y `src/videos/
 **un único mundo/paisaje a pantalla completa** que no desaparece; la cámara se mueve y hace zoom por él; los personajes
 y objetos **se quedan** y actúan (andan, señalan, hablan con bocadillos); los dibujos aparecen **ya enteros** (nunca
 trazados a mano); etiquetas tipo motion graphics con línea guía, contadores, tarjetas; todo **sincronizado con lo que
-dice la voz**. Subtítulos de una línea arriba (automáticos). Cierre con danidemiguel.com (automático: no lo menciones).
+dice la voz**. Subtítulos de una línea arriba (automáticos). La tarjeta final con danidemiguel.com sale sola en todos.
 
 ## Contenido
 - **Solo datos curiosos** con gancho («¿Sabías que…?»), contados como una historia con personajes y un lugar. Temas:
@@ -13,6 +13,17 @@ dice la voz**. Subtítulos de una línea arriba (automáticos). Cierre con danid
 - **Solo datos verdaderos y bien establecidos**; si dudas de una cifra, no la pongas («miles de planos» mejor que una
   cifra dudosa). Leyendas: «según cuentan».
 - 8 frases, unas 90-110 palabras (≈ 35-40 s de voz).
+
+## Dos tipos de final (cada día de vídeo: UNO de cada)
+- **Historia pura**: las 8 frases cuentan el dato; al final solo la tarjeta automática de danidemiguel.com.
+- **Conectado con la web** (`"web": true` en el guion de voz): las frases 7 y 8 enlazan el dato con lo que se puede
+  hacer en la web, de forma natural y concreta, p. ej. «¿Y tú sabrías trazar esos triángulos semejantes? En
+  danidemiguel.com tienes una mesa de dibujo online con compás, escuadra y cartabón para practicarlo gratis».
+  En la escena aparece `PortatilLamina` (de lib.tsx) dentro del mundo (un personaje lo usa) con la construcción del
+  vídeo dibujada en su lámina. Di SOLO lo que la web tiene de verdad: mesa de dibujo técnico online y gratis; compás,
+  escuadra y cartabón, perpendiculares, mediatrices, cotas y texto sobre tus láminas en PDF o imagen; ejercicios de
+  geometría, diédrico y PAU (pestañas de homología, afinidad, inversión, tangencias de cónicas, ejercicios PAU); capas
+  con lápiz 2H/H/HB. No inventes funciones (nada de «corrige solo», «vídeos», «IA»…).
 
 ## Archivos de cada vídeo (id = `slug_con_guiones_bajos`)
 1. `voz/guiones/<id>.json`:
@@ -49,6 +60,6 @@ relanza (la voz ya queda guardada en `remotion/public/voz/` y no se vuelve a gas
 Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`video-remotion.yml`, inputs
 `video=<id>`, `modo=tiktok`): genera la voz de Luca (solo la primera vez), renderiza y lo manda a TikTok.
 
-## Temas ya hechos
-- tales_piramide · Tales mide la Gran Pirámide con la sombra de un bastón (triángulos semejantes)
-- torre_eiffel · la Torre Eiffel crece en verano por la dilatación del hierro
+## Temas ya hechos (indica si el final es «historia pura» o «web»)
+- tales_piramide · (historia pura) Tales mide la Gran Pirámide con la sombra de un bastón (triángulos semejantes)
+- torre_eiffel · (historia pura) la Torre Eiffel crece en verano por la dilatación del hierro

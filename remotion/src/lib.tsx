@@ -271,3 +271,58 @@ export const Subtitulos: React.FC<{ frases: FraseVoz[]; destacar?: string[] }> =
     </div>
   );
 };
+
+/**
+ * Portátil con la web Lámina (danidemiguel.com) abierta: barra superior, pestañas de ejercicios, herramientas a la
+ * izquierda y una lámina blanca donde se dibuja `children` (coordenadas de la lámina: 0..300 x 0..380).
+ * Para los finales que conectan con la web. Aparece con rebote en `desde`.
+ */
+export const PortatilLamina: React.FC<{
+  x: number; y: number; escala?: number; desde: number; pestana?: string; children?: React.ReactNode;
+}> = ({ x, y, escala = 1, desde, pestana = "Ejercicios PAU", children }) => {
+  const t = useT();
+  const p = usePop(desde);
+  if (t < desde) return null;
+  const herramientas = ["M0,10 L10,0", "M0,10 h12 M6,4 v12", "M2,12 L8,0 L14,12", "M0,8 a7,7 0 0 1 14,0", "M0,12 L12,12 L0,0 Z", "M0,6 h14", "M3,0 h8 M7,0 v12"];
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * p})`}>
+      {/* pantalla */}
+      <rect x={-390} y={-500} width={780} height={500} rx={24} fill="#2b2233" />
+      <rect x={-372} y={-482} width={744} height={464} rx={10} fill="#1e1f24" />
+      <rect x={-372} y={-482} width={744} height={34} fill="#16171b" />
+      <path d="M-356,-458 l10,-12 l10,12 z" fill="#4dabf7" />
+      <text x={-330} y={-458} fontFamily="Sans800" fontSize={17} fill="white">Lámina</text>
+      <rect x={-250} y={-476} width={120} height={22} rx={6} fill="#25324a" />
+      <text x={-190} y={-460} textAnchor="middle" fontFamily="Sans800" fontSize={13} fill="#74c0fc">Ejercicios</text>
+      <text x={-100} y={-460} fontFamily="Sans800" fontSize={13} fill="#74c0fc">✦ Hecho por Dani de Miguel</text>
+      <rect x={-372} y={-448} width={744} height={24} fill="#1a1b20" />
+      {["homología", "afinidad", "inversión", "tangencias", pestana].map((s, i) => (
+        <text key={i} x={-350 + i * 140} y={-431} fontFamily="Sans800" fontSize={13} fill={i === 4 ? "white" : "#adb5bd"}>{s}</text>
+      ))}
+      {/* herramientas */}
+      <rect x={-358} y={-410} width={56} height={300} rx={12} fill="#26272d" />
+      {herramientas.map((d, i) => (
+        <g key={i} transform={`translate(-338,${-396 + i * 40})`}>
+          {i === 3 && <rect x={-8} y={-8} width={30} height={30} rx={7} fill="#2f6fd6" />}
+          <path d={d} fill="none" stroke="white" strokeWidth={2.5} />
+        </g>
+      ))}
+      {/* lámina */}
+      <g transform="translate(-150,-412)">
+        <rect x={0} y={0} width={300} height={380} fill="white" />
+        <rect x={12} y={12} width={276} height={356} fill="none" stroke="#adb5bd" strokeWidth={1.5} />
+        {children}
+      </g>
+      <rect x={110} y={-60} width={240} height={26} rx={13} fill="#26272d" />
+      <text x={230} y={-42} textAnchor="middle" fontFamily="Sans800" fontSize={13} fill="#adb5bd">LÁPIZ 0,25 · 2H  H  HB</text>
+      {/* teclado */}
+      <path d="M-430,0 L430,0 L470,40 L-470,40 Z" fill="#c9ccd3" stroke="#2b2233" strokeWidth={5} />
+      <rect x={-60} y={6} width={120} height={10} rx={5} fill="#a5a9b2" />
+      {/* URL */}
+      <g transform="translate(0,-530)">
+        <rect x={-170} y={-28} width={340} height={50} rx={25} fill="#ffd43b" stroke="#2b2233" strokeWidth={5} />
+        <text x={0} y={8} textAnchor="middle" fontFamily="Rotulo" fontSize={32} fill="#2b2233">danidemiguel.com</text>
+      </g>
+    </g>
+  );
+};
