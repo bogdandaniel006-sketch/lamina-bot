@@ -63,3 +63,5 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 ## Temas ya hechos (indica si el final es «historia pura» o «web»)
 - tales_piramide · (historia pura) Tales mide la Gran Pirámide con la sombra de un bastón (triángulos semejantes)
 - torre_eiffel · (historia pura) la Torre Eiffel crece en verano por la dilatación del hierro
+- abejas_hexagono · (web) las abejas y el hexágono: solo 3 polígonos teselan y el hexágono gasta menos cera; Pappus y Hales; trazar el hexágono con compás (lado = radio)
+- eratostenes_tierra · (historia pura) Eratóstenes mide la Tierra con la sombra de un palo en Alejandría y el pozo de Siena (ángulos entre paralelas, 1/50 de vuelta)

@@ -1,0 +1,18 @@
+{
+  "titulo": "Las abejas y el hexágono",
+  "tipo": "dato",
+  "web": true,
+  "descripcion_tiktok": "Las abejas saben más geometría de lo que crees 🐝⬡ #dibujotecnico #geometria #curiosidades #abejas #PAU",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Sabías que las abejas son unas expertas en geometría?",
+    "Sus panales están hechos de celdas hexagonales, casi todas iguales.",
+    "Para fabricar la cera tienen que comer muchísima miel, así que no pueden desperdiciarla.",
+    "Solo tres polígonos regulares cubren el plano sin dejar huecos: el triángulo, el cuadrado y el hexágono.",
+    "Y de los tres, el hexágono es el que encierra más espacio con menos pared.",
+    "Pappus de Alejandría ya lo admiraba en la Antigüedad, y en 1999 el matemático Thomas Hales lo demostró.",
+    "¿Y tú sabrías trazar un hexágono regular con compás? Su lado mide lo mismo que el radio.",
+    "En danidemiguel.com tienes una mesa de dibujo online con compás, escuadra y cartabón para practicarlo gratis."
+  ]
+}

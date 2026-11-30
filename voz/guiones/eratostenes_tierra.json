@@ -1,0 +1,17 @@
+{
+  "titulo": "Eratóstenes midió la Tierra con un palo",
+  "tipo": "dato",
+  "descripcion_tiktok": "Hace más de 2.200 años midió la Tierra con un palo y una sombra 🌍📐 #dibujotecnico #geometria #curiosidades #historia #PAU",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Sabías que hace más de 2.200 años alguien midió la Tierra con un palo?",
+    "Fue Eratóstenes, el director de la gran Biblioteca de Alejandría, en Egipto.",
+    "Según cuentan, en Siena, al mediodía del solsticio de verano, el sol llegaba al fondo de los pozos.",
+    "Ese mismo día, en Alejandría, más al norte, un palo vertical sí hacía sombra: unos siete grados.",
+    "Como los rayos del sol llegan paralelos, ese ángulo también separa las dos ciudades en el centro de la Tierra.",
+    "Y siete grados es, más o menos, la cincuentava parte de una vuelta completa.",
+    "Así que multiplicó por cincuenta la distancia entre las dos ciudades.",
+    "Y obtuvo un tamaño de la Tierra asombrosamente cercano al real, solo con ángulos entre paralelas."
+  ]
+}
