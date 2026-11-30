@@ -1,0 +1,671 @@
+{
+ "duracion": 45.093,
+ "frases": [
+  {
+   "texto": "¿Sabías que hace más de 2.200 años alguien midió la Tierra con un palo?",
+   "desde": 0.0,
+   "hasta": 4.238,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.418
+    },
+    {
+     "p": "que",
+     "desde": 0.464,
+     "hasta": 0.534
+    },
+    {
+     "p": "hace",
+     "desde": 0.569,
+     "hasta": 0.731
+    },
+    {
+     "p": "más",
+     "desde": 0.778,
+     "hasta": 0.929
+    },
+    {
+     "p": "de",
+     "desde": 0.987,
+     "hasta": 1.057
+    },
+    {
+     "p": "2.200",
+     "desde": 1.173,
+     "hasta": 1.916
+    },
+    {
+     "p": "años",
+     "desde": 1.974,
+     "hasta": 2.31
+    },
+    {
+     "p": "alguien",
+     "desde": 2.392,
+     "hasta": 2.67
+    },
+    {
+     "p": "midió",
+     "desde": 2.74,
+     "hasta": 3.007
+    },
+    {
+     "p": "la",
+     "desde": 3.053,
+     "hasta": 3.123
+    },
+    {
+     "p": "Tierra",
+     "desde": 3.181,
+     "hasta": 3.46
+    },
+    {
+     "p": "con",
+     "desde": 3.506,
+     "hasta": 3.611
+    },
+    {
+     "p": "un",
+     "desde": 3.669,
+     "hasta": 3.715
+    },
+    {
+     "p": "palo?",
+     "desde": 3.773,
+     "hasta": 4.238
+    }
+   ]
+  },
+  {
+   "texto": "Fue Eratóstenes, el director de la gran Biblioteca de Alejandría, en Egipto.",
+   "desde": 4.656,
+   "hasta": 9.439,
+   "palabras": [
+    {
+     "p": "Fue",
+     "desde": 4.656,
+     "hasta": 5.062
+    },
+    {
+     "p": "Eratóstenes,",
+     "desde": 5.294,
+     "hasta": 6.269
+    },
+    {
+     "p": "el",
+     "desde": 6.385,
+     "hasta": 6.49
+    },
+    {
+     "p": "director",
+     "desde": 6.56,
+     "hasta": 6.966
+    },
+    {
+     "p": "de",
+     "desde": 7.024,
+     "hasta": 7.082
+    },
+    {
+     "p": "la",
+     "desde": 7.129,
+     "hasta": 7.187
+    },
+    {
+     "p": "gran",
+     "desde": 7.233,
+     "hasta": 7.407
+    },
+    {
+     "p": "Biblioteca",
+     "desde": 7.465,
+     "hasta": 7.999
+    },
+    {
+     "p": "de",
+     "desde": 8.034,
+     "hasta": 8.092
+    },
+    {
+     "p": "Alejandría,",
+     "desde": 8.127,
+     "hasta": 8.673
+    },
+    {
+     "p": "en",
+     "desde": 8.696,
+     "hasta": 8.754
+    },
+    {
+     "p": "Egipto.",
+     "desde": 8.812,
+     "hasta": 9.439
+    }
+   ]
+  },
+  {
+   "texto": "Según cuentan, en Siena, al mediodía del solsticio de verano, el sol llegaba al fondo de los pozos.",
+   "desde": 9.752,
+   "hasta": 15.592,
+   "palabras": [
+    {
+     "p": "Según",
+     "desde": 9.752,
+     "hasta": 10.043
+    },
+    {
+     "p": "cuentan,",
+     "desde": 10.089,
+     "hasta": 10.519
+    },
+    {
+     "p": "en",
+     "desde": 10.542,
+     "hasta": 10.623
+    },
+    {
+     "p": "Siena,",
+     "desde": 10.704,
+     "hasta": 11.227
+    },
+    {
+     "p": "al",
+     "desde": 11.389,
+     "hasta": 11.505
+    },
+    {
+     "p": "mediodía",
+     "desde": 11.564,
+     "hasta": 11.981
+    },
+    {
+     "p": "del",
+     "desde": 12.028,
+     "hasta": 12.144
+    },
+    {
+     "p": "solsticio",
+     "desde": 12.202,
+     "hasta": 12.748
+    },
+    {
+     "p": "de",
+     "desde": 12.783,
+     "hasta": 12.841
+    },
+    {
+     "p": "verano,",
+     "desde": 12.875,
+     "hasta": 13.375
+    },
+    {
+     "p": "el",
+     "desde": 13.572,
+     "hasta": 13.7
+    },
+    {
+     "p": "sol",
+     "desde": 13.769,
+     "hasta": 13.932
+    },
+    {
+     "p": "llegaba",
+     "desde": 13.967,
+     "hasta": 14.327
+    },
+    {
+     "p": "al",
+     "desde": 14.35,
+     "hasta": 14.431
+    },
+    {
+     "p": "fondo",
+     "desde": 14.513,
+     "hasta": 14.768
+    },
+    {
+     "p": "de",
+     "desde": 14.815,
+     "hasta": 14.861
+    },
+    {
+     "p": "los",
+     "desde": 14.896,
+     "hasta": 15.012
+    },
+    {
+     "p": "pozos.",
+     "desde": 15.07,
+     "hasta": 15.592
+    }
+   ]
+  },
+  {
+   "texto": "Ese mismo día, en Alejandría, más al norte, un palo vertical sí hacía sombra: unos siete grados.",
+   "desde": 15.906,
+   "hasta": 22.558,
+   "palabras": [
+    {
+     "p": "Ese",
+     "desde": 15.906,
+     "hasta": 16.173
+    },
+    {
+     "p": "mismo",
+     "desde": 16.231,
+     "hasta": 16.568
+    },
+    {
+     "p": "día,",
+     "desde": 16.614,
+     "hasta": 16.858
+    },
+    {
+     "p": "en",
+     "desde": 16.881,
+     "hasta": 16.962
+    },
+    {
+     "p": "Alejandría,",
+     "desde": 17.032,
+     "hasta": 17.624
+    },
+    {
+     "p": "más",
+     "desde": 17.659,
+     "hasta": 17.822
+    },
+    {
+     "p": "al",
+     "desde": 17.88,
+     "hasta": 17.949
+    },
+    {
+     "p": "norte,",
+     "desde": 18.019,
+     "hasta": 18.541
+    },
+    {
+     "p": "un",
+     "desde": 18.774,
+     "hasta": 18.89
+    },
+    {
+     "p": "palo",
+     "desde": 18.983,
+     "hasta": 19.284
+    },
+    {
+     "p": "vertical",
+     "desde": 19.331,
+     "hasta": 19.83
+    },
+    {
+     "p": "sí",
+     "desde": 19.923,
+     "hasta": 20.109
+    },
+    {
+     "p": "hacía",
+     "desde": 20.178,
+     "hasta": 20.492
+    },
+    {
+     "p": "sombra:",
+     "desde": 20.55,
+     "hasta": 21.049
+    },
+    {
+     "p": "unos",
+     "desde": 21.409,
+     "hasta": 21.653
+    },
+    {
+     "p": "siete",
+     "desde": 21.688,
+     "hasta": 21.966
+    },
+    {
+     "p": "grados.",
+     "desde": 22.013,
+     "hasta": 22.558
+    }
+   ]
+  },
+  {
+   "texto": "Como los rayos del sol llegan paralelos, ese ángulo también separa las dos ciudades en el centro de la Tierra.",
+   "desde": 22.825,
+   "hasta": 29.245,
+   "palabras": [
+    {
+     "p": "Como",
+     "desde": 22.825,
+     "hasta": 23.069
+    },
+    {
+     "p": "los",
+     "desde": 23.116,
+     "hasta": 23.232
+    },
+    {
+     "p": "rayos",
+     "desde": 23.301,
+     "hasta": 23.58
+    },
+    {
+     "p": "del",
+     "desde": 23.627,
+     "hasta": 23.743
+    },
+    {
+     "p": "sol",
+     "desde": 23.789,
+     "hasta": 23.986
+    },
+    {
+     "p": "llegan",
+     "desde": 24.044,
+     "hasta": 24.335
+    },
+    {
+     "p": "paralelos,",
+     "desde": 24.393,
+     "hasta": 25.147
+    },
+    {
+     "p": "ese",
+     "desde": 25.38,
+     "hasta": 25.612
+    },
+    {
+     "p": "ángulo",
+     "desde": 25.67,
+     "hasta": 26.018
+    },
+    {
+     "p": "también",
+     "desde": 26.076,
+     "hasta": 26.401
+    },
+    {
+     "p": "separa",
+     "desde": 26.471,
+     "hasta": 26.854
+    },
+    {
+     "p": "las",
+     "desde": 26.924,
+     "hasta": 27.075
+    },
+    {
+     "p": "dos",
+     "desde": 27.156,
+     "hasta": 27.342
+    },
+    {
+     "p": "ciudades",
+     "desde": 27.377,
+     "hasta": 27.899
+    },
+    {
+     "p": "en",
+     "desde": 27.957,
+     "hasta": 28.015
+    },
+    {
+     "p": "el",
+     "desde": 28.073,
+     "hasta": 28.131
+    },
+    {
+     "p": "centro",
+     "desde": 28.178,
+     "hasta": 28.491
+    },
+    {
+     "p": "de",
+     "desde": 28.538,
+     "hasta": 28.584
+    },
+    {
+     "p": "la",
+     "desde": 28.619,
+     "hasta": 28.688
+    },
+    {
+     "p": "Tierra.",
+     "desde": 28.747,
+     "hasta": 29.245
+    }
+   ]
+  },
+  {
+   "texto": "Y siete grados es, más o menos, la cincuentava parte de una vuelta completa.",
+   "desde": 29.663,
+   "hasta": 34.191,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 29.663,
+     "hasta": 29.756
+    },
+    {
+     "p": "siete",
+     "desde": 29.872,
+     "hasta": 30.139
+    },
+    {
+     "p": "grados",
+     "desde": 30.186,
+     "hasta": 30.569
+    },
+    {
+     "p": "es,",
+     "desde": 30.685,
+     "hasta": 30.836
+    },
+    {
+     "p": "más",
+     "desde": 30.871,
+     "hasta": 31.033
+    },
+    {
+     "p": "o",
+     "desde": 31.103,
+     "hasta": 31.126
+    },
+    {
+     "p": "menos,",
+     "desde": 31.173,
+     "hasta": 31.672
+    },
+    {
+     "p": "la",
+     "desde": 31.869,
+     "hasta": 31.974
+    },
+    {
+     "p": "cincuentava",
+     "desde": 32.02,
+     "hasta": 32.601
+    },
+    {
+     "p": "parte",
+     "desde": 32.659,
+     "hasta": 32.949
+    },
+    {
+     "p": "de",
+     "desde": 32.995,
+     "hasta": 33.042
+    },
+    {
+     "p": "una",
+     "desde": 33.077,
+     "hasta": 33.204
+    },
+    {
+     "p": "vuelta",
+     "desde": 33.251,
+     "hasta": 33.518
+    },
+    {
+     "p": "completa.",
+     "desde": 33.564,
+     "hasta": 34.191
+    }
+   ]
+  },
+  {
+   "texto": "Así que multiplicó por cincuenta la distancia entre las dos ciudades.",
+   "desde": 34.551,
+   "hasta": 38.44,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 34.551,
+     "hasta": 34.83
+    },
+    {
+     "p": "que",
+     "desde": 34.888,
+     "hasta": 34.969
+    },
+    {
+     "p": "multiplicó",
+     "desde": 35.027,
+     "hasta": 35.584
+    },
+    {
+     "p": "por",
+     "desde": 35.642,
+     "hasta": 35.77
+    },
+    {
+     "p": "cincuenta",
+     "desde": 35.817,
+     "hasta": 36.258
+    },
+    {
+     "p": "la",
+     "desde": 36.304,
+     "hasta": 36.362
+    },
+    {
+     "p": "distancia",
+     "desde": 36.409,
+     "hasta": 36.931
+    },
+    {
+     "p": "entre",
+     "desde": 36.966,
+     "hasta": 37.221
+    },
+    {
+     "p": "las",
+     "desde": 37.279,
+     "hasta": 37.43
+    },
+    {
+     "p": "dos",
+     "desde": 37.5,
+     "hasta": 37.697
+    },
+    {
+     "p": "ciudades.",
+     "desde": 37.744,
+     "hasta": 38.44
+    }
+   ]
+  },
+  {
+   "texto": "Y obtuvo un tamaño de la Tierra asombrosamente cercano al real, solo con ángulos entre paralelas.",
+   "desde": 39.021,
+   "hasta": 45.093,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 39.021,
+     "hasta": 39.102
+    },
+    {
+     "p": "obtuvo",
+     "desde": 39.172,
+     "hasta": 39.543
+    },
+    {
+     "p": "un",
+     "desde": 39.601,
+     "hasta": 39.683
+    },
+    {
+     "p": "tamaño",
+     "desde": 39.752,
+     "hasta": 40.135
+    },
+    {
+     "p": "de",
+     "desde": 40.17,
+     "hasta": 40.228
+    },
+    {
+     "p": "la",
+     "desde": 40.275,
+     "hasta": 40.333
+    },
+    {
+     "p": "Tierra",
+     "desde": 40.391,
+     "hasta": 40.67
+    },
+    {
+     "p": "asombrosamente",
+     "desde": 40.693,
+     "hasta": 41.54
+    },
+    {
+     "p": "cercano",
+     "desde": 41.587,
+     "hasta": 41.993
+    },
+    {
+     "p": "al",
+     "desde": 42.016,
+     "hasta": 42.074
+    },
+    {
+     "p": "real,",
+     "desde": 42.19,
+     "hasta": 42.666
+    },
+    {
+     "p": "solo",
+     "desde": 42.933,
+     "hasta": 43.224
+    },
+    {
+     "p": "con",
+     "desde": 43.282,
+     "hasta": 43.433
+    },
+    {
+     "p": "ángulos",
+     "desde": 43.491,
+     "hasta": 43.839
+    },
+    {
+     "p": "entre",
+     "desde": 43.909,
+     "hasta": 44.141
+    },
+    {
+     "p": "paralelas.",
+     "desde": 44.176,
+     "hasta": 45.093
+    }
+   ]
+  }
+ ]
+}
