@@ -1,0 +1,641 @@
+{
+ "duracion": 49.644,
+ "frases": [
+  {
+   "texto": "¿Sabías que las abejas son unas expertas en geometría?",
+   "desde": 0.0,
+   "hasta": 3.518,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.639
+    },
+    {
+     "p": "que",
+     "desde": 0.697,
+     "hasta": 0.789
+    },
+    {
+     "p": "las",
+     "desde": 0.848,
+     "hasta": 0.987
+    },
+    {
+     "p": "abejas",
+     "desde": 1.057,
+     "hasta": 1.463
+    },
+    {
+     "p": "son",
+     "desde": 1.498,
+     "hasta": 1.66
+    },
+    {
+     "p": "unas",
+     "desde": 1.776,
+     "hasta": 1.985
+    },
+    {
+     "p": "expertas",
+     "desde": 2.067,
+     "hasta": 2.566
+    },
+    {
+     "p": "en",
+     "desde": 2.612,
+     "hasta": 2.67
+    },
+    {
+     "p": "geometría?",
+     "desde": 2.728,
+     "hasta": 3.518
+    }
+   ]
+  },
+  {
+   "texto": "Sus panales están hechos de celdas hexagonales, casi todas iguales.",
+   "desde": 4.005,
+   "hasta": 8.057,
+   "palabras": [
+    {
+     "p": "Sus",
+     "desde": 4.005,
+     "hasta": 4.238
+    },
+    {
+     "p": "panales",
+     "desde": 4.284,
+     "hasta": 4.76
+    },
+    {
+     "p": "están",
+     "desde": 4.83,
+     "hasta": 5.085
+    },
+    {
+     "p": "hechos",
+     "desde": 5.143,
+     "hasta": 5.399
+    },
+    {
+     "p": "de",
+     "desde": 5.468,
+     "hasta": 5.561
+    },
+    {
+     "p": "celdas",
+     "desde": 5.608,
+     "hasta": 5.979
+    },
+    {
+     "p": "hexagonales,",
+     "desde": 6.026,
+     "hasta": 6.815
+    },
+    {
+     "p": "casi",
+     "desde": 6.838,
+     "hasta": 7.07
+    },
+    {
+     "p": "todas",
+     "desde": 7.129,
+     "hasta": 7.396
+    },
+    {
+     "p": "iguales.",
+     "desde": 7.454,
+     "hasta": 8.057
+    }
+   ]
+  },
+  {
+   "texto": "Para fabricar la cera tienen que comer muchísima miel, así que no pueden desperdiciarla.",
+   "desde": 8.371,
+   "hasta": 13.944,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 8.371,
+     "hasta": 8.557
+    },
+    {
+     "p": "fabricar",
+     "desde": 8.615,
+     "hasta": 9.044
+    },
+    {
+     "p": "la",
+     "desde": 9.137,
+     "hasta": 9.218
+    },
+    {
+     "p": "cera",
+     "desde": 9.265,
+     "hasta": 9.52
+    },
+    {
+     "p": "tienen",
+     "desde": 9.613,
+     "hasta": 9.892
+    },
+    {
+     "p": "que",
+     "desde": 9.95,
+     "hasta": 10.031
+    },
+    {
+     "p": "comer",
+     "desde": 10.077,
+     "hasta": 10.321
+    },
+    {
+     "p": "muchísima",
+     "desde": 10.391,
+     "hasta": 11.053
+    },
+    {
+     "p": "miel,",
+     "desde": 11.099,
+     "hasta": 11.552
+    },
+    {
+     "p": "así",
+     "desde": 11.784,
+     "hasta": 12.132
+    },
+    {
+     "p": "que",
+     "desde": 12.225,
+     "hasta": 12.318
+    },
+    {
+     "p": "no",
+     "desde": 12.399,
+     "hasta": 12.492
+    },
+    {
+     "p": "pueden",
+     "desde": 12.539,
+     "hasta": 12.864
+    },
+    {
+     "p": "desperdiciarla.",
+     "desde": 12.922,
+     "hasta": 13.944
+    }
+   ]
+  },
+  {
+   "texto": "Solo tres polígonos regulares cubren el plano sin dejar huecos: el triángulo, el cuadrado y el hexágono.",
+   "desde": 14.362,
+   "hasta": 21.618,
+   "palabras": [
+    {
+     "p": "Solo",
+     "desde": 14.362,
+     "hasta": 14.64
+    },
+    {
+     "p": "tres",
+     "desde": 14.71,
+     "hasta": 14.965
+    },
+    {
+     "p": "polígonos",
+     "desde": 15.035,
+     "hasta": 15.534
+    },
+    {
+     "p": "regulares",
+     "desde": 15.604,
+     "hasta": 16.138
+    },
+    {
+     "p": "cubren",
+     "desde": 16.196,
+     "hasta": 16.591
+    },
+    {
+     "p": "el",
+     "desde": 16.672,
+     "hasta": 16.753
+    },
+    {
+     "p": "plano",
+     "desde": 16.823,
+     "hasta": 17.125
+    },
+    {
+     "p": "sin",
+     "desde": 17.183,
+     "hasta": 17.31
+    },
+    {
+     "p": "dejar",
+     "desde": 17.357,
+     "hasta": 17.601
+    },
+    {
+     "p": "huecos:",
+     "desde": 17.636,
+     "hasta": 18.274
+    },
+    {
+     "p": "el",
+     "desde": 18.437,
+     "hasta": 18.564
+    },
+    {
+     "p": "triángulo,",
+     "desde": 18.657,
+     "hasta": 19.423
+    },
+    {
+     "p": "el",
+     "desde": 19.54,
+     "hasta": 19.702
+    },
+    {
+     "p": "cuadrado",
+     "desde": 19.772,
+     "hasta": 20.352
+    },
+    {
+     "p": "y",
+     "desde": 20.492,
+     "hasta": 20.608
+    },
+    {
+     "p": "el",
+     "desde": 20.689,
+     "hasta": 20.782
+    },
+    {
+     "p": "hexágono.",
+     "desde": 20.828,
+     "hasta": 21.618
+    }
+   ]
+  },
+  {
+   "texto": "Y de los tres, el hexágono es el que encierra más espacio con menos pared.",
+   "desde": 21.978,
+   "hasta": 26.715,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 21.978,
+     "hasta": 22.094
+    },
+    {
+     "p": "de",
+     "desde": 22.21,
+     "hasta": 22.256
+    },
+    {
+     "p": "los",
+     "desde": 22.314,
+     "hasta": 22.454
+    },
+    {
+     "p": "tres,",
+     "desde": 22.5,
+     "hasta": 23.011
+    },
+    {
+     "p": "el",
+     "desde": 23.15,
+     "hasta": 23.278
+    },
+    {
+     "p": "hexágono",
+     "desde": 23.313,
+     "hasta": 23.858
+    },
+    {
+     "p": "es",
+     "desde": 23.928,
+     "hasta": 24.009
+    },
+    {
+     "p": "el",
+     "desde": 24.091,
+     "hasta": 24.16
+    },
+    {
+     "p": "que",
+     "desde": 24.218,
+     "hasta": 24.288
+    },
+    {
+     "p": "encierra",
+     "desde": 24.311,
+     "hasta": 24.764
+    },
+    {
+     "p": "más",
+     "desde": 24.834,
+     "hasta": 25.019
+    },
+    {
+     "p": "espacio",
+     "desde": 25.089,
+     "hasta": 25.565
+    },
+    {
+     "p": "con",
+     "desde": 25.612,
+     "hasta": 25.751
+    },
+    {
+     "p": "menos",
+     "desde": 25.844,
+     "hasta": 26.146
+    },
+    {
+     "p": "pared.",
+     "desde": 26.192,
+     "hasta": 26.715
+    }
+   ]
+  },
+  {
+   "texto": "Pappus de Alejandría ya lo admiraba en la Antigüedad, y en 1999 el matemático Thomas Hales lo demostró.",
+   "desde": 27.492,
+   "hasta": 35.967,
+   "palabras": [
+    {
+     "p": "Pappus",
+     "desde": 27.492,
+     "hasta": 27.945
+    },
+    {
+     "p": "de",
+     "desde": 27.992,
+     "hasta": 28.05
+    },
+    {
+     "p": "Alejandría",
+     "desde": 28.084,
+     "hasta": 28.735
+    },
+    {
+     "p": "ya",
+     "desde": 29.002,
+     "hasta": 29.141
+    },
+    {
+     "p": "lo",
+     "desde": 29.199,
+     "hasta": 29.269
+    },
+    {
+     "p": "admiraba",
+     "desde": 29.304,
+     "hasta": 29.768
+    },
+    {
+     "p": "en",
+     "desde": 29.791,
+     "hasta": 29.838
+    },
+    {
+     "p": "la",
+     "desde": 29.896,
+     "hasta": 29.942
+    },
+    {
+     "p": "Antigüedad,",
+     "desde": 29.965,
+     "hasta": 30.685
+    },
+    {
+     "p": "y",
+     "desde": 30.882,
+     "hasta": 30.964
+    },
+    {
+     "p": "en",
+     "desde": 31.045,
+     "hasta": 31.103
+    },
+    {
+     "p": "1999",
+     "desde": 31.184,
+     "hasta": 32.554
+    },
+    {
+     "p": "el",
+     "desde": 32.972,
+     "hasta": 33.123
+    },
+    {
+     "p": "matemático",
+     "desde": 33.181,
+     "hasta": 33.82
+    },
+    {
+     "p": "Thomas",
+     "desde": 33.959,
+     "hasta": 34.342
+    },
+    {
+     "p": "Hales",
+     "desde": 34.458,
+     "hasta": 34.864
+    },
+    {
+     "p": "lo",
+     "desde": 35.097,
+     "hasta": 35.213
+    },
+    {
+     "p": "demostró.",
+     "desde": 35.259,
+     "hasta": 35.967
+    }
+   ]
+  },
+  {
+   "texto": "¿Y tú sabrías trazar un hexágono regular con compás? Su lado mide lo mismo que el radio.",
+   "desde": 36.455,
+   "hasta": 42.225,
+   "palabras": [
+    {
+     "p": "¿Y",
+     "desde": 36.455,
+     "hasta": 36.676
+    },
+    {
+     "p": "tú",
+     "desde": 36.757,
+     "hasta": 36.861
+    },
+    {
+     "p": "sabrías",
+     "desde": 36.943,
+     "hasta": 37.314
+    },
+    {
+     "p": "trazar",
+     "desde": 37.372,
+     "hasta": 37.697
+    },
+    {
+     "p": "un",
+     "desde": 37.767,
+     "hasta": 37.848
+    },
+    {
+     "p": "hexágono",
+     "desde": 37.883,
+     "hasta": 38.452
+    },
+    {
+     "p": "regular",
+     "desde": 38.533,
+     "hasta": 38.882
+    },
+    {
+     "p": "con",
+     "desde": 38.94,
+     "hasta": 39.044
+    },
+    {
+     "p": "compás?",
+     "desde": 39.102,
+     "hasta": 39.752
+    },
+    {
+     "p": "Su",
+     "desde": 40.414,
+     "hasta": 40.565
+    },
+    {
+     "p": "lado",
+     "desde": 40.623,
+     "hasta": 40.82
+    },
+    {
+     "p": "mide",
+     "desde": 40.878,
+     "hasta": 41.064
+    },
+    {
+     "p": "lo",
+     "desde": 41.111,
+     "hasta": 41.157
+    },
+    {
+     "p": "mismo",
+     "desde": 41.192,
+     "hasta": 41.459
+    },
+    {
+     "p": "que",
+     "desde": 41.494,
+     "hasta": 41.563
+    },
+    {
+     "p": "el",
+     "desde": 41.587,
+     "hasta": 41.633
+    },
+    {
+     "p": "radio.",
+     "desde": 41.703,
+     "hasta": 42.225
+    }
+   ]
+  },
+  {
+   "texto": "En danidemiguel.com tienes una mesa de dibujo online con compás, escuadra y cartabón para practicarlo gratis.",
+   "desde": 42.457,
+   "hasta": 49.644,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 42.457,
+     "hasta": 42.632
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 42.701,
+     "hasta": 44.048
+    },
+    {
+     "p": "tienes",
+     "desde": 44.28,
+     "hasta": 44.582
+    },
+    {
+     "p": "una",
+     "desde": 44.652,
+     "hasta": 44.756
+    },
+    {
+     "p": "mesa",
+     "desde": 44.803,
+     "hasta": 45.012
+    },
+    {
+     "p": "de",
+     "desde": 45.058,
+     "hasta": 45.128
+    },
+    {
+     "p": "dibujo",
+     "desde": 45.186,
+     "hasta": 45.569
+    },
+    {
+     "p": "online",
+     "desde": 45.604,
+     "hasta": 45.929
+    },
+    {
+     "p": "con",
+     "desde": 45.964,
+     "hasta": 46.103
+    },
+    {
+     "p": "compás,",
+     "desde": 46.161,
+     "hasta": 46.707
+    },
+    {
+     "p": "escuadra",
+     "desde": 46.869,
+     "hasta": 47.403
+    },
+    {
+     "p": "y",
+     "desde": 47.438,
+     "hasta": 47.461
+    },
+    {
+     "p": "cartabón",
+     "desde": 47.519,
+     "hasta": 47.972
+    },
+    {
+     "p": "para",
+     "desde": 48.03,
+     "hasta": 48.204
+    },
+    {
+     "p": "practicarlo",
+     "desde": 48.251,
+     "hasta": 48.878
+    },
+    {
+     "p": "gratis.",
+     "desde": 48.924,
+     "hasta": 49.644
+    }
+   ]
+  }
+ ]
+}
