@@ -1,8 +1,8 @@
 # Guía para hacer un vídeo nuevo (leer SOLO esto)
 
 ## Qué publicamos (desde diciembre 2026)
-- **1 vídeo al día.** Seis días de cada siete: formato **GUÍA** (abajo). Los **domingos**: un **dato curioso**
-  (formato antiguo, ver «Formato dato curioso»).
+- **1 publicación al día.** De lunes a viernes: vídeo en formato **GUÍA** (abajo). **Sábados**: carrusel (lo hace el
+  bot, sin vídeo). **Domingos**: vídeo de **dato curioso** (formato antiguo, ver «Formato dato curioso»).
 - **Nunca repetir**: ni el mismo vídeo, ni el mismo tema, ni un título parecido a uno de «Temas ya hechos». TikTok
   reparte menos las cuentas que resuben contenido. Cada vídeo se lanza UNA sola vez.
 - Por qué: los vídeos de curiosidades se quedaban en ~200 visitas; lo que hizo crecer la cuenta (miles de visitas)
