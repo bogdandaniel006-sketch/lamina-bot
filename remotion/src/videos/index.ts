@@ -4,5 +4,7 @@ import { tales_piramide } from "./tales_piramide";
 import { torre_eiffel } from "./torre_eiffel";
 import { abejas_hexagono } from "./abejas_hexagono";
 import { eratostenes_tierra } from "./eratostenes_tierra";
+import { panteon_roma } from "./panteon_roma";
+import { arco_gotico } from "./arco_gotico";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico];

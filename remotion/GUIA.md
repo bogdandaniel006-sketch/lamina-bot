@@ -42,7 +42,7 @@ dice la voz**. Subtítulos de una línea arriba (automáticos). La tarjeta final
 3. Añadir el import y el id a `remotion/src/videos/index.ts`.
 
 ## Piezas disponibles (`src/lib.tsx`)
-- `Personaje` x, y (pies), tipo `tales|egipcio|ingeniero|obrero|nina`, mira 1/-1, andando, brazo
+- `Personaje` x, y (pies), tipo `tales|egipcio|ingeniero|obrero|nina|romano|maestro`, mira 1/-1, andando, brazo
   `abajo|señalar|arriba|baston`, boca `cerrada|hablando|sonrisa|o`, escala. Puedes añadir tipos nuevos en lib.tsx
   (mismo estilo: contorno #2b2233 de 4 px, colores planos) sin romper los existentes.
 - `Etiqueta` x, y, texto, sub, desde, hasta, color, tam, hacia=[x,y] (línea guía).
@@ -65,3 +65,5 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - torre_eiffel · (historia pura) la Torre Eiffel crece en verano por la dilatación del hierro
 - abejas_hexagono · (web) las abejas y el hexágono: solo 3 polígonos teselan y el hexágono gasta menos cera; Pappus y Hales; trazar el hexágono con compás (lado = radio)
 - eratostenes_tierra · (historia pura) Eratóstenes mide la Tierra con la sombra de un palo en Alejandría y el pozo de Siena (ángulos entre paralelas, 1/50 de vuelta)
+- panteon_roma · (historia pura) el Panteón de Roma: 43 m de diámetro = 43 m de alto, cabe una esfera; hormigón más ligero arriba (piedra pómez), casetones, óculo de 9 m por el que entra la lluvia; mayor cúpula de hormigón sin armar
+- arco_gotico · (web) las catedrales góticas se trazaban a tamaño real en suelos de yeso; plantillas de cantero; arco apuntado = 2 arcos (radio = luz), empuja menos a los lados, arbotantes y vidrieras; trazarlo con compás
