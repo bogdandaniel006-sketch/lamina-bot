@@ -6,5 +6,6 @@ import { abejas_hexagono } from "./abejas_hexagono";
 import { eratostenes_tierra } from "./eratostenes_tierra";
 import { panteon_roma } from "./panteon_roma";
 import { arco_gotico } from "./arco_gotico";
+import { pau_dt_3_pasos } from "./pau_dt_3_pasos";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos];

@@ -1,12 +1,46 @@
 # Guía para hacer un vídeo nuevo (leer SOLO esto)
 
-Estilo que le gusta a Daniel (ver `src/videos/tales_piramide.tsx` y `src/videos/torre_eiffel.tsx` como modelo):
+## Qué publicamos (desde diciembre 2026)
+- **1 vídeo al día.** Seis días de cada siete: formato **GUÍA** (abajo). Los **domingos**: un **dato curioso**
+  (formato antiguo, ver «Formato dato curioso»).
+- **Nunca repetir**: ni el mismo vídeo, ni el mismo tema, ni un título parecido a uno de «Temas ya hechos». TikTok
+  reparte menos las cuentas que resuben contenido. Cada vídeo se lanza UNA sola vez.
+- Por qué: los vídeos de curiosidades se quedaban en ~200 visitas; lo que hizo crecer la cuenta (miles de visitas)
+  era contenido útil para estudiantes de Dibujo Técnico y PAU, que la gente guarda y comparte.
+
+## Formato GUÍA (el principal) — modelo: `src/videos/pau_dt_3_pasos.tsx`
+Un problema real de un estudiante de Dibujo Técnico / PAU y su solución en 3 pasos concretos que se pueden aplicar hoy.
+Temas: organizarse para el examen o la PAU, cómo estudiar DT, cómo entender diédrico/tangencias/normalización sin
+memorizar, cómo leer un enunciado, cómo no perder puntos por limpieza o cotas, qué hacer la semana/el día antes,
+cómo gestionar el tiempo en el examen, cómo practicar con exámenes de otros años, material imprescindible, errores
+típicos de un tema concreto y cómo evitarlos…
+- **Segundo 0**: título-promesa ENORME en pantalla (p. ej. «PAU DE DIBUJO TÉCNICO · prepárala en 3 pasos»,
+  «DIÉDRICO · entiéndelo en 3 pasos»). Que quien pasa el dedo sepa en 1 s qué gana quedándose.
+- **Guion (8 frases, ~110-125 palabras, ≈ 40 s)**:
+  1. Gancho con el problema + «guarda este vídeo» (en 2.ª persona: «Si tienes…», «Si te bloqueas con…»).
+  2. El error típico / por qué falla lo que hace casi todo el mundo.
+  3-6. «Paso uno / dos / tres: …» — acciones concretas, con verbo, que se puedan hacer hoy (puede haber una frase
+     extra que desarrolle un paso).
+  7. La web, SOLO si encaja de verdad con el problema (ver «Conectado con la web»); si no encaja, otro consejo.
+  8. «Guárdalo para … y sígueme para más trucos de dibujo técnico.»
+- **Mundo**: un único escenario persistente (habitación de estudio, aula, biblioteca, mesa de examen…) con una zona
+  por paso; la cámara viaja de una zona a otra; la estudiante (o el personaje que toque) va andando y señala.
+- Cada paso tiene un **objeto que muestra el resultado** (calendario rellenándose, montón de exámenes, lámina con
+  correcciones en rojo, lista que se tacha, cronómetro…) y una **insignia grande «1/2/3»** en el primer plano.
+- Final: marcapáginas grande «GUÁRDALO» + resumen de los 3 pasos en una línea.
+- Consejos honestos y generales: no inventes datos del examen (número de ejercicios, puntuaciones, fechas) porque
+  cambian según la comunidad; di «mira los exámenes de tu comunidad».
+- En el guion de voz: `"tipo": "guia"`.
+
+## Formato dato curioso (solo domingos)
+Estilo (ver `src/videos/tales_piramide.tsx` y `src/videos/torre_eiffel.tsx`):
 **un único mundo/paisaje a pantalla completa** que no desaparece; la cámara se mueve y hace zoom por él; los personajes
 y objetos **se quedan** y actúan (andan, señalan, hablan con bocadillos); los dibujos aparecen **ya enteros** (nunca
 trazados a mano); etiquetas tipo motion graphics con línea guía, contadores, tarjetas; todo **sincronizado con lo que
 dice la voz**. Subtítulos de una línea arriba (automáticos). La tarjeta final con danidemiguel.com sale sola en todos.
+También aquí, desde el segundo 0, un título grande con la pregunta-gancho.
 
-## Contenido
+## Contenido del dato curioso
 - **Solo datos curiosos** con gancho («¿Sabías que…?»), contados como una historia con personajes y un lugar. Temas:
   geometría, dibujo técnico, arquitectura, ingeniería, diseño, historia de la ciencia. Si encaja, al final un guiño a
   un concepto de Dibujo Técnico (p. ej. «la idea del teorema de Tales»). Nada de tutoriales paso a paso.
@@ -14,9 +48,9 @@ dice la voz**. Subtítulos de una línea arriba (automáticos). La tarjeta final
   cifra dudosa). Leyendas: «según cuentan».
 - 8 frases, unas 90-110 palabras (≈ 35-40 s de voz).
 
-## Dos tipos de final (cada día de vídeo: UNO de cada)
+## Tipos de final del dato curioso
 - **Historia pura**: las 8 frases cuentan el dato; al final solo la tarjeta automática de danidemiguel.com.
-- **Conectado con la web** (`"web": true` en el guion de voz): las frases 7 y 8 enlazan el dato con lo que se puede
+- **Conectado con la web** (también vale para la frase 7 de las GUÍAS) (`"web": true` en el guion de voz): las frases 7 y 8 enlazan el dato con lo que se puede
   hacer en la web, de forma natural y concreta, p. ej. «¿Y tú sabrías trazar esos triángulos semejantes? En
   danidemiguel.com tienes una mesa de dibujo online con compás, escuadra y cartabón para practicarlo gratis».
   En la escena aparece `PortatilLamina` (de lib.tsx) dentro del mundo (un personaje lo usa) con la construcción del
@@ -60,10 +94,11 @@ relanza (la voz ya queda guardada en `remotion/public/voz/` y no se vuelve a gas
 Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`video-remotion.yml`, inputs
 `video=<id>`, `modo=tiktok`): genera la voz de Luca (solo la primera vez), renderiza y lo manda a TikTok.
 
-## Temas ya hechos (indica si el final es «historia pura» o «web»)
+## Temas ya hechos (indica el formato/final; «(pendiente de publicar)» = escrito pero aún sin lanzar)
 - tales_piramide · (historia pura) Tales mide la Gran Pirámide con la sombra de un bastón (triángulos semejantes)
 - torre_eiffel · (historia pura) la Torre Eiffel crece en verano por la dilatación del hierro
 - abejas_hexagono · (web) las abejas y el hexágono: solo 3 polígonos teselan y el hexágono gasta menos cera; Pappus y Hales; trazar el hexágono con compás (lado = radio)
 - eratostenes_tierra · (historia pura) Eratóstenes mide la Tierra con la sombra de un palo en Alejandría y el pozo de Siena (ángulos entre paralelas, 1/50 de vuelta)
 - panteon_roma · (historia pura) el Panteón de Roma: 43 m de diámetro = 43 m de alto, cabe una esfera; hormigón más ligero arriba (piedra pómez), casetones, óculo de 9 m por el que entra la lluvia; mayor cúpula de hormigón sin armar
 - arco_gotico · (web) las catedrales góticas se trazaban a tamaño real en suelos de yeso; plantillas de cantero; arco apuntado = 2 arcos (radio = luz), empuja menos a los lados, arbotantes y vidrieras; trazarlo con compás
+- pau_dt_3_pasos · (guía, web) cómo preparar Dibujo Técnico para la PAU en 3 pasos: exámenes de otros años y qué se repite, calendario con un bloque al día y ejercicio cronometrado, corregir y lista de fallos (pendiente de publicar)
