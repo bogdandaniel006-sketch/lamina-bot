@@ -1,0 +1,666 @@
+{
+ "duracion": 48.344,
+ "frases": [
+  {
+   "texto": "¿Sabías que dentro del Panteón de Roma cabe una esfera perfecta?",
+   "desde": 0.0,
+   "hasta": 3.843,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.546
+    },
+    {
+     "p": "que",
+     "desde": 0.604,
+     "hasta": 0.685
+    },
+    {
+     "p": "dentro",
+     "desde": 0.731,
+     "hasta": 1.022
+    },
+    {
+     "p": "del",
+     "desde": 1.068,
+     "hasta": 1.173
+    },
+    {
+     "p": "Panteón",
+     "desde": 1.231,
+     "hasta": 1.625
+    },
+    {
+     "p": "de",
+     "desde": 1.683,
+     "hasta": 1.741
+    },
+    {
+     "p": "Roma",
+     "desde": 1.8,
+     "hasta": 2.043
+    },
+    {
+     "p": "cabe",
+     "desde": 2.101,
+     "hasta": 2.322
+    },
+    {
+     "p": "una",
+     "desde": 2.392,
+     "hasta": 2.566
+    },
+    {
+     "p": "esfera",
+     "desde": 2.589,
+     "hasta": 2.961
+    },
+    {
+     "p": "perfecta?",
+     "desde": 3.019,
+     "hasta": 3.843
+    }
+   ]
+  },
+  {
+   "texto": "Lo levantaron los romanos hace casi 1.900 años, en tiempos del emperador Adriano.",
+   "desde": 4.748,
+   "hasta": 10.507,
+   "palabras": [
+    {
+     "p": "Lo",
+     "desde": 4.748,
+     "hasta": 4.876
+    },
+    {
+     "p": "levantaron",
+     "desde": 4.934,
+     "hasta": 5.41
+    },
+    {
+     "p": "los",
+     "desde": 5.457,
+     "hasta": 5.573
+    },
+    {
+     "p": "romanos",
+     "desde": 5.619,
+     "hasta": 6.037
+    },
+    {
+     "p": "hace",
+     "desde": 6.095,
+     "hasta": 6.293
+    },
+    {
+     "p": "casi",
+     "desde": 6.339,
+     "hasta": 6.606
+    },
+    {
+     "p": "1.900",
+     "desde": 6.722,
+     "hasta": 7.442
+    },
+    {
+     "p": "años,",
+     "desde": 7.512,
+     "hasta": 8.069
+    },
+    {
+     "p": "en",
+     "desde": 8.382,
+     "hasta": 8.522
+    },
+    {
+     "p": "tiempos",
+     "desde": 8.591,
+     "hasta": 8.986
+    },
+    {
+     "p": "del",
+     "desde": 9.044,
+     "hasta": 9.16
+    },
+    {
+     "p": "emperador",
+     "desde": 9.207,
+     "hasta": 9.764
+    },
+    {
+     "p": "Adriano.",
+     "desde": 9.822,
+     "hasta": 10.507
+    }
+   ]
+  },
+  {
+   "texto": "Su cúpula mide unos 43 metros de diámetro, y del suelo a la cima hay justo la misma altura.",
+   "desde": 11.169,
+   "hasta": 18.298,
+   "palabras": [
+    {
+     "p": "Su",
+     "desde": 11.169,
+     "hasta": 11.331
+    },
+    {
+     "p": "cúpula",
+     "desde": 11.378,
+     "hasta": 11.831
+    },
+    {
+     "p": "mide",
+     "desde": 12.144,
+     "hasta": 12.434
+    },
+    {
+     "p": "unos",
+     "desde": 12.55,
+     "hasta": 12.783
+    },
+    {
+     "p": "43",
+     "desde": 12.899,
+     "hasta": 13.456
+    },
+    {
+     "p": "metros",
+     "desde": 13.549,
+     "hasta": 13.955
+    },
+    {
+     "p": "de",
+     "desde": 14.013,
+     "hasta": 14.095
+    },
+    {
+     "p": "diámetro,",
+     "desde": 14.153,
+     "hasta": 14.803
+    },
+    {
+     "p": "y",
+     "desde": 14.965,
+     "hasta": 15.035
+    },
+    {
+     "p": "del",
+     "desde": 15.116,
+     "hasta": 15.244
+    },
+    {
+     "p": "suelo",
+     "desde": 15.314,
+     "hasta": 15.615
+    },
+    {
+     "p": "a",
+     "desde": 15.662,
+     "hasta": 15.685
+    },
+    {
+     "p": "la",
+     "desde": 15.732,
+     "hasta": 15.813
+    },
+    {
+     "p": "cima",
+     "desde": 15.859,
+     "hasta": 16.184
+    },
+    {
+     "p": "hay",
+     "desde": 16.451,
+     "hasta": 16.66
+    },
+    {
+     "p": "justo",
+     "desde": 16.718,
+     "hasta": 17.125
+    },
+    {
+     "p": "la",
+     "desde": 17.183,
+     "hasta": 17.264
+    },
+    {
+     "p": "misma",
+     "desde": 17.322,
+     "hasta": 17.624
+    },
+    {
+     "p": "altura.",
+     "desde": 17.659,
+     "hasta": 18.298
+    }
+   ]
+  },
+  {
+   "texto": "Así que una esfera gigante encajaría dentro, tocando el suelo y el techo a la vez.",
+   "desde": 18.785,
+   "hasta": 23.743,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 18.785,
+     "hasta": 19.11
+    },
+    {
+     "p": "que",
+     "desde": 19.203,
+     "hasta": 19.308
+    },
+    {
+     "p": "una",
+     "desde": 19.389,
+     "hasta": 19.54
+    },
+    {
+     "p": "esfera",
+     "desde": 19.563,
+     "hasta": 19.888
+    },
+    {
+     "p": "gigante",
+     "desde": 19.935,
+     "hasta": 20.341
+    },
+    {
+     "p": "encajaría",
+     "desde": 20.376,
+     "hasta": 20.922
+    },
+    {
+     "p": "dentro,",
+     "desde": 20.98,
+     "hasta": 21.525
+    },
+    {
+     "p": "tocando",
+     "desde": 21.688,
+     "hasta": 22.094
+    },
+    {
+     "p": "el",
+     "desde": 22.117,
+     "hasta": 22.175
+    },
+    {
+     "p": "suelo",
+     "desde": 22.245,
+     "hasta": 22.535
+    },
+    {
+     "p": "y",
+     "desde": 22.593,
+     "hasta": 22.628
+    },
+    {
+     "p": "el",
+     "desde": 22.663,
+     "hasta": 22.733
+    },
+    {
+     "p": "techo",
+     "desde": 22.849,
+     "hasta": 23.151
+    },
+    {
+     "p": "a",
+     "desde": 23.186,
+     "hasta": 23.209
+    },
+    {
+     "p": "la",
+     "desde": 23.244,
+     "hasta": 23.313
+    },
+    {
+     "p": "vez.",
+     "desde": 23.36,
+     "hasta": 23.743
+    }
+   ]
+  },
+  {
+   "texto": "Para que no se hundiera, usaron un hormigón cada vez más ligero hacia arriba, con piedra pómez.",
+   "desde": 24.323,
+   "hasta": 30.442,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 24.323,
+     "hasta": 24.521
+    },
+    {
+     "p": "que",
+     "desde": 24.567,
+     "hasta": 24.648
+    },
+    {
+     "p": "no",
+     "desde": 24.706,
+     "hasta": 24.788
+    },
+    {
+     "p": "se",
+     "desde": 24.857,
+     "hasta": 24.927
+    },
+    {
+     "p": "hundiera,",
+     "desde": 24.95,
+     "hasta": 25.612
+    },
+    {
+     "p": "usaron",
+     "desde": 25.879,
+     "hasta": 26.297
+    },
+    {
+     "p": "un",
+     "desde": 26.413,
+     "hasta": 26.494
+    },
+    {
+     "p": "hormigón",
+     "desde": 26.541,
+     "hasta": 27.04
+    },
+    {
+     "p": "cada",
+     "desde": 27.133,
+     "hasta": 27.342
+    },
+    {
+     "p": "vez",
+     "desde": 27.388,
+     "hasta": 27.562
+    },
+    {
+     "p": "más",
+     "desde": 27.644,
+     "hasta": 27.864
+    },
+    {
+     "p": "ligero",
+     "desde": 27.946,
+     "hasta": 28.352
+    },
+    {
+     "p": "hacia",
+     "desde": 28.387,
+     "hasta": 28.607
+    },
+    {
+     "p": "arriba,",
+     "desde": 28.631,
+     "hasta": 29.153
+    },
+    {
+     "p": "con",
+     "desde": 29.292,
+     "hasta": 29.432
+    },
+    {
+     "p": "piedra",
+     "desde": 29.501,
+     "hasta": 29.826
+    },
+    {
+     "p": "pómez.",
+     "desde": 29.873,
+     "hasta": 30.442
+    }
+   ]
+  },
+  {
+   "texto": "Y vaciaron el techo con casetones, unos cajones hundidos que le quitan todavía más peso.",
+   "desde": 30.709,
+   "hasta": 36.304,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 30.709,
+     "hasta": 30.802
+    },
+    {
+     "p": "vaciaron",
+     "desde": 30.883,
+     "hasta": 31.382
+    },
+    {
+     "p": "el",
+     "desde": 31.452,
+     "hasta": 31.521
+    },
+    {
+     "p": "techo",
+     "desde": 31.603,
+     "hasta": 31.928
+    },
+    {
+     "p": "con",
+     "desde": 31.974,
+     "hasta": 32.102
+    },
+    {
+     "p": "casetones,",
+     "desde": 32.172,
+     "hasta": 33.007
+    },
+    {
+     "p": "unos",
+     "desde": 33.17,
+     "hasta": 33.402
+    },
+    {
+     "p": "cajones",
+     "desde": 33.46,
+     "hasta": 33.866
+    },
+    {
+     "p": "hundidos",
+     "desde": 33.901,
+     "hasta": 34.331
+    },
+    {
+     "p": "que",
+     "desde": 34.377,
+     "hasta": 34.458
+    },
+    {
+     "p": "le",
+     "desde": 34.505,
+     "hasta": 34.563
+    },
+    {
+     "p": "quitan",
+     "desde": 34.609,
+     "hasta": 34.888
+    },
+    {
+     "p": "todavía",
+     "desde": 34.969,
+     "hasta": 35.503
+    },
+    {
+     "p": "más",
+     "desde": 35.55,
+     "hasta": 35.701
+    },
+    {
+     "p": "peso.",
+     "desde": 35.77,
+     "hasta": 36.304
+    }
+   ]
+  },
+  {
+   "texto": "En lo alto dejaron un agujero de unos 9 metros, el óculo, y cuando llueve, el agua entra.",
+   "desde": 36.618,
+   "hasta": 43.804,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 36.618,
+     "hasta": 36.757
+    },
+    {
+     "p": "lo",
+     "desde": 36.815,
+     "hasta": 36.908
+    },
+    {
+     "p": "alto",
+     "desde": 36.966,
+     "hasta": 37.303
+    },
+    {
+     "p": "dejaron",
+     "desde": 37.721,
+     "hasta": 38.15
+    },
+    {
+     "p": "un",
+     "desde": 38.243,
+     "hasta": 38.313
+    },
+    {
+     "p": "agujero",
+     "desde": 38.383,
+     "hasta": 38.835
+    },
+    {
+     "p": "de",
+     "desde": 38.882,
+     "hasta": 38.94
+    },
+    {
+     "p": "unos",
+     "desde": 39.009,
+     "hasta": 39.218
+    },
+    {
+     "p": "9",
+     "desde": 39.335,
+     "hasta": 39.474
+    },
+    {
+     "p": "metros,",
+     "desde": 39.59,
+     "hasta": 40.182
+    },
+    {
+     "p": "el",
+     "desde": 40.345,
+     "hasta": 40.496
+    },
+    {
+     "p": "óculo,",
+     "desde": 40.565,
+     "hasta": 41.111
+    },
+    {
+     "p": "y",
+     "desde": 41.471,
+     "hasta": 41.54
+    },
+    {
+     "p": "cuando",
+     "desde": 41.633,
+     "hasta": 41.912
+    },
+    {
+     "p": "llueve,",
+     "desde": 41.947,
+     "hasta": 42.423
+    },
+    {
+     "p": "el",
+     "desde": 42.69,
+     "hasta": 42.841
+    },
+    {
+     "p": "agua",
+     "desde": 42.934,
+     "hasta": 43.201
+    },
+    {
+     "p": "entra.",
+     "desde": 43.259,
+     "hasta": 43.804
+    }
+   ]
+  },
+  {
+   "texto": "Hoy sigue siendo la mayor cúpula de hormigón sin armar del mundo.",
+   "desde": 44.222,
+   "hasta": 48.344,
+   "palabras": [
+    {
+     "p": "Hoy",
+     "desde": 44.222,
+     "hasta": 44.466
+    },
+    {
+     "p": "sigue",
+     "desde": 44.547,
+     "hasta": 44.78
+    },
+    {
+     "p": "siendo",
+     "desde": 44.826,
+     "hasta": 45.081
+    },
+    {
+     "p": "la",
+     "desde": 45.128,
+     "hasta": 45.186
+    },
+    {
+     "p": "mayor",
+     "desde": 45.232,
+     "hasta": 45.499
+    },
+    {
+     "p": "cúpula",
+     "desde": 45.581,
+     "hasta": 45.952
+    },
+    {
+     "p": "de",
+     "desde": 46.01,
+     "hasta": 46.057
+    },
+    {
+     "p": "hormigón",
+     "desde": 46.08,
+     "hasta": 46.591
+    },
+    {
+     "p": "sin",
+     "desde": 46.858,
+     "hasta": 47.102
+    },
+    {
+     "p": "armar",
+     "desde": 47.16,
+     "hasta": 47.485
+    },
+    {
+     "p": "del",
+     "desde": 47.554,
+     "hasta": 47.682
+    },
+    {
+     "p": "mundo.",
+     "desde": 47.74,
+     "hasta": 48.344
+    }
+   ]
+  }
+ ]
+}
