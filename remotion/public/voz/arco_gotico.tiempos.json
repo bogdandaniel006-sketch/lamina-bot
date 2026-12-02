@@ -1,0 +1,686 @@
+{
+ "duracion": 49.413,
+ "frases": [
+  {
+   "texto": "¿Sabías que las catedrales góticas se dibujaban a tamaño real en el suelo?",
+   "desde": 0.0,
+   "hasta": 4.679,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.476
+    },
+    {
+     "p": "que",
+     "desde": 0.534,
+     "hasta": 0.615
+    },
+    {
+     "p": "las",
+     "desde": 0.662,
+     "hasta": 0.789
+    },
+    {
+     "p": "catedrales",
+     "desde": 0.848,
+     "hasta": 1.474
+    },
+    {
+     "p": "góticas",
+     "desde": 1.521,
+     "hasta": 2.043
+    },
+    {
+     "p": "se",
+     "desde": 2.276,
+     "hasta": 2.426
+    },
+    {
+     "p": "dibujaban",
+     "desde": 2.473,
+     "hasta": 3.03
+    },
+    {
+     "p": "a",
+     "desde": 3.088,
+     "hasta": 3.111
+    },
+    {
+     "p": "tamaño",
+     "desde": 3.17,
+     "hasta": 3.564
+    },
+    {
+     "p": "real",
+     "desde": 3.634,
+     "hasta": 3.878
+    },
+    {
+     "p": "en",
+     "desde": 3.936,
+     "hasta": 3.994
+    },
+    {
+     "p": "el",
+     "desde": 4.063,
+     "hasta": 4.122
+    },
+    {
+     "p": "suelo?",
+     "desde": 4.168,
+     "hasta": 4.679
+    }
+   ]
+  },
+  {
+   "texto": "En la Edad Media, el maestro de obras trazaba los arcos sobre un suelo de yeso, con compás y regla.",
+   "desde": 5.039,
+   "hasta": 11.436,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 5.039,
+     "hasta": 5.201
+    },
+    {
+     "p": "la",
+     "desde": 5.259,
+     "hasta": 5.329
+    },
+    {
+     "p": "Edad",
+     "desde": 5.364,
+     "hasta": 5.561
+    },
+    {
+     "p": "Media,",
+     "desde": 5.642,
+     "hasta": 6.165
+    },
+    {
+     "p": "el",
+     "desde": 6.397,
+     "hasta": 6.513
+    },
+    {
+     "p": "maestro",
+     "desde": 6.583,
+     "hasta": 7.001
+    },
+    {
+     "p": "de",
+     "desde": 7.036,
+     "hasta": 7.094
+    },
+    {
+     "p": "obras",
+     "desde": 7.163,
+     "hasta": 7.454
+    },
+    {
+     "p": "trazaba",
+     "desde": 7.512,
+     "hasta": 7.93
+    },
+    {
+     "p": "los",
+     "desde": 7.976,
+     "hasta": 8.115
+    },
+    {
+     "p": "arcos",
+     "desde": 8.173,
+     "hasta": 8.487
+    },
+    {
+     "p": "sobre",
+     "desde": 8.51,
+     "hasta": 8.754
+    },
+    {
+     "p": "un",
+     "desde": 8.8,
+     "hasta": 8.87
+    },
+    {
+     "p": "suelo",
+     "desde": 8.928,
+     "hasta": 9.195
+    },
+    {
+     "p": "de",
+     "desde": 9.242,
+     "hasta": 9.311
+    },
+    {
+     "p": "yeso,",
+     "desde": 9.381,
+     "hasta": 9.845
+    },
+    {
+     "p": "con",
+     "desde": 10.077,
+     "hasta": 10.252
+    },
+    {
+     "p": "compás",
+     "desde": 10.321,
+     "hasta": 10.751
+    },
+    {
+     "p": "y",
+     "desde": 10.809,
+     "hasta": 10.855
+    },
+    {
+     "p": "regla.",
+     "desde": 10.937,
+     "hasta": 11.436
+    }
+   ]
+  },
+  {
+   "texto": "Con esas trazas, los canteros cortaban plantillas y tallaban cada piedra a medida.",
+   "desde": 12.016,
+   "hasta": 17.079,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 12.016,
+     "hasta": 12.202
+    },
+    {
+     "p": "esas",
+     "desde": 12.272,
+     "hasta": 12.516
+    },
+    {
+     "p": "trazas,",
+     "desde": 12.585,
+     "hasta": 13.282
+    },
+    {
+     "p": "los",
+     "desde": 13.479,
+     "hasta": 13.618
+    },
+    {
+     "p": "canteros",
+     "desde": 13.665,
+     "hasta": 14.083
+    },
+    {
+     "p": "cortaban",
+     "desde": 14.129,
+     "hasta": 14.524
+    },
+    {
+     "p": "plantillas",
+     "desde": 14.571,
+     "hasta": 15.093
+    },
+    {
+     "p": "y",
+     "desde": 15.163,
+     "hasta": 15.198
+    },
+    {
+     "p": "tallaban",
+     "desde": 15.256,
+     "hasta": 15.627
+    },
+    {
+     "p": "cada",
+     "desde": 15.697,
+     "hasta": 15.952
+    },
+    {
+     "p": "piedra",
+     "desde": 16.022,
+     "hasta": 16.394
+    },
+    {
+     "p": "a",
+     "desde": 16.417,
+     "hasta": 16.44
+    },
+    {
+     "p": "medida.",
+     "desde": 16.487,
+     "hasta": 17.079
+    }
+   ]
+  },
+  {
+   "texto": "Su gran truco fue el arco apuntado, hecho con dos arcos de circunferencia.",
+   "desde": 17.497,
+   "hasta": 22.222,
+   "palabras": [
+    {
+     "p": "Su",
+     "desde": 17.497,
+     "hasta": 17.659
+    },
+    {
+     "p": "gran",
+     "desde": 17.706,
+     "hasta": 17.891
+    },
+    {
+     "p": "truco",
+     "desde": 17.961,
+     "hasta": 18.298
+    },
+    {
+     "p": "fue",
+     "desde": 18.367,
+     "hasta": 18.53
+    },
+    {
+     "p": "el",
+     "desde": 18.553,
+     "hasta": 18.623
+    },
+    {
+     "p": "arco",
+     "desde": 18.692,
+     "hasta": 18.901
+    },
+    {
+     "p": "apuntado,",
+     "desde": 18.936,
+     "hasta": 19.679
+    },
+    {
+     "p": "hecho",
+     "desde": 19.842,
+     "hasta": 20.202
+    },
+    {
+     "p": "con",
+     "desde": 20.271,
+     "hasta": 20.422
+    },
+    {
+     "p": "dos",
+     "desde": 20.48,
+     "hasta": 20.608
+    },
+    {
+     "p": "arcos",
+     "desde": 20.689,
+     "hasta": 20.991
+    },
+    {
+     "p": "de",
+     "desde": 21.061,
+     "hasta": 21.142
+    },
+    {
+     "p": "circunferencia.",
+     "desde": 21.189,
+     "hasta": 22.222
+    }
+   ]
+  },
+  {
+   "texto": "Empuja menos hacia los lados que el arco de medio punto, así que los muros podían subir más altos.",
+   "desde": 22.582,
+   "hasta": 28.712,
+   "palabras": [
+    {
+     "p": "Empuja",
+     "desde": 22.582,
+     "hasta": 23.081
+    },
+    {
+     "p": "menos",
+     "desde": 23.162,
+     "hasta": 23.511
+    },
+    {
+     "p": "hacia",
+     "desde": 23.58,
+     "hasta": 23.824
+    },
+    {
+     "p": "los",
+     "desde": 23.859,
+     "hasta": 23.998
+    },
+    {
+     "p": "lados",
+     "desde": 24.079,
+     "hasta": 24.393
+    },
+    {
+     "p": "que",
+     "desde": 24.451,
+     "hasta": 24.544
+    },
+    {
+     "p": "el",
+     "desde": 24.567,
+     "hasta": 24.614
+    },
+    {
+     "p": "arco",
+     "desde": 24.683,
+     "hasta": 24.904
+    },
+    {
+     "p": "de",
+     "desde": 24.95,
+     "hasta": 25.02
+    },
+    {
+     "p": "medio",
+     "desde": 25.066,
+     "hasta": 25.31
+    },
+    {
+     "p": "punto,",
+     "desde": 25.345,
+     "hasta": 25.891
+    },
+    {
+     "p": "así",
+     "desde": 26.053,
+     "hasta": 26.285
+    },
+    {
+     "p": "que",
+     "desde": 26.332,
+     "hasta": 26.413
+    },
+    {
+     "p": "los",
+     "desde": 26.46,
+     "hasta": 26.587
+    },
+    {
+     "p": "muros",
+     "desde": 26.634,
+     "hasta": 26.947
+    },
+    {
+     "p": "podían",
+     "desde": 27.017,
+     "hasta": 27.388
+    },
+    {
+     "p": "subir",
+     "desde": 27.458,
+     "hasta": 27.76
+    },
+    {
+     "p": "más",
+     "desde": 27.829,
+     "hasta": 28.004
+    },
+    {
+     "p": "altos.",
+     "desde": 28.073,
+     "hasta": 28.712
+    }
+   ]
+  },
+  {
+   "texto": "Los arbotantes los sujetaban desde fuera, y las paredes se llenaron de vidrieras.",
+   "desde": 29.025,
+   "hasta": 34.041,
+   "palabras": [
+    {
+     "p": "Los",
+     "desde": 29.025,
+     "hasta": 29.223
+    },
+    {
+     "p": "arbotantes",
+     "desde": 29.304,
+     "hasta": 29.954
+    },
+    {
+     "p": "los",
+     "desde": 30.035,
+     "hasta": 30.175
+    },
+    {
+     "p": "sujetaban",
+     "desde": 30.198,
+     "hasta": 30.79
+    },
+    {
+     "p": "desde",
+     "desde": 30.837,
+     "hasta": 31.057
+    },
+    {
+     "p": "fuera,",
+     "desde": 31.104,
+     "hasta": 31.545
+    },
+    {
+     "p": "y",
+     "desde": 31.777,
+     "hasta": 31.847
+    },
+    {
+     "p": "las",
+     "desde": 31.94,
+     "hasta": 32.056
+    },
+    {
+     "p": "paredes",
+     "desde": 32.114,
+     "hasta": 32.485
+    },
+    {
+     "p": "se",
+     "desde": 32.508,
+     "hasta": 32.613
+    },
+    {
+     "p": "llenaron",
+     "desde": 32.636,
+     "hasta": 33.089
+    },
+    {
+     "p": "de",
+     "desde": 33.135,
+     "hasta": 33.193
+    },
+    {
+     "p": "vidrieras.",
+     "desde": 33.24,
+     "hasta": 34.041
+    }
+   ]
+  },
+  {
+   "texto": "¿Y tú sabrías trazarlo? Pincha el compás en un arranque, abre hasta el otro y repite al revés.",
+   "desde": 34.622,
+   "hasta": 41.262,
+   "palabras": [
+    {
+     "p": "¿Y",
+     "desde": 34.622,
+     "hasta": 34.842
+    },
+    {
+     "p": "tú",
+     "desde": 34.958,
+     "hasta": 35.098
+    },
+    {
+     "p": "sabrías",
+     "desde": 35.179,
+     "hasta": 35.62
+    },
+    {
+     "p": "trazarlo?",
+     "desde": 35.666,
+     "hasta": 36.398
+    },
+    {
+     "p": "Pincha",
+     "desde": 36.63,
+     "hasta": 36.99
+    },
+    {
+     "p": "el",
+     "desde": 37.013,
+     "hasta": 37.083
+    },
+    {
+     "p": "compás",
+     "desde": 37.164,
+     "hasta": 37.582
+    },
+    {
+     "p": "en",
+     "desde": 37.652,
+     "hasta": 37.71
+    },
+    {
+     "p": "un",
+     "desde": 37.791,
+     "hasta": 37.861
+    },
+    {
+     "p": "arranque,",
+     "desde": 37.919,
+     "hasta": 38.476
+    },
+    {
+     "p": "abre",
+     "desde": 38.639,
+     "hasta": 38.929
+    },
+    {
+     "p": "hasta",
+     "desde": 38.952,
+     "hasta": 39.184
+    },
+    {
+     "p": "el",
+     "desde": 39.219,
+     "hasta": 39.277
+    },
+    {
+     "p": "otro",
+     "desde": 39.358,
+     "hasta": 39.649
+    },
+    {
+     "p": "y",
+     "desde": 39.811,
+     "hasta": 39.927
+    },
+    {
+     "p": "repite",
+     "desde": 40.067,
+     "hasta": 40.508
+    },
+    {
+     "p": "al",
+     "desde": 40.566,
+     "hasta": 40.624
+    },
+    {
+     "p": "revés.",
+     "desde": 40.694,
+     "hasta": 41.262
+    }
+   ]
+  },
+  {
+   "texto": "En danidemiguel.com tienes una mesa de dibujo online con compás, escuadra y cartabón para practicarlo gratis.",
+   "desde": 41.75,
+   "hasta": 49.413,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 41.75,
+     "hasta": 41.947
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 41.994,
+     "hasta": 43.283
+    },
+    {
+     "p": "tienes",
+     "desde": 43.375,
+     "hasta": 43.689
+    },
+    {
+     "p": "una",
+     "desde": 43.77,
+     "hasta": 43.898
+    },
+    {
+     "p": "mesa",
+     "desde": 43.944,
+     "hasta": 44.177
+    },
+    {
+     "p": "de",
+     "desde": 44.246,
+     "hasta": 44.316
+    },
+    {
+     "p": "dibujo",
+     "desde": 44.374,
+     "hasta": 44.734
+    },
+    {
+     "p": "online",
+     "desde": 44.757,
+     "hasta": 45.163
+    },
+    {
+     "p": "con",
+     "desde": 45.21,
+     "hasta": 45.338
+    },
+    {
+     "p": "compás,",
+     "desde": 45.407,
+     "hasta": 46.046
+    },
+    {
+     "p": "escuadra",
+     "desde": 46.208,
+     "hasta": 46.731
+    },
+    {
+     "p": "y",
+     "desde": 46.766,
+     "hasta": 46.789
+    },
+    {
+     "p": "cartabón",
+     "desde": 46.847,
+     "hasta": 47.404
+    },
+    {
+     "p": "para",
+     "desde": 47.671,
+     "hasta": 47.903
+    },
+    {
+     "p": "practicarlo",
+     "desde": 47.961,
+     "hasta": 48.646
+    },
+    {
+     "p": "gratis.",
+     "desde": 48.681,
+     "hasta": 49.413
+    }
+   ]
+  }
+ ]
+}
