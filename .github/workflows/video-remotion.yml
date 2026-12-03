@@ -77,7 +77,7 @@ jobs:
               echo "🎬 **Tienes un vídeo nuevo en la bandeja de TikTok** (borrador). Abre la app con @danidemiguel_ → Bandeja de entrada → Notificaciones del sistema, pega el texto de abajo y publícalo."
             fi
             echo
-            DUR=$(python3 -c "import json;d=json.load(open('remotion/public/voz/$VIDEO.tiempos.json'))['duracion']+4;print(f'{int(d//60)}:{int(round(d%60)):02d}')")
+            DUR=$(python3 -c "import json;d=json.load(open('remotion/public/voz/$VIDEO.tiempos.json'))['duracion']+4;d=int(d);print(f'{d//60}:{d%60:02d}')")
             echo "⏱️ **El vídeo dura unos $DUR** y termina con la tarjeta de danidemiguel.com. Antes de publicar, comprueba en el editor de TikTok que dura eso (que no se haya recortado) y **no le añadas sonido de TikTok** (ya lleva voz y música; un sonido puede acortarlo)."
             echo
             echo '```'
