@@ -1,0 +1,696 @@
+{
+ "duracion": 52.431,
+ "frases": [
+  {
+   "texto": "Si tienes la PAU de Dibujo Técnico y no sabes por dónde empezar, guarda este vídeo.",
+   "desde": 0.0,
+   "hasta": 5.12,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 0.0,
+     "hasta": 0.174
+    },
+    {
+     "p": "tienes",
+     "desde": 0.221,
+     "hasta": 0.488
+    },
+    {
+     "p": "la",
+     "desde": 0.546,
+     "hasta": 0.639
+    },
+    {
+     "p": "PAU",
+     "desde": 0.731,
+     "hasta": 0.929
+    },
+    {
+     "p": "de",
+     "desde": 0.975,
+     "hasta": 1.057
+    },
+    {
+     "p": "Dibujo",
+     "desde": 1.103,
+     "hasta": 1.428
+    },
+    {
+     "p": "Técnico",
+     "desde": 1.486,
+     "hasta": 1.962
+    },
+    {
+     "p": "y",
+     "desde": 2.043,
+     "hasta": 2.113
+    },
+    {
+     "p": "no",
+     "desde": 2.183,
+     "hasta": 2.264
+    },
+    {
+     "p": "sabes",
+     "desde": 2.322,
+     "hasta": 2.601
+    },
+    {
+     "p": "por",
+     "desde": 2.647,
+     "hasta": 2.763
+    },
+    {
+     "p": "dónde",
+     "desde": 2.81,
+     "hasta": 3.007
+    },
+    {
+     "p": "empezar,",
+     "desde": 3.03,
+     "hasta": 3.646
+    },
+    {
+     "p": "guarda",
+     "desde": 4.005,
+     "hasta": 4.342
+    },
+    {
+     "p": "este",
+     "desde": 4.377,
+     "hasta": 4.54
+    },
+    {
+     "p": "vídeo.",
+     "desde": 4.586,
+     "hasta": 5.12
+    }
+   ]
+  },
+  {
+   "texto": "El error típico es releer los apuntes. El dibujo técnico se aprende dibujando.",
+   "desde": 5.538,
+   "hasta": 11.355,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 5.538,
+     "hasta": 5.712
+    },
+    {
+     "p": "error",
+     "desde": 5.759,
+     "hasta": 6.002
+    },
+    {
+     "p": "típico",
+     "desde": 6.084,
+     "hasta": 6.513
+    },
+    {
+     "p": "es",
+     "desde": 6.653,
+     "hasta": 6.885
+    },
+    {
+     "p": "releer",
+     "desde": 7.117,
+     "hasta": 7.546
+    },
+    {
+     "p": "los",
+     "desde": 7.628,
+     "hasta": 7.779
+    },
+    {
+     "p": "apuntes.",
+     "desde": 7.848,
+     "hasta": 8.522
+    },
+    {
+     "p": "El",
+     "desde": 8.94,
+     "hasta": 9.102
+    },
+    {
+     "p": "dibujo",
+     "desde": 9.16,
+     "hasta": 9.462
+    },
+    {
+     "p": "técnico",
+     "desde": 9.52,
+     "hasta": 10.043
+    },
+    {
+     "p": "se",
+     "desde": 10.101,
+     "hasta": 10.17
+    },
+    {
+     "p": "aprende",
+     "desde": 10.217,
+     "hasta": 10.553
+    },
+    {
+     "p": "dibujando.",
+     "desde": 10.612,
+     "hasta": 11.355
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: descarga los exámenes de años anteriores de tu comunidad y apunta qué temas caen.",
+   "desde": 12.016,
+   "hasta": 19.006,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 12.016,
+     "hasta": 12.353
+    },
+    {
+     "p": "uno:",
+     "desde": 12.446,
+     "hasta": 12.852
+    },
+    {
+     "p": "descarga",
+     "desde": 13.433,
+     "hasta": 13.955
+    },
+    {
+     "p": "los",
+     "desde": 14.002,
+     "hasta": 14.141
+    },
+    {
+     "p": "exámenes",
+     "desde": 14.211,
+     "hasta": 14.745
+    },
+    {
+     "p": "de",
+     "desde": 14.791,
+     "hasta": 14.872
+    },
+    {
+     "p": "años",
+     "desde": 14.942,
+     "hasta": 15.221
+    },
+    {
+     "p": "anteriores",
+     "desde": 15.279,
+     "hasta": 15.859
+    },
+    {
+     "p": "de",
+     "desde": 15.906,
+     "hasta": 15.975
+    },
+    {
+     "p": "tu",
+     "desde": 16.022,
+     "hasta": 16.115
+    },
+    {
+     "p": "comunidad",
+     "desde": 16.161,
+     "hasta": 16.742
+    },
+    {
+     "p": "y",
+     "desde": 17.102,
+     "hasta": 17.183
+    },
+    {
+     "p": "apunta",
+     "desde": 17.264,
+     "hasta": 17.682
+    },
+    {
+     "p": "qué",
+     "desde": 17.764,
+     "hasta": 17.926
+    },
+    {
+     "p": "temas",
+     "desde": 18.042,
+     "hasta": 18.391
+    },
+    {
+     "p": "caen.",
+     "desde": 18.449,
+     "hasta": 19.006
+    }
+   ]
+  },
+  {
+   "texto": "Verás que hay bloques que se repiten casi cada año. Esa es tu prioridad.",
+   "desde": 20.062,
+   "hasta": 24.625,
+   "palabras": [
+    {
+     "p": "Verás",
+     "desde": 20.062,
+     "hasta": 20.364
+    },
+    {
+     "p": "que",
+     "desde": 20.411,
+     "hasta": 20.48
+    },
+    {
+     "p": "hay",
+     "desde": 20.515,
+     "hasta": 20.62
+    },
+    {
+     "p": "bloques",
+     "desde": 20.678,
+     "hasta": 21.049
+    },
+    {
+     "p": "que",
+     "desde": 21.096,
+     "hasta": 21.177
+    },
+    {
+     "p": "se",
+     "desde": 21.235,
+     "hasta": 21.316
+    },
+    {
+     "p": "repiten",
+     "desde": 21.386,
+     "hasta": 21.792
+    },
+    {
+     "p": "casi",
+     "desde": 21.908,
+     "hasta": 22.233
+    },
+    {
+     "p": "cada",
+     "desde": 22.28,
+     "hasta": 22.477
+    },
+    {
+     "p": "año.",
+     "desde": 22.5,
+     "hasta": 22.965
+    },
+    {
+     "p": "Esa",
+     "desde": 23.278,
+     "hasta": 23.603
+    },
+    {
+     "p": "es",
+     "desde": 23.65,
+     "hasta": 23.72
+    },
+    {
+     "p": "tu",
+     "desde": 23.778,
+     "hasta": 23.859
+    },
+    {
+     "p": "prioridad.",
+     "desde": 23.905,
+     "hasta": 24.625
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: haz un calendario con un bloque cada día y un ejercicio completo cronometrado.",
+   "desde": 24.892,
+   "hasta": 30.639,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 24.892,
+     "hasta": 25.206
+    },
+    {
+     "p": "dos:",
+     "desde": 25.264,
+     "hasta": 25.716
+    },
+    {
+     "p": "haz",
+     "desde": 26.076,
+     "hasta": 26.204
+    },
+    {
+     "p": "un",
+     "desde": 26.274,
+     "hasta": 26.332
+    },
+    {
+     "p": "calendario",
+     "desde": 26.378,
+     "hasta": 26.912
+    },
+    {
+     "p": "con",
+     "desde": 26.947,
+     "hasta": 27.04
+    },
+    {
+     "p": "un",
+     "desde": 27.098,
+     "hasta": 27.144
+    },
+    {
+     "p": "bloque",
+     "desde": 27.191,
+     "hasta": 27.481
+    },
+    {
+     "p": "cada",
+     "desde": 27.539,
+     "hasta": 27.76
+    },
+    {
+     "p": "día",
+     "desde": 27.818,
+     "hasta": 28.108
+    },
+    {
+     "p": "y",
+     "desde": 28.305,
+     "hasta": 28.375
+    },
+    {
+     "p": "un",
+     "desde": 28.491,
+     "hasta": 28.572
+    },
+    {
+     "p": "ejercicio",
+     "desde": 28.607,
+     "hasta": 29.13
+    },
+    {
+     "p": "completo",
+     "desde": 29.176,
+     "hasta": 29.641
+    },
+    {
+     "p": "cronometrado.",
+     "desde": 29.699,
+     "hasta": 30.639
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: corrige cada lámina con la solución y apunta tus fallos en una lista para repasarla antes del examen.",
+   "desde": 31.417,
+   "hasta": 38.464,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 31.417,
+     "hasta": 31.707
+    },
+    {
+     "p": "tres:",
+     "desde": 31.754,
+     "hasta": 32.288
+    },
+    {
+     "p": "corrige",
+     "desde": 32.485,
+     "hasta": 32.891
+    },
+    {
+     "p": "cada",
+     "desde": 32.938,
+     "hasta": 33.135
+    },
+    {
+     "p": "lámina",
+     "desde": 33.182,
+     "hasta": 33.507
+    },
+    {
+     "p": "con",
+     "desde": 33.565,
+     "hasta": 33.681
+    },
+    {
+     "p": "la",
+     "desde": 33.727,
+     "hasta": 33.797
+    },
+    {
+     "p": "solución",
+     "desde": 33.855,
+     "hasta": 34.401
+    },
+    {
+     "p": "y",
+     "desde": 34.633,
+     "hasta": 34.726
+    },
+    {
+     "p": "apunta",
+     "desde": 34.796,
+     "hasta": 35.132
+    },
+    {
+     "p": "tus",
+     "desde": 35.179,
+     "hasta": 35.33
+    },
+    {
+     "p": "fallos",
+     "desde": 35.388,
+     "hasta": 35.724
+    },
+    {
+     "p": "en",
+     "desde": 35.794,
+     "hasta": 35.852
+    },
+    {
+     "p": "una",
+     "desde": 35.922,
+     "hasta": 36.073
+    },
+    {
+     "p": "lista",
+     "desde": 36.142,
+     "hasta": 36.444
+    },
+    {
+     "p": "para",
+     "desde": 36.502,
+     "hasta": 36.688
+    },
+    {
+     "p": "repasarla",
+     "desde": 36.758,
+     "hasta": 37.327
+    },
+    {
+     "p": "antes",
+     "desde": 37.373,
+     "hasta": 37.686
+    },
+    {
+     "p": "del",
+     "desde": 37.733,
+     "hasta": 37.849
+    },
+    {
+     "p": "examen.",
+     "desde": 37.895,
+     "hasta": 38.464
+    }
+   ]
+  },
+  {
+   "texto": "Y si te falta material, en danidemiguel.com tienes ejercicios tipo PAU y una mesa de dibujo online gratis.",
+   "desde": 38.824,
+   "hasta": 46.812,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 38.824,
+     "hasta": 38.917
+    },
+    {
+     "p": "si",
+     "desde": 38.987,
+     "hasta": 39.08
+    },
+    {
+     "p": "te",
+     "desde": 39.149,
+     "hasta": 39.231
+    },
+    {
+     "p": "falta",
+     "desde": 39.277,
+     "hasta": 39.498
+    },
+    {
+     "p": "material,",
+     "desde": 39.544,
+     "hasta": 40.183
+    },
+    {
+     "p": "en",
+     "desde": 40.496,
+     "hasta": 40.635
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 40.705,
+     "hasta": 42.191
+    },
+    {
+     "p": "tienes",
+     "desde": 42.458,
+     "hasta": 42.806
+    },
+    {
+     "p": "ejercicios",
+     "desde": 42.864,
+     "hasta": 43.48
+    },
+    {
+     "p": "tipo",
+     "desde": 43.549,
+     "hasta": 43.805
+    },
+    {
+     "p": "PAU",
+     "desde": 43.863,
+     "hasta": 44.142
+    },
+    {
+     "p": "y",
+     "desde": 44.501,
+     "hasta": 44.583
+    },
+    {
+     "p": "una",
+     "desde": 44.676,
+     "hasta": 44.803
+    },
+    {
+     "p": "mesa",
+     "desde": 44.861,
+     "hasta": 45.082
+    },
+    {
+     "p": "de",
+     "desde": 45.128,
+     "hasta": 45.198
+    },
+    {
+     "p": "dibujo",
+     "desde": 45.256,
+     "hasta": 45.697
+    },
+    {
+     "p": "online",
+     "desde": 45.721,
+     "hasta": 46.162
+    },
+    {
+     "p": "gratis.",
+     "desde": 46.197,
+     "hasta": 46.812
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo para cuando te pongas a estudiar, y sígueme para más trucos de dibujo técnico.",
+   "desde": 47.299,
+   "hasta": 52.431,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 47.299,
+     "hasta": 47.752
+    },
+    {
+     "p": "para",
+     "desde": 47.799,
+     "hasta": 47.95
+    },
+    {
+     "p": "cuando",
+     "desde": 47.984,
+     "hasta": 48.24
+    },
+    {
+     "p": "te",
+     "desde": 48.298,
+     "hasta": 48.368
+    },
+    {
+     "p": "pongas",
+     "desde": 48.402,
+     "hasta": 48.693
+    },
+    {
+     "p": "a",
+     "desde": 48.739,
+     "hasta": 48.762
+    },
+    {
+     "p": "estudiar,",
+     "desde": 48.809,
+     "hasta": 49.389
+    },
+    {
+     "p": "y",
+     "desde": 49.703,
+     "hasta": 49.784
+    },
+    {
+     "p": "sígueme",
+     "desde": 49.9,
+     "hasta": 50.33
+    },
+    {
+     "p": "para",
+     "desde": 50.399,
+     "hasta": 50.573
+    },
+    {
+     "p": "más",
+     "desde": 50.62,
+     "hasta": 50.759
+    },
+    {
+     "p": "trucos",
+     "desde": 50.806,
+     "hasta": 51.154
+    },
+    {
+     "p": "de",
+     "desde": 51.2,
+     "hasta": 51.27
+    },
+    {
+     "p": "dibujo",
+     "desde": 51.317,
+     "hasta": 51.665
+    },
+    {
+     "p": "técnico.",
+     "desde": 51.711,
+     "hasta": 52.431
+    }
+   ]
+  }
+ ]
+}
