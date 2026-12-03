@@ -101,4 +101,4 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - eratostenes_tierra · (historia pura) Eratóstenes mide la Tierra con la sombra de un palo en Alejandría y el pozo de Siena (ángulos entre paralelas, 1/50 de vuelta)
 - panteon_roma · (historia pura) el Panteón de Roma: 43 m de diámetro = 43 m de alto, cabe una esfera; hormigón más ligero arriba (piedra pómez), casetones, óculo de 9 m por el que entra la lluvia; mayor cúpula de hormigón sin armar
 - arco_gotico · (web) las catedrales góticas se trazaban a tamaño real en suelos de yeso; plantillas de cantero; arco apuntado = 2 arcos (radio = luz), empuja menos a los lados, arbotantes y vidrieras; trazarlo con compás
-- pau_dt_3_pasos · (guía, web) cómo preparar Dibujo Técnico para la PAU en 3 pasos: exámenes de otros años y qué se repite, calendario con un bloque al día y ejercicio cronometrado, corregir y lista de fallos (pendiente de publicar)
+- pau_dt_3_pasos · (guía, web) cómo preparar Dibujo Técnico para la PAU en 3 pasos: exámenes de otros años y qué se repite, calendario con un bloque al día y ejercicio cronometrado, corregir y lista de fallos
