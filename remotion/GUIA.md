@@ -7,6 +7,10 @@
   reparte menos las cuentas que resuben contenido. Cada vídeo se lanza UNA sola vez.
 - Por qué: los vídeos de curiosidades se quedaban en ~200 visitas; lo que hizo crecer la cuenta (miles de visitas)
   era contenido útil para estudiantes de Dibujo Técnico y PAU, que la gente guarda y comparte.
+- **Confirmado (3-dic-2026)**: la primera GUÍA (`pau_dt_3_pasos`, preparar la PAU de DT en 3 pasos) se está
+  viralizando (casi 5.000 visitas el primer día y subiendo), aunque en TikTok quedó cortada en el segundo 36.
+  Sigue esta línea: problemas reales de estudiantes de DT/PAU, consejos prácticos, título-promesa claro y vídeos
+  CORTOS (ver duración abajo). Busca temas igual de útiles, sin repetir el de ese vídeo.
 
 ## Formato GUÍA (el principal) — modelo: `src/videos/pau_dt_3_pasos.tsx`
 Un problema real de un estudiante de Dibujo Técnico / PAU y su solución en 3 pasos concretos que se pueden aplicar hoy.
@@ -16,7 +20,10 @@ cómo gestionar el tiempo en el examen, cómo practicar con exámenes de otros a
 típicos de un tema concreto y cómo evitarlos…
 - **Segundo 0**: título-promesa ENORME en pantalla (p. ej. «PAU DE DIBUJO TÉCNICO · prepárala en 3 pasos»,
   «DIÉDRICO · entiéndelo en 3 pasos»). Que quien pasa el dedo sepa en 1 s qué gana quedándose.
-- **Guion (8 frases, ~110-125 palabras, ≈ 40 s)**:
+- **Guion (8 frases, 90-100 palabras como MÁXIMO, ≈ 38-42 s de voz)**. Ojo: Luca habla a unas 2,4 palabras/s;
+  `pau_dt_3_pasos` tenía 127 palabras y duró 52 s de voz (56 s con el cierre), demasiado. Cuenta las palabras
+  antes del push (`python3 -c "import json;print(sum(len(f.split()) for f in json.load(open('voz/guiones/<id>.json'))['frases']))"`)
+  y recorta si pasa de 100. Frases cortas y directas; la idea clave de cada paso en los primeros segundos:
   1. Gancho con el problema + «guarda este vídeo» (en 2.ª persona: «Si tienes…», «Si te bloqueas con…»).
   2. El error típico / por qué falla lo que hace casi todo el mundo.
   3-6. «Paso uno / dos / tres: …» — acciones concretas, con verbo, que se puedan hacer hoy (puede haber una frase
