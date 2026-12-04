@@ -1,0 +1,556 @@
+{
+ "duracion": 41.981,
+ "frases": [
+  {
+   "texto": "Si el diédrico se te atraganta, guarda este vídeo.",
+   "desde": 0.0,
+   "hasta": 2.786,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 0.0,
+     "hasta": 0.151
+    },
+    {
+     "p": "el",
+     "desde": 0.197,
+     "hasta": 0.267
+    },
+    {
+     "p": "diédrico",
+     "desde": 0.348,
+     "hasta": 0.848
+    },
+    {
+     "p": "se",
+     "desde": 0.906,
+     "hasta": 0.987
+    },
+    {
+     "p": "te",
+     "desde": 1.033,
+     "hasta": 1.091
+    },
+    {
+     "p": "atraganta,",
+     "desde": 1.126,
+     "hasta": 1.707
+    },
+    {
+     "p": "guarda",
+     "desde": 1.73,
+     "hasta": 2.067
+    },
+    {
+     "p": "este",
+     "desde": 2.101,
+     "hasta": 2.264
+    },
+    {
+     "p": "vídeo.",
+     "desde": 2.299,
+     "hasta": 2.786
+    }
+   ]
+  },
+  {
+   "texto": "El error típico: memorizar trazados sin imaginar el espacio.",
+   "desde": 2.902,
+   "hasta": 7.198,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 2.902,
+     "hasta": 3.077
+    },
+    {
+     "p": "error",
+     "desde": 3.146,
+     "hasta": 3.471
+    },
+    {
+     "p": "típico:",
+     "desde": 3.587,
+     "hasta": 4.249
+    },
+    {
+     "p": "memorizar",
+     "desde": 4.481,
+     "hasta": 5.05
+    },
+    {
+     "p": "trazados",
+     "desde": 5.12,
+     "hasta": 5.677
+    },
+    {
+     "p": "sin",
+     "desde": 5.7,
+     "hasta": 5.863
+    },
+    {
+     "p": "imaginar",
+     "desde": 5.921,
+     "hasta": 6.385
+    },
+    {
+     "p": "el",
+     "desde": 6.432,
+     "hasta": 6.49
+    },
+    {
+     "p": "espacio.",
+     "desde": 6.571,
+     "hasta": 7.198
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: dobla un folio en ángulo recto. El pliegue es la línea de tierra.",
+   "desde": 7.396,
+   "hasta": 11.912,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 7.396,
+     "hasta": 7.686
+    },
+    {
+     "p": "uno:",
+     "desde": 7.767,
+     "hasta": 8.115
+    },
+    {
+     "p": "dobla",
+     "desde": 8.231,
+     "hasta": 8.522
+    },
+    {
+     "p": "un",
+     "desde": 8.568,
+     "hasta": 8.615
+    },
+    {
+     "p": "folio",
+     "desde": 8.684,
+     "hasta": 8.986
+    },
+    {
+     "p": "en",
+     "desde": 9.021,
+     "hasta": 9.067
+    },
+    {
+     "p": "ángulo",
+     "desde": 9.125,
+     "hasta": 9.404
+    },
+    {
+     "p": "recto.",
+     "desde": 9.474,
+     "hasta": 9.915
+    },
+    {
+     "p": "El",
+     "desde": 10.031,
+     "hasta": 10.205
+    },
+    {
+     "p": "pliegue",
+     "desde": 10.275,
+     "hasta": 10.6
+    },
+    {
+     "p": "es",
+     "desde": 10.658,
+     "hasta": 10.751
+    },
+    {
+     "p": "la",
+     "desde": 10.82,
+     "hasta": 10.902
+    },
+    {
+     "p": "línea",
+     "desde": 10.96,
+     "hasta": 11.227
+    },
+    {
+     "p": "de",
+     "desde": 11.285,
+     "hasta": 11.343
+    },
+    {
+     "p": "tierra.",
+     "desde": 11.389,
+     "hasta": 11.912
+    }
+   ]
+  },
+  {
+   "texto": "Pon un lápiz encima y míralo desde arriba y de frente: son sus dos proyecciones.",
+   "desde": 12.074,
+   "hasta": 17.484,
+   "palabras": [
+    {
+     "p": "Pon",
+     "desde": 12.074,
+     "hasta": 12.26
+    },
+    {
+     "p": "un",
+     "desde": 12.33,
+     "hasta": 12.376
+    },
+    {
+     "p": "lápiz",
+     "desde": 12.434,
+     "hasta": 12.701
+    },
+    {
+     "p": "encima",
+     "desde": 12.748,
+     "hasta": 13.154
+    },
+    {
+     "p": "y",
+     "desde": 13.386,
+     "hasta": 13.479
+    },
+    {
+     "p": "míralo",
+     "desde": 13.572,
+     "hasta": 13.92
+    },
+    {
+     "p": "desde",
+     "desde": 13.978,
+     "hasta": 14.222
+    },
+    {
+     "p": "arriba",
+     "desde": 14.268,
+     "hasta": 14.582
+    },
+    {
+     "p": "y",
+     "desde": 14.617,
+     "hasta": 14.64
+    },
+    {
+     "p": "de",
+     "desde": 14.698,
+     "hasta": 14.756
+    },
+    {
+     "p": "frente:",
+     "desde": 14.802,
+     "hasta": 15.394
+    },
+    {
+     "p": "son",
+     "desde": 15.627,
+     "hasta": 15.847
+    },
+    {
+     "p": "sus",
+     "desde": 15.917,
+     "hasta": 16.137
+    },
+    {
+     "p": "dos",
+     "desde": 16.196,
+     "hasta": 16.405
+    },
+    {
+     "p": "proyecciones.",
+     "desde": 16.486,
+     "hasta": 17.484
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: antes de trazar, haz un boceto rápido en perspectiva.",
+   "desde": 17.798,
+   "hasta": 22.778,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 17.798,
+     "hasta": 18.285
+    },
+    {
+     "p": "dos:",
+     "desde": 18.343,
+     "hasta": 18.785
+    },
+    {
+     "p": "antes",
+     "desde": 19.144,
+     "hasta": 19.493
+    },
+    {
+     "p": "de",
+     "desde": 19.539,
+     "hasta": 19.586
+    },
+    {
+     "p": "trazar,",
+     "desde": 19.655,
+     "hasta": 20.317
+    },
+    {
+     "p": "haz",
+     "desde": 20.631,
+     "hasta": 20.781
+    },
+    {
+     "p": "un",
+     "desde": 20.851,
+     "hasta": 20.909
+    },
+    {
+     "p": "boceto",
+     "desde": 20.956,
+     "hasta": 21.35
+    },
+    {
+     "p": "rápido",
+     "desde": 21.466,
+     "hasta": 21.815
+    },
+    {
+     "p": "en",
+     "desde": 21.85,
+     "hasta": 21.896
+    },
+    {
+     "p": "perspectiva.",
+     "desde": 21.942,
+     "hasta": 22.778
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: al terminar, vuelve al folio y comprueba que tiene sentido.",
+   "desde": 23.045,
+   "hasta": 28.142,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 23.045,
+     "hasta": 23.382
+    },
+    {
+     "p": "tres:",
+     "desde": 23.44,
+     "hasta": 23.974
+    },
+    {
+     "p": "al",
+     "desde": 24.334,
+     "hasta": 24.45
+    },
+    {
+     "p": "terminar,",
+     "desde": 24.52,
+     "hasta": 25.147
+    },
+    {
+     "p": "vuelve",
+     "desde": 25.344,
+     "hasta": 25.658
+    },
+    {
+     "p": "al",
+     "desde": 25.692,
+     "hasta": 25.762
+    },
+    {
+     "p": "folio",
+     "desde": 25.82,
+     "hasta": 26.227
+    },
+    {
+     "p": "y",
+     "desde": 26.389,
+     "hasta": 26.505
+    },
+    {
+     "p": "comprueba",
+     "desde": 26.598,
+     "hasta": 27.051
+    },
+    {
+     "p": "que",
+     "desde": 27.097,
+     "hasta": 27.179
+    },
+    {
+     "p": "tiene",
+     "desde": 27.225,
+     "hasta": 27.434
+    },
+    {
+     "p": "sentido.",
+     "desde": 27.48,
+     "hasta": 28.142
+    }
+   ]
+  },
+  {
+   "texto": "Para practicar, en danidemiguel.com tienes ejercicios de diédrico y una mesa de dibujo online gratis.",
+   "desde": 28.56,
+   "hasta": 36.2,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 28.56,
+     "hasta": 28.769
+    },
+    {
+     "p": "practicar,",
+     "desde": 28.816,
+     "hasta": 29.628
+    },
+    {
+     "p": "en",
+     "desde": 29.86,
+     "hasta": 30.011
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 30.081,
+     "hasta": 31.474
+    },
+    {
+     "p": "tienes",
+     "desde": 31.788,
+     "hasta": 32.171
+    },
+    {
+     "p": "ejercicios",
+     "desde": 32.241,
+     "hasta": 32.833
+    },
+    {
+     "p": "de",
+     "desde": 32.891,
+     "hasta": 32.972
+    },
+    {
+     "p": "diédrico",
+     "desde": 33.03,
+     "hasta": 33.622
+    },
+    {
+     "p": "y",
+     "desde": 33.936,
+     "hasta": 34.005
+    },
+    {
+     "p": "una",
+     "desde": 34.063,
+     "hasta": 34.191
+    },
+    {
+     "p": "mesa",
+     "desde": 34.237,
+     "hasta": 34.458
+    },
+    {
+     "p": "de",
+     "desde": 34.516,
+     "hasta": 34.586
+    },
+    {
+     "p": "dibujo",
+     "desde": 34.632,
+     "hasta": 35.039
+    },
+    {
+     "p": "online",
+     "desde": 35.073,
+     "hasta": 35.491
+    },
+    {
+     "p": "gratis.",
+     "desde": 35.515,
+     "hasta": 36.2
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo para tu próximo ejercicio y sígueme para más trucos de dibujo técnico.",
+   "desde": 36.78,
+   "hasta": 41.981,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 36.78,
+     "hasta": 37.233
+    },
+    {
+     "p": "para",
+     "desde": 37.291,
+     "hasta": 37.477
+    },
+    {
+     "p": "tu",
+     "desde": 37.523,
+     "hasta": 37.604
+    },
+    {
+     "p": "próximo",
+     "desde": 37.651,
+     "hasta": 38.069
+    },
+    {
+     "p": "ejercicio",
+     "desde": 38.092,
+     "hasta": 38.719
+    },
+    {
+     "p": "y",
+     "desde": 39.137,
+     "hasta": 39.218
+    },
+    {
+     "p": "sígueme",
+     "desde": 39.334,
+     "hasta": 39.717
+    },
+    {
+     "p": "para",
+     "desde": 39.764,
+     "hasta": 39.95
+    },
+    {
+     "p": "más",
+     "desde": 39.996,
+     "hasta": 40.17
+    },
+    {
+     "p": "trucos",
+     "desde": 40.205,
+     "hasta": 40.6
+    },
+    {
+     "p": "de",
+     "desde": 40.669,
+     "hasta": 40.739
+    },
+    {
+     "p": "dibujo",
+     "desde": 40.797,
+     "hasta": 41.18
+    },
+    {
+     "p": "técnico.",
+     "desde": 41.238,
+     "hasta": 41.981
+    }
+   ]
+  }
+ ]
+}
