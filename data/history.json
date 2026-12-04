@@ -693,5 +693,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261204-1046-video",
+  "local_date": "2026-12-04",
+  "created_at": "2026-12-04T09:46:03+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "diedrico_3_pasos",
+  "title": "Cómo entender el diédrico en 3 pasos",
+  "caption": "Si el diédrico se te atraganta, prueba esto con un folio y guárdalo 📐🗂️ #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7715382635954161686",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
