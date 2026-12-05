@@ -1,0 +1,546 @@
+{
+ "duracion": 39.706,
+ "frases": [
+  {
+   "texto": "¿Siempre te quedas sin tiempo en el examen de dibujo técnico? Guarda este vídeo.",
+   "desde": 0.0,
+   "hasta": 4.632,
+   "palabras": [
+    {
+     "p": "¿Siempre",
+     "desde": 0.0,
+     "hasta": 0.464
+    },
+    {
+     "p": "te",
+     "desde": 0.499,
+     "hasta": 0.569
+    },
+    {
+     "p": "quedas",
+     "desde": 0.604,
+     "hasta": 0.848
+    },
+    {
+     "p": "sin",
+     "desde": 0.871,
+     "hasta": 1.022
+    },
+    {
+     "p": "tiempo",
+     "desde": 1.08,
+     "hasta": 1.416
+    },
+    {
+     "p": "en",
+     "desde": 1.451,
+     "hasta": 1.509
+    },
+    {
+     "p": "el",
+     "desde": 1.579,
+     "hasta": 1.649
+    },
+    {
+     "p": "examen",
+     "desde": 1.707,
+     "hasta": 2.09
+    },
+    {
+     "p": "de",
+     "desde": 2.148,
+     "hasta": 2.218
+    },
+    {
+     "p": "dibujo",
+     "desde": 2.276,
+     "hasta": 2.635
+    },
+    {
+     "p": "técnico?",
+     "desde": 2.682,
+     "hasta": 3.367
+    },
+    {
+     "p": "Guarda",
+     "desde": 3.564,
+     "hasta": 3.901
+    },
+    {
+     "p": "este",
+     "desde": 3.924,
+     "hasta": 4.11
+    },
+    {
+     "p": "vídeo.",
+     "desde": 4.156,
+     "hasta": 4.632
+    }
+   ]
+  },
+  {
+   "texto": "El error típico: empezar por el primero y atascarte ahí.",
+   "desde": 4.992,
+   "hasta": 8.44,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 4.992,
+     "hasta": 5.166
+    },
+    {
+     "p": "error",
+     "desde": 5.224,
+     "hasta": 5.48
+    },
+    {
+     "p": "típico:",
+     "desde": 5.55,
+     "hasta": 6.095
+    },
+    {
+     "p": "empezar",
+     "desde": 6.211,
+     "hasta": 6.618
+    },
+    {
+     "p": "por",
+     "desde": 6.676,
+     "hasta": 6.792
+    },
+    {
+     "p": "el",
+     "desde": 6.838,
+     "hasta": 6.885
+    },
+    {
+     "p": "primero",
+     "desde": 6.92,
+     "hasta": 7.268
+    },
+    {
+     "p": "y",
+     "desde": 7.338,
+     "hasta": 7.361
+    },
+    {
+     "p": "atascarte",
+     "desde": 7.407,
+     "hasta": 7.976
+    },
+    {
+     "p": "ahí.",
+     "desde": 8.022,
+     "hasta": 8.44
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: lee todo el examen y empieza por lo que mejor dominas.",
+   "desde": 8.8,
+   "hasta": 13.096,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 8.8,
+     "hasta": 9.102
+    },
+    {
+     "p": "uno:",
+     "desde": 9.183,
+     "hasta": 9.578
+    },
+    {
+     "p": "lee",
+     "desde": 9.938,
+     "hasta": 10.147
+    },
+    {
+     "p": "todo",
+     "desde": 10.205,
+     "hasta": 10.414
+    },
+    {
+     "p": "el",
+     "desde": 10.437,
+     "hasta": 10.484
+    },
+    {
+     "p": "examen",
+     "desde": 10.542,
+     "hasta": 10.983
+    },
+    {
+     "p": "y",
+     "desde": 11.076,
+     "hasta": 11.099
+    },
+    {
+     "p": "empieza",
+     "desde": 11.146,
+     "hasta": 11.552
+    },
+    {
+     "p": "por",
+     "desde": 11.61,
+     "hasta": 11.726
+    },
+    {
+     "p": "lo",
+     "desde": 11.796,
+     "hasta": 11.889
+    },
+    {
+     "p": "que",
+     "desde": 11.923,
+     "hasta": 11.993
+    },
+    {
+     "p": "mejor",
+     "desde": 12.051,
+     "hasta": 12.353
+    },
+    {
+     "p": "dominas.",
+     "desde": 12.423,
+     "hasta": 13.096
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: apunta en una esquina a qué hora debes acabar cada ejercicio.",
+   "desde": 13.456,
+   "hasta": 18.1,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 13.456,
+     "hasta": 13.769
+    },
+    {
+     "p": "dos:",
+     "desde": 13.827,
+     "hasta": 14.257
+    },
+    {
+     "p": "apunta",
+     "desde": 14.571,
+     "hasta": 14.988
+    },
+    {
+     "p": "en",
+     "desde": 15.023,
+     "hasta": 15.081
+    },
+    {
+     "p": "una",
+     "desde": 15.163,
+     "hasta": 15.279
+    },
+    {
+     "p": "esquina",
+     "desde": 15.302,
+     "hasta": 15.685
+    },
+    {
+     "p": "a",
+     "desde": 15.72,
+     "hasta": 15.743
+    },
+    {
+     "p": "qué",
+     "desde": 15.813,
+     "hasta": 15.929
+    },
+    {
+     "p": "hora",
+     "desde": 15.952,
+     "hasta": 16.127
+    },
+    {
+     "p": "debes",
+     "desde": 16.185,
+     "hasta": 16.428
+    },
+    {
+     "p": "acabar",
+     "desde": 16.498,
+     "hasta": 16.823
+    },
+    {
+     "p": "cada",
+     "desde": 16.939,
+     "hasta": 17.229
+    },
+    {
+     "p": "ejercicio.",
+     "desde": 17.276,
+     "hasta": 18.1
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: si te atascas, pasa al siguiente y vuelve al final.",
+   "desde": 18.588,
+   "hasta": 22.976,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 18.588,
+     "hasta": 18.878
+    },
+    {
+     "p": "tres:",
+     "desde": 18.925,
+     "hasta": 19.377
+    },
+    {
+     "p": "si",
+     "desde": 19.644,
+     "hasta": 19.795
+    },
+    {
+     "p": "te",
+     "desde": 19.865,
+     "hasta": 19.935
+    },
+    {
+     "p": "atascas,",
+     "desde": 19.969,
+     "hasta": 20.538
+    },
+    {
+     "p": "pasa",
+     "desde": 20.585,
+     "hasta": 20.887
+    },
+    {
+     "p": "al",
+     "desde": 20.91,
+     "hasta": 20.979
+    },
+    {
+     "p": "siguiente",
+     "desde": 21.049,
+     "hasta": 21.63
+    },
+    {
+     "p": "y",
+     "desde": 21.746,
+     "hasta": 21.862
+    },
+    {
+     "p": "vuelve",
+     "desde": 21.943,
+     "hasta": 22.315
+    },
+    {
+     "p": "al",
+     "desde": 22.349,
+     "hasta": 22.408
+    },
+    {
+     "p": "final.",
+     "desde": 22.466,
+     "hasta": 22.976
+    }
+   ]
+  },
+  {
+   "texto": "Y deja unos minutos para repasar y remarcar.",
+   "desde": 23.29,
+   "hasta": 26.123,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 23.29,
+     "hasta": 23.371
+    },
+    {
+     "p": "deja",
+     "desde": 23.464,
+     "hasta": 23.685
+    },
+    {
+     "p": "unos",
+     "desde": 23.731,
+     "hasta": 23.928
+    },
+    {
+     "p": "minutos",
+     "desde": 23.986,
+     "hasta": 24.381
+    },
+    {
+     "p": "para",
+     "desde": 24.439,
+     "hasta": 24.625
+    },
+    {
+     "p": "repasar",
+     "desde": 24.706,
+     "hasta": 25.182
+    },
+    {
+     "p": "y",
+     "desde": 25.24,
+     "hasta": 25.264
+    },
+    {
+     "p": "remarcar.",
+     "desde": 25.38,
+     "hasta": 26.123
+    }
+   ]
+  },
+  {
+   "texto": "Para entrenar con reloj, en danidemiguel.com tienes ejercicios tipo PAU gratis.",
+   "desde": 26.61,
+   "hasta": 33.32,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 26.61,
+     "hasta": 26.843
+    },
+    {
+     "p": "entrenar",
+     "desde": 26.866,
+     "hasta": 27.342
+    },
+    {
+     "p": "con",
+     "desde": 27.411,
+     "hasta": 27.539
+    },
+    {
+     "p": "reloj,",
+     "desde": 27.62,
+     "hasta": 28.189
+    },
+    {
+     "p": "en",
+     "desde": 28.456,
+     "hasta": 28.596
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 28.677,
+     "hasta": 30.035
+    },
+    {
+     "p": "tienes",
+     "desde": 30.349,
+     "hasta": 30.72
+    },
+    {
+     "p": "ejercicios",
+     "desde": 30.79,
+     "hasta": 31.498
+    },
+    {
+     "p": "tipo",
+     "desde": 31.568,
+     "hasta": 31.881
+    },
+    {
+     "p": "PAU",
+     "desde": 32.079,
+     "hasta": 32.438
+    },
+    {
+     "p": "gratis.",
+     "desde": 32.635,
+     "hasta": 33.32
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres en el próximo vídeo?",
+   "desde": 33.634,
+   "hasta": 39.706,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 33.634,
+     "hasta": 34.11
+    },
+    {
+     "p": "y",
+     "desde": 34.156,
+     "hasta": 34.191
+    },
+    {
+     "p": "comenta:",
+     "desde": 34.261,
+     "hasta": 34.888
+    },
+    {
+     "p": "¿qué",
+     "desde": 35.085,
+     "hasta": 35.387
+    },
+    {
+     "p": "paso",
+     "desde": 35.468,
+     "hasta": 35.759
+    },
+    {
+     "p": "te",
+     "desde": 35.805,
+     "hasta": 35.875
+    },
+    {
+     "p": "cuesta",
+     "desde": 35.921,
+     "hasta": 36.235
+    },
+    {
+     "p": "más?",
+     "desde": 36.281,
+     "hasta": 36.653
+    },
+    {
+     "p": "¿Y",
+     "desde": 37.012,
+     "hasta": 37.256
+    },
+    {
+     "p": "qué",
+     "desde": 37.338,
+     "hasta": 37.43
+    },
+    {
+     "p": "tema",
+     "desde": 37.488,
+     "hasta": 37.709
+    },
+    {
+     "p": "quieres",
+     "desde": 37.767,
+     "hasta": 38.081
+    },
+    {
+     "p": "en",
+     "desde": 38.139,
+     "hasta": 38.197
+    },
+    {
+     "p": "el",
+     "desde": 38.278,
+     "hasta": 38.336
+    },
+    {
+     "p": "próximo",
+     "desde": 38.394,
+     "hasta": 38.835
+    },
+    {
+     "p": "vídeo?",
+     "desde": 38.882,
+     "hasta": 39.706
+    }
+   ]
+  }
+ ]
+}
