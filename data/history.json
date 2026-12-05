@@ -716,5 +716,23 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261205-1038",
+  "local_date": "2026-12-05",
+  "created_at": "2026-12-05T09:38:43+00:00",
+  "texts": [
+   "Odiaba dibujo en papel y saqué un 10 💀📐",
+   "TIP 1: Memoriza los pasos geométricos clave, no dibujes a ciegas 🧠✏️",
+   "TIP 2: Haz láminas de PAU en danidemiguel.com sin perder tiempo 💻😎"
+  ],
+  "title": "De odiar el dibujo en papel a sacar un 10 📐💻",
+  "caption": "Hacer láminas a mano te quita horas entre borrar, medir y volver a empezar. Practica directo en danidemiguel.com y revienta la PAU. #dibujotecnico #2bachillerato #PAU #ebau #bachillerato",
+  "format": "tips",
+  "scene": "escritorio_noche",
+  "hook": "dolor",
+  "publish_id": "p_inbox_url~v2.7715751921877010454",
+  "status": "SEND_TO_USER_INBOX",
+  "metrics": null
  }
 ]
