@@ -11,6 +11,8 @@
   viralizando (casi 5.000 visitas el primer día y subiendo), aunque en TikTok quedó cortada en el segundo 36.
   Sigue esta línea: problemas reales de estudiantes de DT/PAU, consejos prácticos, título-promesa claro y vídeos
   CORTOS (ver duración abajo). Busca temas igual de útiles, sin repetir el de ese vídeo.
+- **Confirmado (5-dic-2026)**: las GUÍAS siguen funcionando (unas 18.000 y 22.000 visitas, +120 seguidores con
+  `diedrico_3_pasos`), pero casi sin comentarios → todas las GUÍAS cierran pidiendo comentarios (frase 8).
 
 ## Formato GUÍA (el principal) — modelo: `src/videos/pau_dt_3_pasos.tsx`
 Un problema real de un estudiante de Dibujo Técnico / PAU y su solución en 3 pasos concretos que se pueden aplicar hoy.
@@ -29,12 +31,17 @@ típicos de un tema concreto y cómo evitarlos…
   3-6. «Paso uno / dos / tres: …» — acciones concretas, con verbo, que se puedan hacer hoy (puede haber una frase
      extra que desarrolle un paso).
   7. La web, SOLO si encaja de verdad con el problema (ver «Conectado con la web»); si no encaja, otro consejo.
-  8. «Guárdalo para … y sígueme para más trucos de dibujo técnico.»
+  8. Cierre con «Guárdalo» + **llamada a comentar** (pedido por Daniel el 5-dic-2026: los vídeos tienen muchas visitas
+     pero casi ningún comentario). Mezcla siempre las dos preguntas: qué paso le cuesta más (1, 2 o 3) y qué tema
+     quiere para el próximo vídeo. P. ej. «Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres en el
+     próximo vídeo?». No prometas regalos ni nada que no se vaya a cumplir.
 - **Mundo**: un único escenario persistente (habitación de estudio, aula, biblioteca, mesa de examen…) con una zona
   por paso; la cámara viaja de una zona a otra; la estudiante (o el personaje que toque) va andando y señala.
 - Cada paso tiene un **objeto que muestra el resultado** (calendario rellenándose, montón de exámenes, lámina con
   correcciones en rojo, lista que se tacha, cronómetro…) y una **insignia grande «1/2/3»** en el primer plano.
-- Final: marcapáginas grande «GUÁRDALO» + resumen de los 3 pasos en una línea.
+- Final: marcapáginas grande «GUÁRDALO» + bocadillo grande «COMENTA · ¿qué paso te cuesta más? 1 · 2 · 3» y un rótulo
+  «¿y el próximo tema? dímelo» (modelo: `Final` en `src/videos/tiempo_examen_3_pasos.tsx`).
+- En `descripcion_tiktok` invita también a comentar.
 - Consejos honestos y generales: no inventes datos del examen (número de ejercicios, puntuaciones, fechas) porque
   cambian según la comunidad; di «mira los exámenes de tu comunidad».
 - En el guion de voz: `"tipo": "guia"`.
@@ -110,3 +117,4 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - arco_gotico · (web) las catedrales góticas se trazaban a tamaño real en suelos de yeso; plantillas de cantero; arco apuntado = 2 arcos (radio = luz), empuja menos a los lados, arbotantes y vidrieras; trazarlo con compás
 - pau_dt_3_pasos · (guía, web) cómo preparar Dibujo Técnico para la PAU en 3 pasos: exámenes de otros años y qué se repite, calendario con un bloque al día y ejercicio cronometrado, corregir y lista de fallos
 - diedrico_3_pasos · (guía, web) cómo entender el diédrico en 3 pasos: folio doblado en L (pliegue = línea de tierra) y un lápiz con sus proyecciones r' y r'', boceto rápido en perspectiva antes de trazar, comprobar la solución con el folio
+- tiempo_examen_3_pasos · (guía, web) cómo no quedarte sin tiempo en el examen de DT en 3 pasos: leer todo y empezar por lo que dominas, hora límite por ejercicio apuntada en una esquina, si te atascas pasar al siguiente y volver; minutos finales para repasar y remarcar
