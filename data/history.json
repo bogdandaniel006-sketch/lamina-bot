@@ -765,5 +765,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261206-1105-video",
+  "local_date": "2026-12-06",
+  "created_at": "2026-12-06T10:05:17+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "monge_secreto_diedrico",
+  "title": "El diédrico fue un secreto militar",
+  "caption": "El sistema diédrico nació como secreto militar 🏰📐 ¿Lo sabías? Te leo en comentarios #dibujotecnico #diedrico #geometria #curiosidades #PAU",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7716127156791134230",
+  "status": "PROCESSING_UPLOAD",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
