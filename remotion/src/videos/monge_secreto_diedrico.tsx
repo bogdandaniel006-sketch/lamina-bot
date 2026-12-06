@@ -213,12 +213,12 @@ const Calculos: React.FC = () => {
 const DosPlanos: React.FC = () => {
   const t = useT();
   const p = usePop(12.6);
+  const pP = usePop(13.4), pP1 = usePop(15.0), pP2 = usePop(15.5);
   if (t < 12.6) return null;
   const P: [number, number] = [20, -200], P1: [number, number] = [20, 0], P2: [number, number] = [80, -260], F: [number, number] = [80, -60];
   const l1 = interpolate(t, [14.2, 14.9], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const l2 = interpolate(t, [14.6, 15.3], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const ref = interpolate(t, [15.6, 16.2], [0, 1], clamp);
-  const pP = usePop(13.4), pP1 = usePop(15.0), pP2 = usePop(15.5);
   const Punto = ({ q, k, c, txt }: { q: [number, number]; k: number; c: string; txt: string }) => (
     <g transform={`translate(${q[0]},${q[1]}) scale(${k})`}>
       <circle r={15} fill={c} stroke={TINTA} strokeWidth={4} />
