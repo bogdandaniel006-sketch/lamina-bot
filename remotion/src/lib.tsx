@@ -46,7 +46,7 @@ const TINTA = "#2b2233";
 
 /** Personaje ilustrado. Origen en los pies. */
 export const Personaje: React.FC<{
-  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina" | "romano" | "maestro"; mira?: 1 | -1; andando?: boolean;
+  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina" | "romano" | "maestro" | "monge" | "oficial"; mira?: 1 | -1; andando?: boolean;
   brazo?: "abajo" | "señalar" | "arriba" | "baston"; boca?: "cerrada" | "hablando" | "sonrisa" | "o";
   escala?: number; aparece?: number;
 }> = ({ x, y, tipo, mira = 1, andando = false, brazo = "abajo", boca = "cerrada", escala = 1, aparece }) => {
@@ -62,11 +62,12 @@ export const Personaje: React.FC<{
   const PIEL: Record<string, [string, string]> = {
     tales: ["#eeb98f", "#d89b70"], egipcio: ["#b97a4b", "#9a6038"], ingeniero: ["#f1c6a0", "#d9a37c"],
     obrero: ["#d79d6e", "#b97f52"], nina: ["#8d5a3b", "#6f4329"], romano: ["#e8b48a", "#cf9468"], maestro: ["#e9b892", "#cc9870"],
+    monge: ["#f1c6a0", "#d9a37c"], oficial: ["#e8b48a", "#cf9468"],
   };
   const [piel, sombraPiel] = PIEL[tipo];
   const ropa = tipo === "tales" || tipo === "romano" ? "#f4f1ea" : "#fbf7ee";
-  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel, romano: ropa, maestro: "#8a5a3b" };
-  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel, romano: piel, maestro: "#5a4632" };
+  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel, romano: ropa, maestro: "#8a5a3b", monge: "#2f4f8f", oficial: "#1f3a7a" };
+  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel, romano: piel, maestro: "#5a4632", monge: "#f4f1ea", oficial: "#f4f1ea" };
 
   const anguloDelantero =
     brazo === "señalar" ? -100 : brazo === "arriba" ? -155 : brazo === "baston" ? -25 : -swing * 0.8 + 6;
@@ -149,6 +150,22 @@ export const Personaje: React.FC<{
           <path d="M-26,-180 Q0,-150 26,-180" fill="#c9b38a" stroke={TINTA} strokeWidth={4} />
         </g>
       )}
+      {tipo === "monge" && (
+        <g>
+          <path d="M-34,-178 Q-40,-120 -46,-48 Q0,-40 46,-48 Q40,-120 34,-178 Q0,-190 -34,-178 Z" fill="#2f4f8f" stroke={TINTA} strokeWidth={4} />
+          <path d="M-14,-176 L-14,-70 L14,-70 L14,-176 Z" fill="#e7b424" stroke={TINTA} strokeWidth={3} />
+          {[-150, -126, -102, -78].map((cy) => <circle key={cy} cx={0} cy={cy} r={3} fill="#8a5a1a" />)}
+          <path d="M-12,-184 Q0,-164 12,-184 L6,-152 L-6,-152 Z" fill="white" stroke={TINTA} strokeWidth={3} />
+        </g>
+      )}
+      {tipo === "oficial" && (
+        <g>
+          <path d="M-34,-178 Q-40,-120 -46,-48 Q0,-40 46,-48 Q40,-120 34,-178 Q0,-190 -34,-178 Z" fill="#1f3a7a" stroke={TINTA} strokeWidth={4} />
+          <path d="M-14,-178 L-20,-110 L-8,-110 Z M14,-178 L20,-110 L8,-110 Z" fill="#c92a2a" stroke={TINTA} strokeWidth={3} />
+          <path d="M-30,-176 L30,-64" stroke="white" strokeWidth={9} />
+          <path d="M-44,-180 Q-30,-192 -18,-180 M18,-180 Q30,-192 44,-180" fill="none" stroke="#e7b424" strokeWidth={10} strokeLinecap="round" />
+        </g>
+      )}
       {/* cabeza */}
       <g transform="translate(0,-214)">
         <rect x={-10} y={14} width={20} height={20} fill={piel} stroke={TINTA} strokeWidth={4} />
@@ -200,6 +217,22 @@ export const Personaje: React.FC<{
             <path d="M-40,-14 Q-42,-56 0,-56 Q42,-56 40,-14 Q36,-30 0,-32 Q-36,-30 -40,-14 Z" fill="#7a2a2a" stroke={TINTA} strokeWidth={4} />
             <path d="M-38,-6 Q-40,6 -34,14" fill="none" stroke="#6b4a2a" strokeWidth={7} />
             <path d="M-24,12 Q-20,42 6,44 Q28,40 28,14 Q16,24 4,22 Q-10,24 -24,12 Z" fill="#8a6a4a" />
+          </>
+        )}
+        {tipo === "monge" && (
+          <>
+            <path d="M-38,-8 Q-42,-50 0,-48 Q38,-48 38,-14 Q20,-32 0,-30 Q-20,-30 -38,-8 Z" fill="#eceff1" stroke={TINTA} strokeWidth={3} />
+            <circle cx={-40} cy={-6} r={12} fill="#eceff1" stroke={TINTA} strokeWidth={3} />
+            <circle cx={-40} cy={16} r={11} fill="#eceff1" stroke={TINTA} strokeWidth={3} />
+            <path d="M-50,22 l-10,-8 l0,16 z M-50,22 l-10,10" fill="#1d1a22" stroke={TINTA} strokeWidth={2} />
+          </>
+        )}
+        {tipo === "oficial" && (
+          <>
+            <circle cx={-38} cy={4} r={11} fill="#dee2e6" stroke={TINTA} strokeWidth={3} />
+            <path d="M-62,-26 Q0,-92 62,-26 Q0,-42 -62,-26 Z" fill="#1d1a22" stroke={TINTA} strokeWidth={3} />
+            <circle cx={0} cy={-46} r={8} fill="white" stroke="#c92a2a" strokeWidth={4} />
+            <path d="M4,6 Q12,0 24,6" fill="none" stroke="#5a3a22" strokeWidth={5} strokeLinecap="round" />
           </>
         )}
         {/* ojos */}

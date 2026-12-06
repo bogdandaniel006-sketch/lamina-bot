@@ -9,5 +9,6 @@ import { arco_gotico } from "./arco_gotico";
 import { pau_dt_3_pasos } from "./pau_dt_3_pasos";
 import { diedrico_3_pasos } from "./diedrico_3_pasos";
 import { tiempo_examen_3_pasos } from "./tiempo_examen_3_pasos";
+import { monge_secreto_diedrico } from "./monge_secreto_diedrico";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico];
