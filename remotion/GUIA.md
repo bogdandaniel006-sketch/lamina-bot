@@ -46,6 +46,32 @@ típicos de un tema concreto y cómo evitarlos…
   cambian según la comunidad; di «mira los exámenes de tu comunidad».
 - En el guion de voz: `"tipo": "guia"`.
 
+## PRUEBA (desde el 7-dic-2026): GUÍAS de DIÉDRICO con humor — pedido por Daniel
+El diédrico es el tema más difícil de DT y a casi nadie le gusta: estos vídeos se «meten» con él a base de bromas,
+pero lo siguen explicando de verdad. Es una prueba: se hacen algunos, se mira cómo funcionan y Daniel dirá si se
+sigue, se cambia o se vuelve a lo de antes. Hasta que diga otra cosa:
+- **Lunes, miércoles y viernes**: GUÍA de **diédrico con humor**. **Martes y jueves**: GUÍA normal como siempre
+  (cualquier tema útil de DT/PAU, sin chistes forzados). Domingos y sábados, sin cambios.
+- Mismo formato GUÍA (8 frases, 90-100 palabras como MÁXIMO, 3 pasos, título enorme, insignias 1/2/3, GUÁRDALO +
+  COMENTA). La broma no puede comerse la explicación: cada paso sigue siendo una acción concreta y correcta.
+- **1-2 bromas por vídeo**, cortas y dentro de las frases (sobre todo en el gancho, el error típico y alguna
+  coletilla de un paso), del tipo quejarse del diédrico como de un enemigo común: «el diédrico: ese tema que te
+  mira desde dos planos a la vez», «si la recta tiene dos proyecciones, tú tienes dos dolores de cabeza»… Sin
+  insultar a nadie (ni profes ni alumnos), sin palabrotas y sin burlarse de quien suspende: la broma va contra el
+  diédrico, y quien ve el vídeo está del lado de la estudiante.
+- Visualmente, también gracioso: la estudiante pone caras (boca «o», sudor, se rasca la cabeza), la línea de tierra
+  como un precipicio, proyecciones que «se escapan», una recta personificada con cara de malvada, un rótulo
+  «DIÉDRICO 0 · TÚ 1» al acertar… Todo con las piezas de siempre (puedes añadir piezas nuevas a lib.tsx sin romper
+  las existentes).
+- Temas de diédrico (uno por vídeo, sin repetir `diedrico_3_pasos`, que ya explicó el folio doblado en L y el
+  boceto): notación y cómo leer puntos (cota y alejamiento), trazas de una recta, pertenencia punto-recta-plano,
+  trazas de un plano, intersección de planos, intersección recta-plano, paralelismo, perpendicularidad recta-plano,
+  verdadera magnitud con abatimientos, cambios de plano, giros, distancias, secciones de cuerpos… Solo contenido
+  correcto: si dudas de una construcción, elige otra.
+- El título puede llevar el tono («DIÉDRICO · deja de odiarlo en 3 pasos», «LAS TRAZAS · sin llorar»).
+- En el guion de voz añade `"humor": true`; en «Temas ya hechos» márcalo como `(guía humor, …)` para poder comparar
+  luego cómo funcionan frente a las GUÍAS normales.
+
 ## Formato dato curioso (solo domingos)
 Estilo (ver `src/videos/tales_piramide.tsx` y `src/videos/torre_eiffel.tsx`):
 **un único mundo/paisaje a pantalla completa** que no desaparece; la cámara se mueve y hace zoom por él; los personajes
