@@ -1,0 +1,551 @@
+{
+ "duracion": 46.346,
+ "frases": [
+  {
+   "texto": "¿Te bloqueas con las tangencias? Guarda este vídeo.",
+   "desde": 0.0,
+   "hasta": 3.379,
+   "palabras": [
+    {
+     "p": "¿Te",
+     "desde": 0.0,
+     "hasta": 0.244
+    },
+    {
+     "p": "bloqueas",
+     "desde": 0.279,
+     "hasta": 0.673
+    },
+    {
+     "p": "con",
+     "desde": 0.72,
+     "hasta": 0.824
+    },
+    {
+     "p": "las",
+     "desde": 0.848,
+     "hasta": 0.964
+    },
+    {
+     "p": "tangencias?",
+     "desde": 1.01,
+     "hasta": 1.811
+    },
+    {
+     "p": "Guarda",
+     "desde": 2.171,
+     "hasta": 2.531
+    },
+    {
+     "p": "este",
+     "desde": 2.612,
+     "hasta": 2.798
+    },
+    {
+     "p": "vídeo.",
+     "desde": 2.844,
+     "hasta": 3.379
+    }
+   ]
+  },
+  {
+   "texto": "El error típico: memorizar cada caso sin entender por qué funciona.",
+   "desde": 3.959,
+   "hasta": 8.568,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 3.959,
+     "hasta": 4.122
+    },
+    {
+     "p": "error",
+     "desde": 4.191,
+     "hasta": 4.435
+    },
+    {
+     "p": "típico:",
+     "desde": 4.505,
+     "hasta": 5.166
+    },
+    {
+     "p": "memorizar",
+     "desde": 5.329,
+     "hasta": 5.863
+    },
+    {
+     "p": "cada",
+     "desde": 5.933,
+     "hasta": 6.142
+    },
+    {
+     "p": "caso",
+     "desde": 6.188,
+     "hasta": 6.513
+    },
+    {
+     "p": "sin",
+     "desde": 6.571,
+     "hasta": 6.745
+    },
+    {
+     "p": "entender",
+     "desde": 6.803,
+     "hasta": 7.291
+    },
+    {
+     "p": "por",
+     "desde": 7.372,
+     "hasta": 7.523
+    },
+    {
+     "p": "qué",
+     "desde": 7.616,
+     "hasta": 7.721
+    },
+    {
+     "p": "funciona.",
+     "desde": 7.779,
+     "hasta": 8.568
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: aprende dos reglas. El radio llega perpendicular a la recta tangente.",
+   "desde": 8.928,
+   "hasta": 14.605,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 8.928,
+     "hasta": 9.207
+    },
+    {
+     "p": "uno:",
+     "desde": 9.276,
+     "hasta": 9.683
+    },
+    {
+     "p": "aprende",
+     "desde": 9.915,
+     "hasta": 10.391
+    },
+    {
+     "p": "dos",
+     "desde": 10.461,
+     "hasta": 10.658
+    },
+    {
+     "p": "reglas.",
+     "desde": 10.774,
+     "hasta": 11.355
+    },
+    {
+     "p": "El",
+     "desde": 11.517,
+     "hasta": 11.656
+    },
+    {
+     "p": "radio",
+     "desde": 11.726,
+     "hasta": 12.028
+    },
+    {
+     "p": "llega",
+     "desde": 12.051,
+     "hasta": 12.307
+    },
+    {
+     "p": "perpendicular",
+     "desde": 12.353,
+     "hasta": 13.061
+    },
+    {
+     "p": "a",
+     "desde": 13.177,
+     "hasta": 13.201
+    },
+    {
+     "p": "la",
+     "desde": 13.259,
+     "hasta": 13.34
+    },
+    {
+     "p": "recta",
+     "desde": 13.421,
+     "hasta": 13.781
+    },
+    {
+     "p": "tangente.",
+     "desde": 13.839,
+     "hasta": 14.605
+    }
+   ]
+  },
+  {
+   "texto": "Y en circunferencias tangentes, los centros y el punto de tangencia están alineados.",
+   "desde": 15.023,
+   "hasta": 20.294,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 15.023,
+     "hasta": 15.093
+    },
+    {
+     "p": "en",
+     "desde": 15.163,
+     "hasta": 15.221
+    },
+    {
+     "p": "circunferencias",
+     "desde": 15.279,
+     "hasta": 16.033
+    },
+    {
+     "p": "tangentes,",
+     "desde": 16.091,
+     "hasta": 16.846
+    },
+    {
+     "p": "los",
+     "desde": 16.985,
+     "hasta": 17.171
+    },
+    {
+     "p": "centros",
+     "desde": 17.241,
+     "hasta": 17.682
+    },
+    {
+     "p": "y",
+     "desde": 17.751,
+     "hasta": 17.786
+    },
+    {
+     "p": "el",
+     "desde": 17.821,
+     "hasta": 17.891
+    },
+    {
+     "p": "punto",
+     "desde": 17.96,
+     "hasta": 18.286
+    },
+    {
+     "p": "de",
+     "desde": 18.332,
+     "hasta": 18.402
+    },
+    {
+     "p": "tangencia",
+     "desde": 18.448,
+     "hasta": 19.017
+    },
+    {
+     "p": "están",
+     "desde": 19.052,
+     "hasta": 19.4
+    },
+    {
+     "p": "alineados.",
+     "desde": 19.47,
+     "hasta": 20.294
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: busca dónde puede estar el centro: bisectriz, mediatriz o paralela.",
+   "desde": 20.782,
+   "hasta": 27.411,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 20.782,
+     "hasta": 21.107
+    },
+    {
+     "p": "dos:",
+     "desde": 21.165,
+     "hasta": 21.629
+    },
+    {
+     "p": "busca",
+     "desde": 22.047,
+     "hasta": 22.43
+    },
+    {
+     "p": "dónde",
+     "desde": 22.465,
+     "hasta": 22.744
+    },
+    {
+     "p": "puede",
+     "desde": 22.802,
+     "hasta": 23.034
+    },
+    {
+     "p": "estar",
+     "desde": 23.092,
+     "hasta": 23.324
+    },
+    {
+     "p": "el",
+     "desde": 23.382,
+     "hasta": 23.44
+    },
+    {
+     "p": "centro:",
+     "desde": 23.498,
+     "hasta": 24.114
+    },
+    {
+     "p": "bisectriz,",
+     "desde": 24.474,
+     "hasta": 25.449
+    },
+    {
+     "p": "mediatriz",
+     "desde": 25.565,
+     "hasta": 26.273
+    },
+    {
+     "p": "o",
+     "desde": 26.471,
+     "hasta": 26.587
+    },
+    {
+     "p": "paralela.",
+     "desde": 26.645,
+     "hasta": 27.411
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: marca siempre los puntos de tangencia y une los arcos justo ahí.",
+   "desde": 27.991,
+   "hasta": 33.251,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 27.991,
+     "hasta": 28.282
+    },
+    {
+     "p": "tres:",
+     "desde": 28.34,
+     "hasta": 28.816
+    },
+    {
+     "p": "marca",
+     "desde": 29.176,
+     "hasta": 29.489
+    },
+    {
+     "p": "siempre",
+     "desde": 29.536,
+     "hasta": 29.896
+    },
+    {
+     "p": "los",
+     "desde": 29.942,
+     "hasta": 30.07
+    },
+    {
+     "p": "puntos",
+     "desde": 30.116,
+     "hasta": 30.43
+    },
+    {
+     "p": "de",
+     "desde": 30.488,
+     "hasta": 30.546
+    },
+    {
+     "p": "tangencia",
+     "desde": 30.592,
+     "hasta": 31.254
+    },
+    {
+     "p": "y",
+     "desde": 31.521,
+     "hasta": 31.602
+    },
+    {
+     "p": "une",
+     "desde": 31.718,
+     "hasta": 31.892
+    },
+    {
+     "p": "los",
+     "desde": 31.939,
+     "hasta": 32.067
+    },
+    {
+     "p": "arcos",
+     "desde": 32.136,
+     "hasta": 32.45
+    },
+    {
+     "p": "justo",
+     "desde": 32.508,
+     "hasta": 32.821
+    },
+    {
+     "p": "ahí.",
+     "desde": 32.844,
+     "hasta": 33.251
+    }
+   ]
+  },
+  {
+   "texto": "Para practicarlo, en danidemiguel.com tienes compás, mediatrices y perpendiculares online gratis.",
+   "desde": 33.611,
+   "hasta": 40.483,
+   "palabras": [
+    {
+     "p": "Para",
+     "desde": 33.611,
+     "hasta": 33.831
+    },
+    {
+     "p": "practicarlo,",
+     "desde": 33.877,
+     "hasta": 34.678
+    },
+    {
+     "p": "en",
+     "desde": 34.841,
+     "hasta": 34.992
+    },
+    {
+     "p": "danidemiguel.com",
+     "desde": 35.05,
+     "hasta": 36.373
+    },
+    {
+     "p": "tienes",
+     "desde": 36.571,
+     "hasta": 36.942
+    },
+    {
+     "p": "compás,",
+     "desde": 37.0,
+     "hasta": 37.523
+    },
+    {
+     "p": "mediatrices",
+     "desde": 37.639,
+     "hasta": 38.394
+    },
+    {
+     "p": "y",
+     "desde": 38.452,
+     "hasta": 38.486
+    },
+    {
+     "p": "perpendiculares",
+     "desde": 38.544,
+     "hasta": 39.346
+    },
+    {
+     "p": "online",
+     "desde": 39.427,
+     "hasta": 39.798
+    },
+    {
+     "p": "gratis.",
+     "desde": 39.833,
+     "hasta": 40.483
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres en el próximo vídeo?",
+   "desde": 40.843,
+   "hasta": 46.346,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 40.843,
+     "hasta": 41.342
+    },
+    {
+     "p": "y",
+     "desde": 41.459,
+     "hasta": 41.493
+    },
+    {
+     "p": "comenta:",
+     "desde": 41.551,
+     "hasta": 42.213
+    },
+    {
+     "p": "¿qué",
+     "desde": 42.329,
+     "hasta": 42.62
+    },
+    {
+     "p": "paso",
+     "desde": 42.678,
+     "hasta": 42.933
+    },
+    {
+     "p": "te",
+     "desde": 42.991,
+     "hasta": 43.061
+    },
+    {
+     "p": "cuesta",
+     "desde": 43.107,
+     "hasta": 43.374
+    },
+    {
+     "p": "más?",
+     "desde": 43.409,
+     "hasta": 43.815
+    },
+    {
+     "p": "¿Y",
+     "desde": 43.955,
+     "hasta": 44.199
+    },
+    {
+     "p": "qué",
+     "desde": 44.315,
+     "hasta": 44.408
+    },
+    {
+     "p": "tema",
+     "desde": 44.5,
+     "hasta": 44.698
+    },
+    {
+     "p": "quieres",
+     "desde": 44.744,
+     "hasta": 45.023
+    },
+    {
+     "p": "en",
+     "desde": 45.069,
+     "hasta": 45.116
+    },
+    {
+     "p": "el",
+     "desde": 45.174,
+     "hasta": 45.232
+    },
+    {
+     "p": "próximo",
+     "desde": 45.29,
+     "hasta": 45.696
+    },
+    {
+     "p": "vídeo?",
+     "desde": 45.731,
+     "hasta": 46.346
+    }
+   ]
+  }
+ ]
+}
