@@ -811,5 +811,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261208-1042-video",
+  "local_date": "2026-12-08",
+  "created_at": "2026-12-08T09:42:59+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "limpieza_lamina_3_pasos",
+  "title": "Cómo no perder puntos por limpieza en Dibujo Técnico",
+  "caption": "Si tus láminas de Dibujo Técnico salen manchadas, guarda esto y cuéntame en comentarios qué paso te cuesta más ✏️📐 #dibujotecnico #PAU #selectividad #bachillerato #estudiar",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7716865933864077334",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
