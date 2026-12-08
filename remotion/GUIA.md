@@ -46,6 +46,32 @@ típicos de un tema concreto y cómo evitarlos…
   cambian según la comunidad; di «mira los exámenes de tu comunidad».
 - En el guion de voz: `"tipo": "guia"`.
 
+## NIVEL DE LA INFORMACIÓN (pedido por Daniel el 8-dic-2026) — OBLIGATORIO en todas las GUÍAS
+`limpieza_lamina_3_pasos` quedó flojo: «traza fino con lápiz duro» o «no borres las construcciones» son consejos que
+cualquier estudiante de 2.º de Bachillerato ya conoce. Desde ahora cada GUÍA tiene que enseñar algo que el estudiante
+NO sabía o no sabía hacer:
+- **Prueba antes de escribir**: si un alumno de 2.º de Bachillerato que estudia DT diría «eso ya lo sé», el paso no
+  vale. Cada paso dice el **cómo** (la construcción, la propiedad o la comprobación concreta), no solo el **qué**.
+  Mal: «busca dónde está el centro». Bien: «el centro está en la bisectriz; dibuja una circunferencia cualquiera
+  tangente a las dos rectas y lleva el punto con una homotecia desde el vértice».
+- **Prioriza temas de contenido de DT** (una construcción o un tipo de ejercicio de PAU y cómo resolverlo) frente a
+  hábitos de estudio genéricos. Organización, limpieza, material o tiempo de examen solo si aportan un método
+  concreto que no sea de sentido común (y como mucho uno de cada cinco GUÍAS).
+- **Al menos un «truco de experto»** por vídeo: una propiedad que ahorra trabajo, una comprobación rápida para saber
+  si la solución está bien, o la trampa concreta en la que cae casi todo el mundo y POR QUÉ (frase 2: un error
+  concreto de ese tema, no «memorizar sin entender» ni «estudiar el día antes»).
+- Ejemplos del nivel buscado (todos correctos): trazas de una recta en diédrico (donde r' corta a la LT, sube
+  perpendicular hasta r'' y ahí está la traza vertical); pentágono inscrito con el punto medio del radio; vistas
+  en sistema europeo (la planta debajo del alzado y el perfil izquierdo a la DERECHA del alzado); tangencias por
+  homotecia o por potencia; cómo comprobar una tangencia (radio perpendicular a la tangente, centros alineados con el
+  punto de tangencia); escalas (cómo sacar la escala gráfica y no equivocarse con 1:50 frente a 50:1)…
+- Gana densidad recortando paja, no superando las 100 palabras: gancho de una línea, sin frases de relleno («es muy
+  importante», «mucha gente»…), y nombres técnicos exactos (bisectriz, homotecia, traza, línea de tierra, cota…).
+- **Lo que se ve tiene que enseñar**: la construcción aparece en el mundo bien hecha y en el orden de la voz (arcos,
+  puntos con letra, rectas auxiliares finas y la solución remarcada), para que el vídeo se pueda seguir sin sonido.
+- **Solo contenido correcto**: si no estás seguro al 100 % de una construcción o de una regla, elige otra. Ante la
+  duda entre un paso sencillo y uno avanzado pero dudoso, cambia de tema.
+
 ## PRUEBA (desde el 7-dic-2026): GUÍAS de DIÉDRICO con humor — pedido por Daniel
 El diédrico es el tema más difícil de DT y a casi nadie le gusta: estos vídeos se «meten» con él a base de bromas,
 pero lo siguen explicando de verdad. Es una prueba: se hacen algunos, se mira cómo funcionan y Daniel dirá si se
@@ -146,4 +172,4 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - tiempo_examen_3_pasos · (guía, web) cómo no quedarte sin tiempo en el examen de DT en 3 pasos: leer todo y empezar por lo que dominas, hora límite por ejercicio apuntada en una esquina, si te atascas pasar al siguiente y volver; minutos finales para repasar y remarcar
 - monge_secreto_diedrico · (dato, web) Gaspard Monge en la escuela militar de Mézières resuelve los muros de una fortaleza dibujando (proyecciones sobre dos planos); se guardó como secreto militar y luego lo enseñó en París como geometría descriptiva; planta y alzado
 - tangencias_3_pasos · (guía, web) cómo entender las tangencias en 3 pasos: dos reglas (radio perpendicular a la recta tangente; centros y punto de tangencia alineados), buscar el lugar del centro (bisectriz, mediatriz o paralela), marcar los puntos de tangencia y unir los arcos ahí sin escalones
-- limpieza_lamina_3_pasos · (guía, web) cómo no perder puntos por limpieza en la lámina en 3 pasos: construcciones finas con lápiz duro y sin apretar (se borran sin surco), no borrar las construcciones (muestran el proceso), remarcar solo la solución al final con lápiz blando y un papel bajo la mano
+- limpieza_lamina_3_pasos · (guía, web) cómo no perder puntos por limpieza en la lámina en 3 pasos: construcciones finas con lápiz duro y sin apretar (se borran sin surco), no borrar las construcciones (muestran el proceso), remarcar solo la solución al final con lápiz blando y un papel bajo la mano — Daniel: consejos demasiado simples, NO repetir este nivel
