@@ -834,5 +834,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261209-1045-video",
+  "local_date": "2026-12-09",
+  "created_at": "2026-12-09T09:45:23+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "trazas_recta_humor",
+  "title": "Las trazas de una recta en diédrico, sin llorar",
+  "caption": "Las trazas de una recta en diédrico explicadas sin llorar 😭📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7717237549068093462",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
