@@ -1,0 +1,19 @@
+{
+  "titulo": "Las trazas de una recta en diédrico, sin llorar",
+  "tipo": "guia",
+  "humor": true,
+  "web": false,
+  "descripcion_tiktok": "Las trazas de una recta en diédrico explicadas sin llorar 😭📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "El diédrico te mira desde dos planos. ¿Sus trazas te hacen llorar? Guárdalo.",
+    "Error típico: poner la horizontal donde r prima corta la línea de tierra.",
+    "Paso uno: alarga r dos primas hasta la línea de tierra.",
+    "Perpendicular hasta r prima: ahí está la traza horizontal.",
+    "Paso dos: donde r prima corta la línea de tierra, perpendicular hasta r dos primas.",
+    "Paso tres, comprueba: cada traza tiene una proyección en la línea de tierra.",
+    "Truco: con r prima paralela a la línea de tierra, no hay traza vertical.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}

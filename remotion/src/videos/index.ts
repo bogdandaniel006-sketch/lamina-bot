@@ -12,5 +12,6 @@ import { tiempo_examen_3_pasos } from "./tiempo_examen_3_pasos";
 import { monge_secreto_diedrico } from "./monge_secreto_diedrico";
 import { tangencias_3_pasos } from "./tangencias_3_pasos";
 import { limpieza_lamina_3_pasos } from "./limpieza_lamina_3_pasos";
+import { trazas_recta_humor } from "./trazas_recta_humor";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos, trazas_recta_humor];
