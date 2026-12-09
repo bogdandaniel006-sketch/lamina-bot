@@ -1,0 +1,561 @@
+{
+ "duracion": 40.913,
+ "frases": [
+  {
+   "texto": "El diédrico te mira desde dos planos. ¿Sus trazas te hacen llorar? Guárdalo.",
+   "desde": 0.0,
+   "hasta": 5.573,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 0.0,
+     "hasta": 0.163
+    },
+    {
+     "p": "diédrico",
+     "desde": 0.221,
+     "hasta": 0.662
+    },
+    {
+     "p": "te",
+     "desde": 0.72,
+     "hasta": 0.789
+    },
+    {
+     "p": "mira",
+     "desde": 0.836,
+     "hasta": 1.045
+    },
+    {
+     "p": "desde",
+     "desde": 1.103,
+     "hasta": 1.37
+    },
+    {
+     "p": "dos",
+     "desde": 1.428,
+     "hasta": 1.579
+    },
+    {
+     "p": "planos.",
+     "desde": 1.637,
+     "hasta": 2.276
+    },
+    {
+     "p": "¿Sus",
+     "desde": 2.635,
+     "hasta": 2.995
+    },
+    {
+     "p": "trazas",
+     "desde": 3.042,
+     "hasta": 3.437
+    },
+    {
+     "p": "te",
+     "desde": 3.495,
+     "hasta": 3.553
+    },
+    {
+     "p": "hacen",
+     "desde": 3.599,
+     "hasta": 3.831
+    },
+    {
+     "p": "llorar?",
+     "desde": 3.855,
+     "hasta": 4.331
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 4.818,
+     "hasta": 5.573
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: poner la horizontal donde r prima corta la línea de tierra.",
+   "desde": 5.933,
+   "hasta": 10.948,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 5.933,
+     "hasta": 6.281
+    },
+    {
+     "p": "típico:",
+     "desde": 6.351,
+     "hasta": 7.001
+    },
+    {
+     "p": "poner",
+     "desde": 7.198,
+     "hasta": 7.546
+    },
+    {
+     "p": "la",
+     "desde": 7.616,
+     "hasta": 7.686
+    },
+    {
+     "p": "horizontal",
+     "desde": 7.709,
+     "hasta": 8.336
+    },
+    {
+     "p": "donde",
+     "desde": 8.394,
+     "hasta": 8.649
+    },
+    {
+     "p": "r",
+     "desde": 8.766,
+     "hasta": 8.963
+    },
+    {
+     "p": "prima",
+     "desde": 9.056,
+     "hasta": 9.369
+    },
+    {
+     "p": "corta",
+     "desde": 9.427,
+     "hasta": 9.764
+    },
+    {
+     "p": "la",
+     "desde": 9.81,
+     "hasta": 9.88
+    },
+    {
+     "p": "línea",
+     "desde": 9.938,
+     "hasta": 10.217
+    },
+    {
+     "p": "de",
+     "desde": 10.275,
+     "hasta": 10.344
+    },
+    {
+     "p": "tierra.",
+     "desde": 10.391,
+     "hasta": 10.948
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: alarga r dos primas hasta la línea de tierra.",
+   "desde": 11.215,
+   "hasta": 15.232,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 11.215,
+     "hasta": 11.575
+    },
+    {
+     "p": "uno:",
+     "desde": 11.668,
+     "hasta": 12.074
+    },
+    {
+     "p": "alarga",
+     "desde": 12.19,
+     "hasta": 12.783
+    },
+    {
+     "p": "r",
+     "desde": 12.98,
+     "hasta": 13.061
+    },
+    {
+     "p": "dos",
+     "desde": 13.131,
+     "hasta": 13.317
+    },
+    {
+     "p": "primas",
+     "desde": 13.363,
+     "hasta": 13.735
+    },
+    {
+     "p": "hasta",
+     "desde": 13.793,
+     "hasta": 14.036
+    },
+    {
+     "p": "la",
+     "desde": 14.083,
+     "hasta": 14.164
+    },
+    {
+     "p": "línea",
+     "desde": 14.222,
+     "hasta": 14.501
+    },
+    {
+     "p": "de",
+     "desde": 14.571,
+     "hasta": 14.64
+    },
+    {
+     "p": "tierra.",
+     "desde": 14.687,
+     "hasta": 15.232
+    }
+   ]
+  },
+  {
+   "texto": "Perpendicular hasta r prima: ahí está la traza horizontal.",
+   "desde": 15.65,
+   "hasta": 19.737,
+   "palabras": [
+    {
+     "p": "Perpendicular",
+     "desde": 15.65,
+     "hasta": 16.463
+    },
+    {
+     "p": "hasta",
+     "desde": 16.556,
+     "hasta": 17.02
+    },
+    {
+     "p": "r",
+     "desde": 17.183,
+     "hasta": 17.229
+    },
+    {
+     "p": "prima:",
+     "desde": 17.345,
+     "hasta": 17.914
+    },
+    {
+     "p": "ahí",
+     "desde": 18.053,
+     "hasta": 18.227
+    },
+    {
+     "p": "está",
+     "desde": 18.274,
+     "hasta": 18.448
+    },
+    {
+     "p": "la",
+     "desde": 18.518,
+     "hasta": 18.599
+    },
+    {
+     "p": "traza",
+     "desde": 18.657,
+     "hasta": 18.936
+    },
+    {
+     "p": "horizontal.",
+     "desde": 18.959,
+     "hasta": 19.737
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: donde r prima corta la línea de tierra, perpendicular hasta r dos primas.",
+   "desde": 19.899,
+   "hasta": 25.82,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 19.899,
+     "hasta": 20.201
+    },
+    {
+     "p": "dos:",
+     "desde": 20.259,
+     "hasta": 20.77
+    },
+    {
+     "p": "donde",
+     "desde": 20.933,
+     "hasta": 21.211
+    },
+    {
+     "p": "r",
+     "desde": 21.304,
+     "hasta": 21.362
+    },
+    {
+     "p": "prima",
+     "desde": 21.455,
+     "hasta": 21.757
+    },
+    {
+     "p": "corta",
+     "desde": 21.815,
+     "hasta": 22.105
+    },
+    {
+     "p": "la",
+     "desde": 22.175,
+     "hasta": 22.256
+    },
+    {
+     "p": "línea",
+     "desde": 22.314,
+     "hasta": 22.628
+    },
+    {
+     "p": "de",
+     "desde": 22.686,
+     "hasta": 22.767
+    },
+    {
+     "p": "tierra,",
+     "desde": 22.825,
+     "hasta": 23.359
+    },
+    {
+     "p": "perpendicular",
+     "desde": 23.475,
+     "hasta": 24.23
+    },
+    {
+     "p": "hasta",
+     "desde": 24.276,
+     "hasta": 24.508
+    },
+    {
+     "p": "r",
+     "desde": 24.625,
+     "hasta": 24.706
+    },
+    {
+     "p": "dos",
+     "desde": 24.938,
+     "hasta": 25.159
+    },
+    {
+     "p": "primas.",
+     "desde": 25.228,
+     "hasta": 25.82
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres, comprueba: cada traza tiene una proyección en la línea de tierra.",
+   "desde": 26.087,
+   "hasta": 30.998,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 26.087,
+     "hasta": 26.412
+    },
+    {
+     "p": "tres,",
+     "desde": 26.471,
+     "hasta": 26.923
+    },
+    {
+     "p": "comprueba:",
+     "desde": 27.086,
+     "hasta": 27.852
+    },
+    {
+     "p": "cada",
+     "desde": 28.049,
+     "hasta": 28.317
+    },
+    {
+     "p": "traza",
+     "desde": 28.375,
+     "hasta": 28.711
+    },
+    {
+     "p": "tiene",
+     "desde": 28.769,
+     "hasta": 29.025
+    },
+    {
+     "p": "una",
+     "desde": 29.071,
+     "hasta": 29.21
+    },
+    {
+     "p": "proyección",
+     "desde": 29.257,
+     "hasta": 29.756
+    },
+    {
+     "p": "en",
+     "desde": 29.814,
+     "hasta": 29.861
+    },
+    {
+     "p": "la",
+     "desde": 29.919,
+     "hasta": 29.988
+    },
+    {
+     "p": "línea",
+     "desde": 30.035,
+     "hasta": 30.325
+    },
+    {
+     "p": "de",
+     "desde": 30.383,
+     "hasta": 30.464
+    },
+    {
+     "p": "tierra.",
+     "desde": 30.511,
+     "hasta": 30.998
+    }
+   ]
+  },
+  {
+   "texto": "Truco: con r prima paralela a la línea de tierra, no hay traza vertical.",
+   "desde": 31.161,
+   "hasta": 35.944,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 31.161,
+     "hasta": 31.753
+    },
+    {
+     "p": "con",
+     "desde": 32.02,
+     "hasta": 32.241
+    },
+    {
+     "p": "r",
+     "desde": 32.357,
+     "hasta": 32.403
+    },
+    {
+     "p": "prima",
+     "desde": 32.484,
+     "hasta": 32.775
+    },
+    {
+     "p": "paralela",
+     "desde": 32.844,
+     "hasta": 33.309
+    },
+    {
+     "p": "a",
+     "desde": 33.332,
+     "hasta": 33.355
+    },
+    {
+     "p": "la",
+     "desde": 33.413,
+     "hasta": 33.483
+    },
+    {
+     "p": "línea",
+     "desde": 33.529,
+     "hasta": 33.785
+    },
+    {
+     "p": "de",
+     "desde": 33.831,
+     "hasta": 33.912
+    },
+    {
+     "p": "tierra,",
+     "desde": 33.959,
+     "hasta": 34.412
+    },
+    {
+     "p": "no",
+     "desde": 34.574,
+     "hasta": 34.725
+    },
+    {
+     "p": "hay",
+     "desde": 34.772,
+     "hasta": 34.876
+    },
+    {
+     "p": "traza",
+     "desde": 34.946,
+     "hasta": 35.248
+    },
+    {
+     "p": "vertical.",
+     "desde": 35.294,
+     "hasta": 35.944
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 36.362,
+   "hasta": 40.913,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 36.362,
+     "hasta": 36.908
+    },
+    {
+     "p": "y",
+     "desde": 36.943,
+     "hasta": 36.966
+    },
+    {
+     "p": "comenta:",
+     "desde": 37.024,
+     "hasta": 37.616
+    },
+    {
+     "p": "¿qué",
+     "desde": 37.651,
+     "hasta": 37.906
+    },
+    {
+     "p": "paso",
+     "desde": 37.964,
+     "hasta": 38.22
+    },
+    {
+     "p": "te",
+     "desde": 38.278,
+     "hasta": 38.359
+    },
+    {
+     "p": "cuesta",
+     "desde": 38.394,
+     "hasta": 38.673
+    },
+    {
+     "p": "más?",
+     "desde": 38.719,
+     "hasta": 39.091
+    },
+    {
+     "p": "¿Qué",
+     "desde": 39.288,
+     "hasta": 39.532
+    },
+    {
+     "p": "tema",
+     "desde": 39.601,
+     "hasta": 39.81
+    },
+    {
+     "p": "quieres",
+     "desde": 39.868,
+     "hasta": 40.147
+    },
+    {
+     "p": "después?",
+     "desde": 40.193,
+     "hasta": 40.913
+    }
+   ]
+  }
+ ]
+}
