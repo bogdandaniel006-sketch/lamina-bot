@@ -1,0 +1,561 @@
+{
+ "duracion": 41.378,
+ "frases": [
+  {
+   "texto": "¿Te lías con las vistas? Guarda este vídeo.",
+   "desde": 0.0,
+   "hasta": 2.879,
+   "palabras": [
+    {
+     "p": "¿Te",
+     "desde": 0.0,
+     "hasta": 0.255
+    },
+    {
+     "p": "lías",
+     "desde": 0.302,
+     "hasta": 0.557
+    },
+    {
+     "p": "con",
+     "desde": 0.615,
+     "hasta": 0.72
+    },
+    {
+     "p": "las",
+     "desde": 0.755,
+     "hasta": 0.894
+    },
+    {
+     "p": "vistas?",
+     "desde": 0.952,
+     "hasta": 1.614
+    },
+    {
+     "p": "Guarda",
+     "desde": 1.811,
+     "hasta": 2.159
+    },
+    {
+     "p": "este",
+     "desde": 2.183,
+     "hasta": 2.368
+    },
+    {
+     "p": "vídeo.",
+     "desde": 2.415,
+     "hasta": 2.879
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: perfil izquierdo a la izquierda. En sistema europeo va a la derecha.",
+   "desde": 3.193,
+   "hasta": 8.766,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 3.193,
+     "hasta": 3.553
+    },
+    {
+     "p": "típico:",
+     "desde": 3.622,
+     "hasta": 4.319
+    },
+    {
+     "p": "perfil",
+     "desde": 4.551,
+     "hasta": 4.981
+    },
+    {
+     "p": "izquierdo",
+     "desde": 5.062,
+     "hasta": 5.584
+    },
+    {
+     "p": "a",
+     "desde": 5.619,
+     "hasta": 5.642
+    },
+    {
+     "p": "la",
+     "desde": 5.677,
+     "hasta": 5.735
+    },
+    {
+     "p": "izquierda.",
+     "desde": 5.77,
+     "hasta": 6.444
+    },
+    {
+     "p": "En",
+     "desde": 6.641,
+     "hasta": 6.803
+    },
+    {
+     "p": "sistema",
+     "desde": 6.838,
+     "hasta": 7.221
+    },
+    {
+     "p": "europeo",
+     "desde": 7.245,
+     "hasta": 7.721
+    },
+    {
+     "p": "va",
+     "desde": 7.779,
+     "hasta": 7.895
+    },
+    {
+     "p": "a",
+     "desde": 7.941,
+     "hasta": 7.964
+    },
+    {
+     "p": "la",
+     "desde": 8.022,
+     "hasta": 8.092
+    },
+    {
+     "p": "derecha.",
+     "desde": 8.15,
+     "hasta": 8.766
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: como alzado, la vista con más detalle y menos aristas ocultas.",
+   "desde": 9.253,
+   "hasta": 14.211,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.253,
+     "hasta": 9.601
+    },
+    {
+     "p": "uno:",
+     "desde": 9.671,
+     "hasta": 10.147
+    },
+    {
+     "p": "como",
+     "desde": 10.31,
+     "hasta": 10.542
+    },
+    {
+     "p": "alzado,",
+     "desde": 10.577,
+     "hasta": 11.088
+    },
+    {
+     "p": "la",
+     "desde": 11.134,
+     "hasta": 11.204
+    },
+    {
+     "p": "vista",
+     "desde": 11.25,
+     "hasta": 11.517
+    },
+    {
+     "p": "con",
+     "desde": 11.564,
+     "hasta": 11.68
+    },
+    {
+     "p": "más",
+     "desde": 11.726,
+     "hasta": 11.9
+    },
+    {
+     "p": "detalle",
+     "desde": 11.947,
+     "hasta": 12.318
+    },
+    {
+     "p": "y",
+     "desde": 12.376,
+     "hasta": 12.492
+    },
+    {
+     "p": "menos",
+     "desde": 12.608,
+     "hasta": 12.899
+    },
+    {
+     "p": "aristas",
+     "desde": 12.968,
+     "hasta": 13.386
+    },
+    {
+     "p": "ocultas.",
+     "desde": 13.456,
+     "hasta": 14.211
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: planta debajo del alzado y perfil izquierdo a su derecha.",
+   "desde": 14.571,
+   "hasta": 18.738,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 14.571,
+     "hasta": 14.884
+    },
+    {
+     "p": "dos:",
+     "desde": 14.93,
+     "hasta": 15.406
+    },
+    {
+     "p": "planta",
+     "desde": 15.72,
+     "hasta": 16.08
+    },
+    {
+     "p": "debajo",
+     "desde": 16.138,
+     "hasta": 16.428
+    },
+    {
+     "p": "del",
+     "desde": 16.486,
+     "hasta": 16.59
+    },
+    {
+     "p": "alzado",
+     "desde": 16.648,
+     "hasta": 17.031
+    },
+    {
+     "p": "y",
+     "desde": 17.066,
+     "hasta": 17.101
+    },
+    {
+     "p": "perfil",
+     "desde": 17.159,
+     "hasta": 17.473
+    },
+    {
+     "p": "izquierdo",
+     "desde": 17.542,
+     "hasta": 17.96
+    },
+    {
+     "p": "a",
+     "desde": 17.983,
+     "hasta": 18.007
+    },
+    {
+     "p": "su",
+     "desde": 18.03,
+     "hasta": 18.134
+    },
+    {
+     "p": "derecha.",
+     "desde": 18.192,
+     "hasta": 18.738
+    }
+   ]
+  },
+  {
+   "texto": "¿Por qué? Miras desde la izquierda y se proyecta detrás de la pieza.",
+   "desde": 19.156,
+   "hasta": 23.939,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 19.156,
+     "hasta": 19.423
+    },
+    {
+     "p": "qué?",
+     "desde": 19.469,
+     "hasta": 19.783
+    },
+    {
+     "p": "Miras",
+     "desde": 20.271,
+     "hasta": 20.63
+    },
+    {
+     "p": "desde",
+     "desde": 20.689,
+     "hasta": 20.956
+    },
+    {
+     "p": "la",
+     "desde": 21.014,
+     "hasta": 21.072
+    },
+    {
+     "p": "izquierda",
+     "desde": 21.118,
+     "hasta": 21.687
+    },
+    {
+     "p": "y",
+     "desde": 21.884,
+     "hasta": 21.954
+    },
+    {
+     "p": "se",
+     "desde": 22.035,
+     "hasta": 22.117
+    },
+    {
+     "p": "proyecta",
+     "desde": 22.186,
+     "hasta": 22.709
+    },
+    {
+     "p": "detrás",
+     "desde": 22.767,
+     "hasta": 23.138
+    },
+    {
+     "p": "de",
+     "desde": 23.173,
+     "hasta": 23.231
+    },
+    {
+     "p": "la",
+     "desde": 23.278,
+     "hasta": 23.336
+    },
+    {
+     "p": "pieza.",
+     "desde": 23.382,
+     "hasta": 23.939
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres, comprueba: alzado y planta, misma anchura; alzado y perfil, misma altura.",
+   "desde": 24.299,
+   "hasta": 31.393,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 24.299,
+     "hasta": 24.648
+    },
+    {
+     "p": "tres,",
+     "desde": 24.706,
+     "hasta": 25.205
+    },
+    {
+     "p": "comprueba:",
+     "desde": 25.367,
+     "hasta": 26.145
+    },
+    {
+     "p": "alzado",
+     "desde": 26.377,
+     "hasta": 26.842
+    },
+    {
+     "p": "y",
+     "desde": 26.888,
+     "hasta": 26.911
+    },
+    {
+     "p": "planta,",
+     "desde": 26.97,
+     "hasta": 27.562
+    },
+    {
+     "p": "misma",
+     "desde": 27.759,
+     "hasta": 28.142
+    },
+    {
+     "p": "anchura;",
+     "desde": 28.165,
+     "hasta": 28.769
+    },
+    {
+     "p": "alzado",
+     "desde": 29.001,
+     "hasta": 29.524
+    },
+    {
+     "p": "y",
+     "desde": 29.559,
+     "hasta": 29.593
+    },
+    {
+     "p": "perfil,",
+     "desde": 29.651,
+     "hasta": 30.244
+    },
+    {
+     "p": "misma",
+     "desde": 30.406,
+     "hasta": 30.754
+    },
+    {
+     "p": "altura.",
+     "desde": 30.789,
+     "hasta": 31.393
+    }
+   ]
+  },
+  {
+   "texto": "La profundidad pasa de planta a perfil con una recta a cuarenta y cinco grados.",
+   "desde": 31.811,
+   "hasta": 36.676,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 31.811,
+     "hasta": 31.95
+    },
+    {
+     "p": "profundidad",
+     "desde": 31.997,
+     "hasta": 32.566
+    },
+    {
+     "p": "pasa",
+     "desde": 32.624,
+     "hasta": 32.891
+    },
+    {
+     "p": "de",
+     "desde": 32.937,
+     "hasta": 33.007
+    },
+    {
+     "p": "planta",
+     "desde": 33.042,
+     "hasta": 33.367
+    },
+    {
+     "p": "a",
+     "desde": 33.402,
+     "hasta": 33.425
+    },
+    {
+     "p": "perfil",
+     "desde": 33.471,
+     "hasta": 33.901
+    },
+    {
+     "p": "con",
+     "desde": 34.168,
+     "hasta": 34.354
+    },
+    {
+     "p": "una",
+     "desde": 34.435,
+     "hasta": 34.586
+    },
+    {
+     "p": "recta",
+     "desde": 34.656,
+     "hasta": 35.085
+    },
+    {
+     "p": "a",
+     "desde": 35.12,
+     "hasta": 35.143
+    },
+    {
+     "p": "cuarenta",
+     "desde": 35.201,
+     "hasta": 35.666
+    },
+    {
+     "p": "y",
+     "desde": 35.701,
+     "hasta": 35.724
+    },
+    {
+     "p": "cinco",
+     "desde": 35.77,
+     "hasta": 36.084
+    },
+    {
+     "p": "grados.",
+     "desde": 36.13,
+     "hasta": 36.676
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 36.943,
+   "hasta": 41.378,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 36.943,
+     "hasta": 37.361
+    },
+    {
+     "p": "y",
+     "desde": 37.396,
+     "hasta": 37.419
+    },
+    {
+     "p": "comenta:",
+     "desde": 37.465,
+     "hasta": 38.139
+    },
+    {
+     "p": "¿qué",
+     "desde": 38.208,
+     "hasta": 38.464
+    },
+    {
+     "p": "paso",
+     "desde": 38.51,
+     "hasta": 38.731
+    },
+    {
+     "p": "te",
+     "desde": 38.777,
+     "hasta": 38.847
+    },
+    {
+     "p": "cuesta",
+     "desde": 38.893,
+     "hasta": 39.184
+    },
+    {
+     "p": "más?",
+     "desde": 39.23,
+     "hasta": 39.613
+    },
+    {
+     "p": "¿Qué",
+     "desde": 39.845,
+     "hasta": 40.101
+    },
+    {
+     "p": "tema",
+     "desde": 40.159,
+     "hasta": 40.356
+    },
+    {
+     "p": "quieres",
+     "desde": 40.403,
+     "hasta": 40.658
+    },
+    {
+     "p": "después?",
+     "desde": 40.693,
+     "hasta": 41.378
+    }
+   ]
+  }
+ ]
+}
