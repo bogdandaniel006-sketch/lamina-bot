@@ -857,5 +857,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261210-1046-video",
+  "local_date": "2026-12-10",
+  "created_at": "2026-12-10T09:46:30+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "vistas_europeo_3_pasos",
+  "title": "Las vistas de una pieza sin equivocarte, en 3 pasos",
+  "caption": "Alzado, planta y perfil en sistema europeo sin liarte: dónde va cada vista y cómo comprobar que cuadran 📐✅ Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #vistas #normalizacion #PAU #selectividad",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7717609242026493974",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
