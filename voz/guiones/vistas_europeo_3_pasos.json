@@ -1,0 +1,18 @@
+{
+  "titulo": "Las vistas de una pieza sin equivocarte, en 3 pasos",
+  "tipo": "guia",
+  "web": false,
+  "descripcion_tiktok": "Alzado, planta y perfil en sistema europeo sin liarte: dónde va cada vista y cómo comprobar que cuadran 📐✅ Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #vistas #normalizacion #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Te lías con las vistas? Guarda este vídeo.",
+    "Error típico: perfil izquierdo a la izquierda. En sistema europeo va a la derecha.",
+    "Paso uno: como alzado, la vista con más detalle y menos aristas ocultas.",
+    "Paso dos: planta debajo del alzado y perfil izquierdo a su derecha.",
+    "¿Por qué? Miras desde la izquierda y se proyecta detrás de la pieza.",
+    "Paso tres, comprueba: alzado y planta, misma anchura; alzado y perfil, misma altura.",
+    "La profundidad pasa de planta a perfil con una recta a cuarenta y cinco grados.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
