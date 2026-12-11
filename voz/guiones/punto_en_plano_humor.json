@@ -1,0 +1,19 @@
+{
+  "titulo": "Cómo meter un punto en un plano en diédrico, sin drama",
+  "tipo": "guia",
+  "humor": true,
+  "web": false,
+  "descripcion_tiktok": "El plano en diédrico se esconde tras sus trazas, pero con una horizontal lo pillas 🫣📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Punto en un plano diédrico? El plano se esconde tras sus trazas. Guárdalo.",
+    "Error típico: A prima sobre la traza horizontal. Solo vale con cota cero.",
+    "Paso uno: por A dos primas, horizontal paralela a la línea de tierra.",
+    "Donde corta la traza vertical, baja a la línea de tierra.",
+    "Paso dos: desde ahí, paralela a la traza horizontal: h prima.",
+    "Paso tres: baja desde A dos primas hasta h prima: A prima.",
+    "Truco: las horizontales del plano son paralelas a su traza horizontal. Diédrico cero, tú uno.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
