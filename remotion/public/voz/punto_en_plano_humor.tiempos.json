@@ -1,0 +1,561 @@
+{
+ "duracion": 44.025,
+ "frases": [
+  {
+   "texto": "¿Punto en un plano diédrico? El plano se esconde tras sus trazas. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 5.851,
+   "palabras": [
+    {
+     "p": "¿Punto",
+     "desde": 0.0,
+     "hasta": 0.522
+    },
+    {
+     "p": "en",
+     "desde": 0.569,
+     "hasta": 0.627
+    },
+    {
+     "p": "un",
+     "desde": 0.697,
+     "hasta": 0.743
+    },
+    {
+     "p": "plano",
+     "desde": 0.824,
+     "hasta": 1.173
+    },
+    {
+     "p": "diédrico?",
+     "desde": 1.254,
+     "hasta": 2.043
+    },
+    {
+     "p": "El",
+     "desde": 2.403,
+     "hasta": 2.554
+    },
+    {
+     "p": "plano",
+     "desde": 2.612,
+     "hasta": 2.868
+    },
+    {
+     "p": "se",
+     "desde": 2.914,
+     "hasta": 2.995
+    },
+    {
+     "p": "esconde",
+     "desde": 3.019,
+     "hasta": 3.367
+    },
+    {
+     "p": "tras",
+     "desde": 3.413,
+     "hasta": 3.611
+    },
+    {
+     "p": "sus",
+     "desde": 3.634,
+     "hasta": 3.808
+    },
+    {
+     "p": "trazas.",
+     "desde": 3.855,
+     "hasta": 4.481
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 5.143,
+     "hasta": 5.851
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: A prima sobre la traza horizontal. Solo vale con cota cero.",
+   "desde": 6.339,
+   "hasta": 11.877,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 6.339,
+     "hasta": 6.722
+    },
+    {
+     "p": "típico:",
+     "desde": 6.815,
+     "hasta": 7.5
+    },
+    {
+     "p": "A",
+     "desde": 8.081,
+     "hasta": 8.173
+    },
+    {
+     "p": "prima",
+     "desde": 8.255,
+     "hasta": 8.533
+    },
+    {
+     "p": "sobre",
+     "desde": 8.591,
+     "hasta": 8.824
+    },
+    {
+     "p": "la",
+     "desde": 8.87,
+     "hasta": 8.951
+    },
+    {
+     "p": "traza",
+     "desde": 9.009,
+     "hasta": 9.3
+    },
+    {
+     "p": "horizontal.",
+     "desde": 9.334,
+     "hasta": 10.147
+    },
+    {
+     "p": "Solo",
+     "desde": 10.379,
+     "hasta": 10.635
+    },
+    {
+     "p": "vale",
+     "desde": 10.658,
+     "hasta": 10.879
+    },
+    {
+     "p": "con",
+     "desde": 10.937,
+     "hasta": 11.088
+    },
+    {
+     "p": "cota",
+     "desde": 11.169,
+     "hasta": 11.413
+    },
+    {
+     "p": "cero.",
+     "desde": 11.459,
+     "hasta": 11.877
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: por A dos primas, horizontal paralela a la línea de tierra.",
+   "desde": 12.04,
+   "hasta": 16.788,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 12.04,
+     "hasta": 12.318
+    },
+    {
+     "p": "uno:",
+     "desde": 12.434,
+     "hasta": 12.875
+    },
+    {
+     "p": "por",
+     "desde": 13.015,
+     "hasta": 13.224
+    },
+    {
+     "p": "A",
+     "desde": 13.282,
+     "hasta": 13.305
+    },
+    {
+     "p": "dos",
+     "desde": 13.398,
+     "hasta": 13.549
+    },
+    {
+     "p": "primas,",
+     "desde": 13.607,
+     "hasta": 14.129
+    },
+    {
+     "p": "horizontal",
+     "desde": 14.164,
+     "hasta": 14.814
+    },
+    {
+     "p": "paralela",
+     "desde": 14.93,
+     "hasta": 15.453
+    },
+    {
+     "p": "a",
+     "desde": 15.476,
+     "hasta": 15.499
+    },
+    {
+     "p": "la",
+     "desde": 15.557,
+     "hasta": 15.639
+    },
+    {
+     "p": "línea",
+     "desde": 15.685,
+     "hasta": 15.987
+    },
+    {
+     "p": "de",
+     "desde": 16.045,
+     "hasta": 16.126
+    },
+    {
+     "p": "tierra.",
+     "desde": 16.184,
+     "hasta": 16.788
+    }
+   ]
+  },
+  {
+   "texto": "Donde corta la traza vertical, baja a la línea de tierra.",
+   "desde": 17.101,
+   "hasta": 20.561,
+   "palabras": [
+    {
+     "p": "Donde",
+     "desde": 17.101,
+     "hasta": 17.38
+    },
+    {
+     "p": "corta",
+     "desde": 17.427,
+     "hasta": 17.694
+    },
+    {
+     "p": "la",
+     "desde": 17.74,
+     "hasta": 17.81
+    },
+    {
+     "p": "traza",
+     "desde": 17.868,
+     "hasta": 18.135
+    },
+    {
+     "p": "vertical,",
+     "desde": 18.181,
+     "hasta": 18.866
+    },
+    {
+     "p": "baja",
+     "desde": 19.029,
+     "hasta": 19.342
+    },
+    {
+     "p": "a",
+     "desde": 19.366,
+     "hasta": 19.389
+    },
+    {
+     "p": "la",
+     "desde": 19.447,
+     "hasta": 19.528
+    },
+    {
+     "p": "línea",
+     "desde": 19.575,
+     "hasta": 19.876
+    },
+    {
+     "p": "de",
+     "desde": 19.934,
+     "hasta": 20.016
+    },
+    {
+     "p": "tierra.",
+     "desde": 20.074,
+     "hasta": 20.561
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: desde ahí, paralela a la traza horizontal: h prima.",
+   "desde": 21.142,
+   "hasta": 26.018,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 21.142,
+     "hasta": 21.432
+    },
+    {
+     "p": "dos:",
+     "desde": 21.479,
+     "hasta": 21.931
+    },
+    {
+     "p": "desde",
+     "desde": 22.245,
+     "hasta": 22.512
+    },
+    {
+     "p": "ahí,",
+     "desde": 22.535,
+     "hasta": 22.883
+    },
+    {
+     "p": "paralela",
+     "desde": 22.953,
+     "hasta": 23.534
+    },
+    {
+     "p": "a",
+     "desde": 23.568,
+     "hasta": 23.592
+    },
+    {
+     "p": "la",
+     "desde": 23.638,
+     "hasta": 23.719
+    },
+    {
+     "p": "traza",
+     "desde": 23.777,
+     "hasta": 24.102
+    },
+    {
+     "p": "horizontal:",
+     "desde": 24.137,
+     "hasta": 24.927
+    },
+    {
+     "p": "h",
+     "desde": 25.124,
+     "hasta": 25.438
+    },
+    {
+     "p": "prima.",
+     "desde": 25.507,
+     "hasta": 26.018
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: baja desde A dos primas hasta h prima: A prima.",
+   "desde": 26.285,
+   "hasta": 31.893,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 26.285,
+     "hasta": 26.575
+    },
+    {
+     "p": "tres:",
+     "desde": 26.633,
+     "hasta": 27.121
+    },
+    {
+     "p": "baja",
+     "desde": 27.353,
+     "hasta": 27.667
+    },
+    {
+     "p": "desde",
+     "desde": 27.713,
+     "hasta": 28.119
+    },
+    {
+     "p": "A",
+     "desde": 28.537,
+     "hasta": 28.63
+    },
+    {
+     "p": "dos",
+     "desde": 28.746,
+     "hasta": 28.886
+    },
+    {
+     "p": "primas",
+     "desde": 28.944,
+     "hasta": 29.397
+    },
+    {
+     "p": "hasta",
+     "desde": 29.559,
+     "hasta": 30.023
+    },
+    {
+     "p": "h",
+     "desde": 30.116,
+     "hasta": 30.349
+    },
+    {
+     "p": "prima:",
+     "desde": 30.418,
+     "hasta": 30.929
+    },
+    {
+     "p": "A",
+     "desde": 31.289,
+     "hasta": 31.347
+    },
+    {
+     "p": "prima.",
+     "desde": 31.417,
+     "hasta": 31.893
+    }
+   ]
+  },
+  {
+   "texto": "Truco: las horizontales del plano son paralelas a su traza horizontal. Diédrico cero, tú uno.",
+   "desde": 32.16,
+   "hasta": 39.103,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 32.16,
+     "hasta": 32.798
+    },
+    {
+     "p": "las",
+     "desde": 32.996,
+     "hasta": 33.158
+    },
+    {
+     "p": "horizontales",
+     "desde": 33.216,
+     "hasta": 33.878
+    },
+    {
+     "p": "del",
+     "desde": 33.925,
+     "hasta": 34.052
+    },
+    {
+     "p": "plano",
+     "desde": 34.099,
+     "hasta": 34.401
+    },
+    {
+     "p": "son",
+     "desde": 34.447,
+     "hasta": 34.598
+    },
+    {
+     "p": "paralelas",
+     "desde": 34.679,
+     "hasta": 35.213
+    },
+    {
+     "p": "a",
+     "desde": 35.283,
+     "hasta": 35.306
+    },
+    {
+     "p": "su",
+     "desde": 35.353,
+     "hasta": 35.469
+    },
+    {
+     "p": "traza",
+     "desde": 35.608,
+     "hasta": 35.887
+    },
+    {
+     "p": "horizontal.",
+     "desde": 35.922,
+     "hasta": 36.757
+    },
+    {
+     "p": "Diédrico",
+     "desde": 37.117,
+     "hasta": 37.71
+    },
+    {
+     "p": "cero,",
+     "desde": 37.756,
+     "hasta": 38.232
+    },
+    {
+     "p": "tú",
+     "desde": 38.395,
+     "hasta": 38.522
+    },
+    {
+     "p": "uno.",
+     "desde": 38.638,
+     "hasta": 39.103
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 39.463,
+   "hasta": 44.025,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 39.463,
+     "hasta": 39.95
+    },
+    {
+     "p": "y",
+     "desde": 39.997,
+     "hasta": 40.02
+    },
+    {
+     "p": "comenta:",
+     "desde": 40.078,
+     "hasta": 40.728
+    },
+    {
+     "p": "¿qué",
+     "desde": 40.775,
+     "hasta": 41.053
+    },
+    {
+     "p": "paso",
+     "desde": 41.1,
+     "hasta": 41.355
+    },
+    {
+     "p": "te",
+     "desde": 41.425,
+     "hasta": 41.506
+    },
+    {
+     "p": "cuesta",
+     "desde": 41.552,
+     "hasta": 41.831
+    },
+    {
+     "p": "más?",
+     "desde": 41.877,
+     "hasta": 42.295
+    },
+    {
+     "p": "¿Qué",
+     "desde": 42.435,
+     "hasta": 42.69
+    },
+    {
+     "p": "tema",
+     "desde": 42.737,
+     "hasta": 42.957
+    },
+    {
+     "p": "quieres",
+     "desde": 43.015,
+     "hasta": 43.294
+    },
+    {
+     "p": "después?",
+     "desde": 43.352,
+     "hasta": 44.025
+    }
+   ]
+  }
+ ]
+}
