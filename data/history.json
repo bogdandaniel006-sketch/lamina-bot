@@ -880,5 +880,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261211-1043-video",
+  "local_date": "2026-12-11",
+  "created_at": "2026-12-11T09:43:55+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "punto_en_plano_humor",
+  "title": "Cómo meter un punto en un plano en diédrico, sin drama",
+  "caption": "El plano en diédrico se esconde tras sus trazas, pero con una horizontal lo pillas 🫣📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7717979466278144022",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
