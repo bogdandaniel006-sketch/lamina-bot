@@ -1,0 +1,601 @@
+{
+ "duracion": 41.656,
+ "frases": [
+  {
+   "texto": "¿Sabías que la perspectiva se demostró con un espejo y un agujero?",
+   "desde": 0.0,
+   "hasta": 3.75,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.511
+    },
+    {
+     "p": "que",
+     "desde": 0.557,
+     "hasta": 0.639
+    },
+    {
+     "p": "la",
+     "desde": 0.673,
+     "hasta": 0.743
+    },
+    {
+     "p": "perspectiva",
+     "desde": 0.789,
+     "hasta": 1.393
+    },
+    {
+     "p": "se",
+     "desde": 1.451,
+     "hasta": 1.533
+    },
+    {
+     "p": "demostró",
+     "desde": 1.579,
+     "hasta": 1.997
+    },
+    {
+     "p": "con",
+     "desde": 2.055,
+     "hasta": 2.183
+    },
+    {
+     "p": "un",
+     "desde": 2.276,
+     "hasta": 2.334
+    },
+    {
+     "p": "espejo",
+     "desde": 2.403,
+     "hasta": 2.844
+    },
+    {
+     "p": "y",
+     "desde": 2.914,
+     "hasta": 2.937
+    },
+    {
+     "p": "un",
+     "desde": 2.984,
+     "hasta": 3.03
+    },
+    {
+     "p": "agujero?",
+     "desde": 3.088,
+     "hasta": 3.75
+    }
+   ]
+  },
+  {
+   "texto": "Hace unos seiscientos años, en Florencia, el arquitecto Filippo Brunelleschi pintó el baptisterio en una tabla.",
+   "desde": 4.656,
+   "hasta": 11.993,
+   "palabras": [
+    {
+     "p": "Hace",
+     "desde": 4.656,
+     "hasta": 4.946
+    },
+    {
+     "p": "unos",
+     "desde": 5.027,
+     "hasta": 5.248
+    },
+    {
+     "p": "seiscientos",
+     "desde": 5.283,
+     "hasta": 5.817
+    },
+    {
+     "p": "años,",
+     "desde": 5.851,
+     "hasta": 6.223
+    },
+    {
+     "p": "en",
+     "desde": 6.258,
+     "hasta": 6.316
+    },
+    {
+     "p": "Florencia,",
+     "desde": 6.374,
+     "hasta": 7.07
+    },
+    {
+     "p": "el",
+     "desde": 7.268,
+     "hasta": 7.384
+    },
+    {
+     "p": "arquitecto",
+     "desde": 7.442,
+     "hasta": 8.022
+    },
+    {
+     "p": "Filippo",
+     "desde": 8.115,
+     "hasta": 8.638
+    },
+    {
+     "p": "Brunelleschi",
+     "desde": 8.719,
+     "hasta": 9.555
+    },
+    {
+     "p": "pintó",
+     "desde": 9.822,
+     "hasta": 10.147
+    },
+    {
+     "p": "el",
+     "desde": 10.182,
+     "hasta": 10.228
+    },
+    {
+     "p": "baptisterio",
+     "desde": 10.286,
+     "hasta": 11.099
+    },
+    {
+     "p": "en",
+     "desde": 11.134,
+     "hasta": 11.18
+    },
+    {
+     "p": "una",
+     "desde": 11.262,
+     "hasta": 11.413
+    },
+    {
+     "p": "tabla.",
+     "desde": 11.459,
+     "hasta": 11.993
+    }
+   ]
+  },
+  {
+   "texto": "No lo pintó a ojo: las líneas que se alejan hacia el fondo se juntaban en un punto.",
+   "desde": 12.481,
+   "hasta": 17.427,
+   "palabras": [
+    {
+     "p": "No",
+     "desde": 12.481,
+     "hasta": 12.62
+    },
+    {
+     "p": "lo",
+     "desde": 12.666,
+     "hasta": 12.736
+    },
+    {
+     "p": "pintó",
+     "desde": 12.783,
+     "hasta": 13.096
+    },
+    {
+     "p": "a",
+     "desde": 13.154,
+     "hasta": 13.177
+    },
+    {
+     "p": "ojo:",
+     "desde": 13.235,
+     "hasta": 13.746
+    },
+    {
+     "p": "las",
+     "desde": 14.013,
+     "hasta": 14.187
+    },
+    {
+     "p": "líneas",
+     "desde": 14.269,
+     "hasta": 14.617
+    },
+    {
+     "p": "que",
+     "desde": 14.663,
+     "hasta": 14.745
+    },
+    {
+     "p": "se",
+     "desde": 14.791,
+     "hasta": 14.861
+    },
+    {
+     "p": "alejan",
+     "desde": 14.884,
+     "hasta": 15.186
+    },
+    {
+     "p": "hacia",
+     "desde": 15.244,
+     "hasta": 15.453
+    },
+    {
+     "p": "el",
+     "desde": 15.476,
+     "hasta": 15.534
+    },
+    {
+     "p": "fondo",
+     "desde": 15.615,
+     "hasta": 15.917
+    },
+    {
+     "p": "se",
+     "desde": 15.975,
+     "hasta": 16.057
+    },
+    {
+     "p": "juntaban",
+     "desde": 16.091,
+     "hasta": 16.556
+    },
+    {
+     "p": "en",
+     "desde": 16.625,
+     "hasta": 16.684
+    },
+    {
+     "p": "un",
+     "desde": 16.765,
+     "hasta": 16.811
+    },
+    {
+     "p": "punto.",
+     "desde": 16.869,
+     "hasta": 17.427
+    }
+   ]
+  },
+  {
+   "texto": "Justo en ese punto, hizo un agujero en la tabla.",
+   "desde": 17.74,
+   "hasta": 20.817,
+   "palabras": [
+    {
+     "p": "Justo",
+     "desde": 17.74,
+     "hasta": 18.088
+    },
+    {
+     "p": "en",
+     "desde": 18.123,
+     "hasta": 18.181
+    },
+    {
+     "p": "ese",
+     "desde": 18.251,
+     "hasta": 18.402
+    },
+    {
+     "p": "punto,",
+     "desde": 18.448,
+     "hasta": 18.994
+    },
+    {
+     "p": "hizo",
+     "desde": 19.133,
+     "hasta": 19.377
+    },
+    {
+     "p": "un",
+     "desde": 19.412,
+     "hasta": 19.47
+    },
+    {
+     "p": "agujero",
+     "desde": 19.54,
+     "hasta": 19.992
+    },
+    {
+     "p": "en",
+     "desde": 20.016,
+     "hasta": 20.062
+    },
+    {
+     "p": "la",
+     "desde": 20.12,
+     "hasta": 20.19
+    },
+    {
+     "p": "tabla.",
+     "desde": 20.248,
+     "hasta": 20.817
+    }
+   ]
+  },
+  {
+   "texto": "Mirabas por el agujero desde detrás y veías la pintura reflejada en un espejo.",
+   "desde": 21.13,
+   "hasta": 26.285,
+   "palabras": [
+    {
+     "p": "Mirabas",
+     "desde": 21.13,
+     "hasta": 21.525
+    },
+    {
+     "p": "por",
+     "desde": 21.583,
+     "hasta": 21.722
+    },
+    {
+     "p": "el",
+     "desde": 21.769,
+     "hasta": 21.815
+    },
+    {
+     "p": "agujero",
+     "desde": 21.885,
+     "hasta": 22.349
+    },
+    {
+     "p": "desde",
+     "desde": 22.407,
+     "hasta": 22.686
+    },
+    {
+     "p": "detrás",
+     "desde": 22.756,
+     "hasta": 23.139
+    },
+    {
+     "p": "y",
+     "desde": 23.336,
+     "hasta": 23.452
+    },
+    {
+     "p": "veías",
+     "desde": 23.533,
+     "hasta": 23.87
+    },
+    {
+     "p": "la",
+     "desde": 23.94,
+     "hasta": 24.009
+    },
+    {
+     "p": "pintura",
+     "desde": 24.056,
+     "hasta": 24.509
+    },
+    {
+     "p": "reflejada",
+     "desde": 24.59,
+     "hasta": 25.252
+    },
+    {
+     "p": "en",
+     "desde": 25.287,
+     "hasta": 25.345
+    },
+    {
+     "p": "un",
+     "desde": 25.461,
+     "hasta": 25.53
+    },
+    {
+     "p": "espejo.",
+     "desde": 25.588,
+     "hasta": 26.285
+    }
+   ]
+  },
+  {
+   "texto": "Al bajar el espejo, aparecía el baptisterio de verdad… y encajaba con la pintura.",
+   "desde": 26.645,
+   "hasta": 32.461,
+   "palabras": [
+    {
+     "p": "Al",
+     "desde": 26.645,
+     "hasta": 26.784
+    },
+    {
+     "p": "bajar",
+     "desde": 26.842,
+     "hasta": 27.144
+    },
+    {
+     "p": "el",
+     "desde": 27.191,
+     "hasta": 27.249
+    },
+    {
+     "p": "espejo,",
+     "desde": 27.318,
+     "hasta": 28.003
+    },
+    {
+     "p": "aparecía",
+     "desde": 28.166,
+     "hasta": 28.688
+    },
+    {
+     "p": "el",
+     "desde": 28.711,
+     "hasta": 28.77
+    },
+    {
+     "p": "baptisterio",
+     "desde": 28.851,
+     "hasta": 29.594
+    },
+    {
+     "p": "de",
+     "desde": 29.64,
+     "hasta": 29.698
+    },
+    {
+     "p": "verdad…",
+     "desde": 29.733,
+     "hasta": 30.348
+    },
+    {
+     "p": "y",
+     "desde": 30.766,
+     "hasta": 30.836
+    },
+    {
+     "p": "encajaba",
+     "desde": 30.894,
+     "hasta": 31.463
+    },
+    {
+     "p": "con",
+     "desde": 31.509,
+     "hasta": 31.625
+    },
+    {
+     "p": "la",
+     "desde": 31.684,
+     "hasta": 31.742
+    },
+    {
+     "p": "pintura.",
+     "desde": 31.8,
+     "hasta": 32.461
+    }
+   ]
+  },
+  {
+   "texto": "Años después, Alberti escribió esas reglas para todos los pintores.",
+   "desde": 33.042,
+   "hasta": 36.954,
+   "palabras": [
+    {
+     "p": "Años",
+     "desde": 33.042,
+     "hasta": 33.39
+    },
+    {
+     "p": "después,",
+     "desde": 33.437,
+     "hasta": 33.878
+    },
+    {
+     "p": "Alberti",
+     "desde": 33.901,
+     "hasta": 34.284
+    },
+    {
+     "p": "escribió",
+     "desde": 34.331,
+     "hasta": 34.807
+    },
+    {
+     "p": "esas",
+     "desde": 34.865,
+     "hasta": 35.074
+    },
+    {
+     "p": "reglas",
+     "desde": 35.143,
+     "hasta": 35.468
+    },
+    {
+     "p": "para",
+     "desde": 35.526,
+     "hasta": 35.701
+    },
+    {
+     "p": "todos",
+     "desde": 35.759,
+     "hasta": 36.049
+    },
+    {
+     "p": "los",
+     "desde": 36.095,
+     "hasta": 36.223
+    },
+    {
+     "p": "pintores.",
+     "desde": 36.269,
+     "hasta": 36.954
+    }
+   ]
+  },
+  {
+   "texto": "Ese punto es el punto de fuga que hoy usas en la perspectiva cónica.",
+   "desde": 37.268,
+   "hasta": 41.656,
+   "palabras": [
+    {
+     "p": "Ese",
+     "desde": 37.268,
+     "hasta": 37.523
+    },
+    {
+     "p": "punto",
+     "desde": 37.57,
+     "hasta": 37.895
+    },
+    {
+     "p": "es",
+     "desde": 37.93,
+     "hasta": 37.988
+    },
+    {
+     "p": "el",
+     "desde": 38.057,
+     "hasta": 38.127
+    },
+    {
+     "p": "punto",
+     "desde": 38.197,
+     "hasta": 38.499
+    },
+    {
+     "p": "de",
+     "desde": 38.557,
+     "hasta": 38.615
+    },
+    {
+     "p": "fuga",
+     "desde": 38.673,
+     "hasta": 38.998
+    },
+    {
+     "p": "que",
+     "desde": 39.056,
+     "hasta": 39.172
+    },
+    {
+     "p": "hoy",
+     "desde": 39.23,
+     "hasta": 39.427
+    },
+    {
+     "p": "usas",
+     "desde": 39.485,
+     "hasta": 39.799
+    },
+    {
+     "p": "en",
+     "desde": 39.869,
+     "hasta": 39.927
+    },
+    {
+     "p": "la",
+     "desde": 39.985,
+     "hasta": 40.054
+    },
+    {
+     "p": "perspectiva",
+     "desde": 40.112,
+     "hasta": 40.855
+    },
+    {
+     "p": "cónica.",
+     "desde": 40.913,
+     "hasta": 41.656
+    }
+   ]
+  }
+ ]
+}
