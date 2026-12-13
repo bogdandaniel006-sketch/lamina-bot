@@ -1,0 +1,17 @@
+{
+  "titulo": "La perspectiva se descubrió con un espejo",
+  "tipo": "dato",
+  "descripcion_tiktok": "Brunelleschi, un espejo y un agujero: así nació la perspectiva 🪞📐 ¿Lo sabías? Te leo en comentarios #dibujotecnico #perspectiva #historiadelarte #curiosidades #PAU",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Sabías que la perspectiva se demostró con un espejo y un agujero?",
+    "Hace unos seiscientos años, en Florencia, el arquitecto Filippo Brunelleschi pintó el baptisterio en una tabla.",
+    "No lo pintó a ojo: las líneas que se alejan hacia el fondo se juntaban en un punto.",
+    "Justo en ese punto, hizo un agujero en la tabla.",
+    "Mirabas por el agujero desde detrás y veías la pintura reflejada en un espejo.",
+    "Al bajar el espejo, aparecía el baptisterio de verdad… y encajaba con la pintura.",
+    "Años después, Alberti escribió esas reglas para todos los pintores.",
+    "Ese punto es el punto de fuga que hoy usas en la perspectiva cónica."
+  ]
+}
