@@ -1,0 +1,551 @@
+{
+ "duracion": 46.301,
+ "frases": [
+  {
+   "texto": "¿Dos planos chocando en diédrico? Tranquilo, guárdalo.",
+   "desde": 0.0,
+   "hasta": 3.344,
+   "palabras": [
+    {
+     "p": "¿Dos",
+     "desde": 0.0,
+     "hasta": 0.221
+    },
+    {
+     "p": "planos",
+     "desde": 0.279,
+     "hasta": 0.639
+    },
+    {
+     "p": "chocando",
+     "desde": 0.697,
+     "hasta": 1.068
+    },
+    {
+     "p": "en",
+     "desde": 1.091,
+     "hasta": 1.138
+    },
+    {
+     "p": "diédrico?",
+     "desde": 1.196,
+     "hasta": 1.927
+    },
+    {
+     "p": "Tranquilo,",
+     "desde": 2.159,
+     "hasta": 2.705
+    },
+    {
+     "p": "guárdalo.",
+     "desde": 2.728,
+     "hasta": 3.344
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: unir los dos cruces de trazas. Esa recta no existe.",
+   "desde": 3.704,
+   "hasta": 8.928,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 3.704,
+     "hasta": 4.063
+    },
+    {
+     "p": "típico:",
+     "desde": 4.133,
+     "hasta": 4.714
+    },
+    {
+     "p": "unir",
+     "desde": 4.853,
+     "hasta": 5.19
+    },
+    {
+     "p": "los",
+     "desde": 5.306,
+     "hasta": 5.48
+    },
+    {
+     "p": "dos",
+     "desde": 5.538,
+     "hasta": 5.7
+    },
+    {
+     "p": "cruces",
+     "desde": 5.77,
+     "hasta": 6.153
+    },
+    {
+     "p": "de",
+     "desde": 6.2,
+     "hasta": 6.269
+    },
+    {
+     "p": "trazas.",
+     "desde": 6.316,
+     "hasta": 6.966
+    },
+    {
+     "p": "Esa",
+     "desde": 7.279,
+     "hasta": 7.523
+    },
+    {
+     "p": "recta",
+     "desde": 7.616,
+     "hasta": 7.964
+    },
+    {
+     "p": "no",
+     "desde": 8.034,
+     "hasta": 8.139
+    },
+    {
+     "p": "existe.",
+     "desde": 8.185,
+     "hasta": 8.928
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: cruce de trazas horizontales, h prima; h dos primas, en la línea de tierra.",
+   "desde": 9.416,
+   "hasta": 16.068,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.416,
+     "hasta": 9.729
+    },
+    {
+     "p": "uno:",
+     "desde": 9.81,
+     "hasta": 10.263
+    },
+    {
+     "p": "cruce",
+     "desde": 10.403,
+     "hasta": 10.728
+    },
+    {
+     "p": "de",
+     "desde": 10.786,
+     "hasta": 10.844
+    },
+    {
+     "p": "trazas",
+     "desde": 10.89,
+     "hasta": 11.227
+    },
+    {
+     "p": "horizontales,",
+     "desde": 11.273,
+     "hasta": 12.225
+    },
+    {
+     "p": "h",
+     "desde": 12.423,
+     "hasta": 12.562
+    },
+    {
+     "p": "prima;",
+     "desde": 12.725,
+     "hasta": 13.317
+    },
+    {
+     "p": "h",
+     "desde": 13.584,
+     "hasta": 13.816
+    },
+    {
+     "p": "dos",
+     "desde": 13.886,
+     "hasta": 14.025
+    },
+    {
+     "p": "primas,",
+     "desde": 14.083,
+     "hasta": 14.64
+    },
+    {
+     "p": "en",
+     "desde": 14.803,
+     "hasta": 14.919
+    },
+    {
+     "p": "la",
+     "desde": 14.965,
+     "hasta": 15.035
+    },
+    {
+     "p": "línea",
+     "desde": 15.093,
+     "hasta": 15.348
+    },
+    {
+     "p": "de",
+     "desde": 15.395,
+     "hasta": 15.464
+    },
+    {
+     "p": "tierra.",
+     "desde": 15.511,
+     "hasta": 16.068
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: cruce de trazas verticales, v dos primas; v prima, en la línea de tierra.",
+   "desde": 16.428,
+   "hasta": 23.034,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 16.428,
+     "hasta": 16.811
+    },
+    {
+     "p": "dos:",
+     "desde": 16.869,
+     "hasta": 17.415
+    },
+    {
+     "p": "cruce",
+     "desde": 17.612,
+     "hasta": 17.926
+    },
+    {
+     "p": "de",
+     "desde": 17.995,
+     "hasta": 18.065
+    },
+    {
+     "p": "trazas",
+     "desde": 18.111,
+     "hasta": 18.483
+    },
+    {
+     "p": "verticales,",
+     "desde": 18.541,
+     "hasta": 19.412
+    },
+    {
+     "p": "v",
+     "desde": 19.574,
+     "hasta": 19.772
+    },
+    {
+     "p": "dos",
+     "desde": 19.795,
+     "hasta": 19.946
+    },
+    {
+     "p": "primas;",
+     "desde": 20.004,
+     "hasta": 20.642
+    },
+    {
+     "p": "v",
+     "desde": 20.84,
+     "hasta": 20.909
+    },
+    {
+     "p": "prima,",
+     "desde": 21.049,
+     "hasta": 21.571
+    },
+    {
+     "p": "en",
+     "desde": 21.734,
+     "hasta": 21.827
+    },
+    {
+     "p": "la",
+     "desde": 21.896,
+     "hasta": 21.978
+    },
+    {
+     "p": "línea",
+     "desde": 22.024,
+     "hasta": 22.303
+    },
+    {
+     "p": "de",
+     "desde": 22.349,
+     "hasta": 22.419
+    },
+    {
+     "p": "tierra.",
+     "desde": 22.465,
+     "hasta": 23.034
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: une h prima con v prima; h dos primas con v dos primas.",
+   "desde": 23.452,
+   "hasta": 30.279,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 23.452,
+     "hasta": 23.754
+    },
+    {
+     "p": "tres:",
+     "desde": 23.812,
+     "hasta": 24.334
+    },
+    {
+     "p": "une",
+     "desde": 24.648,
+     "hasta": 24.961
+    },
+    {
+     "p": "h",
+     "desde": 25.031,
+     "hasta": 25.344
+    },
+    {
+     "p": "prima",
+     "desde": 25.437,
+     "hasta": 25.809
+    },
+    {
+     "p": "con",
+     "desde": 25.971,
+     "hasta": 26.25
+    },
+    {
+     "p": "v",
+     "desde": 26.366,
+     "hasta": 26.564
+    },
+    {
+     "p": "prima;",
+     "desde": 26.703,
+     "hasta": 27.237
+    },
+    {
+     "p": "h",
+     "desde": 27.597,
+     "hasta": 27.794
+    },
+    {
+     "p": "dos",
+     "desde": 27.852,
+     "hasta": 28.015
+    },
+    {
+     "p": "primas",
+     "desde": 28.084,
+     "hasta": 28.537
+    },
+    {
+     "p": "con",
+     "desde": 28.677,
+     "hasta": 28.944
+    },
+    {
+     "p": "v",
+     "desde": 29.025,
+     "hasta": 29.222
+    },
+    {
+     "p": "dos",
+     "desde": 29.385,
+     "hasta": 29.559
+    },
+    {
+     "p": "primas.",
+     "desde": 29.629,
+     "hasta": 30.279
+    }
+   ]
+  },
+  {
+   "texto": "Recta intersección lista. Choque resuelto, sin heridos.",
+   "desde": 30.697,
+   "hasta": 34.842,
+   "palabras": [
+    {
+     "p": "Recta",
+     "desde": 30.697,
+     "hasta": 31.045
+    },
+    {
+     "p": "intersección",
+     "desde": 31.091,
+     "hasta": 31.823
+    },
+    {
+     "p": "lista.",
+     "desde": 31.892,
+     "hasta": 32.473
+    },
+    {
+     "p": "Choque",
+     "desde": 32.74,
+     "hasta": 33.042
+    },
+    {
+     "p": "resuelto,",
+     "desde": 33.1,
+     "hasta": 33.797
+    },
+    {
+     "p": "sin",
+     "desde": 33.936,
+     "hasta": 34.168
+    },
+    {
+     "p": "heridos.",
+     "desde": 34.203,
+     "hasta": 34.842
+    }
+   ]
+  },
+  {
+   "texto": "Truco: trazas horizontales paralelas: r dos primas, paralela a la línea de tierra.",
+   "desde": 35.039,
+   "hasta": 41.192,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 35.039,
+     "hasta": 35.724
+    },
+    {
+     "p": "trazas",
+     "desde": 35.956,
+     "hasta": 36.374
+    },
+    {
+     "p": "horizontales",
+     "desde": 36.409,
+     "hasta": 37.094
+    },
+    {
+     "p": "paralelas:",
+     "desde": 37.152,
+     "hasta": 37.918
+    },
+    {
+     "p": "r",
+     "desde": 38.278,
+     "hasta": 38.371
+    },
+    {
+     "p": "dos",
+     "desde": 38.487,
+     "hasta": 38.661
+    },
+    {
+     "p": "primas,",
+     "desde": 38.719,
+     "hasta": 39.254
+    },
+    {
+     "p": "paralela",
+     "desde": 39.37,
+     "hasta": 39.927
+    },
+    {
+     "p": "a",
+     "desde": 39.962,
+     "hasta": 39.985
+    },
+    {
+     "p": "la",
+     "desde": 40.043,
+     "hasta": 40.124
+    },
+    {
+     "p": "línea",
+     "desde": 40.171,
+     "hasta": 40.473
+    },
+    {
+     "p": "de",
+     "desde": 40.531,
+     "hasta": 40.6
+    },
+    {
+     "p": "tierra.",
+     "desde": 40.658,
+     "hasta": 41.192
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 41.425,
+   "hasta": 46.301,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 41.425,
+     "hasta": 41.877
+    },
+    {
+     "p": "y",
+     "desde": 41.924,
+     "hasta": 41.947
+    },
+    {
+     "p": "comenta:",
+     "desde": 42.005,
+     "hasta": 42.667
+    },
+    {
+     "p": "¿qué",
+     "desde": 42.864,
+     "hasta": 43.108
+    },
+    {
+     "p": "paso",
+     "desde": 43.166,
+     "hasta": 43.456
+    },
+    {
+     "p": "te",
+     "desde": 43.514,
+     "hasta": 43.584
+    },
+    {
+     "p": "cuesta",
+     "desde": 43.631,
+     "hasta": 43.921
+    },
+    {
+     "p": "más?",
+     "desde": 43.967,
+     "hasta": 44.408
+    },
+    {
+     "p": "¿Qué",
+     "desde": 44.641,
+     "hasta": 44.884
+    },
+    {
+     "p": "tema",
+     "desde": 44.942,
+     "hasta": 45.14
+    },
+    {
+     "p": "quieres",
+     "desde": 45.198,
+     "hasta": 45.5
+    },
+    {
+     "p": "después?",
+     "desde": 45.558,
+     "hasta": 46.301
+    }
+   ]
+  }
+ ]
+}
