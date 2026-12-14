@@ -1,0 +1,19 @@
+{
+  "titulo": "La intersección de dos planos en diédrico, sin choques",
+  "tipo": "guia",
+  "humor": true,
+  "web": false,
+  "descripcion_tiktok": "Dos planos que chocan en diédrico y una recta que sale de dos cruces de trazas 💥📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #dibujotecnico #diedrico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Dos planos chocando en diédrico? Tranquilo, guárdalo.",
+    "Error típico: unir los dos cruces de trazas. Esa recta no existe.",
+    "Paso uno: cruce de trazas horizontales, h prima; h dos primas, en la línea de tierra.",
+    "Paso dos: cruce de trazas verticales, v dos primas; v prima, en la línea de tierra.",
+    "Paso tres: une h prima con v prima; h dos primas con v dos primas.",
+    "Recta intersección lista. Choque resuelto, sin heridos.",
+    "Truco: trazas horizontales paralelas: r dos primas, paralela a la línea de tierra.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
