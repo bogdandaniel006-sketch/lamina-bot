@@ -17,5 +17,6 @@ import { vistas_europeo_3_pasos } from "./vistas_europeo_3_pasos";
 import { punto_en_plano_humor } from "./punto_en_plano_humor";
 import { brunelleschi_perspectiva } from "./brunelleschi_perspectiva";
 import { interseccion_planos_humor } from "./interseccion_planos_humor";
+import { pentagono_humor } from "./pentagono_humor";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos, trazas_recta_humor, vistas_europeo_3_pasos, punto_en_plano_humor, brunelleschi_perspectiva, interseccion_planos_humor];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos, trazas_recta_humor, vistas_europeo_3_pasos, punto_en_plano_humor, brunelleschi_perspectiva, interseccion_planos_humor, pentagono_humor];

@@ -40,16 +40,19 @@ export const fuentes = `
 @font-face { font-family: Rotulo; src: url(${staticFile("fuentes/Rotulo.ttf")}); }
 @font-face { font-family: Sans800; src: url(${staticFile("fuentes/Sans800.ttf")}); }
 @font-face { font-family: Subtitulo; src: url(${staticFile("fuentes/Subtitulo.ttf")}); }
+@font-face { font-family: Comic; src: url(${staticFile("fuentes/Comic.woff2")}) format("woff2"); }
+@font-face { font-family: Bloque; src: url(${staticFile("fuentes/Bloque.woff2")}) format("woff2"); }
+@font-face { font-family: Texto; src: url(${staticFile("fuentes/Texto.ttf")}); }
 `;
 
 const TINTA = "#2b2233";
 
 /** Personaje ilustrado. Origen en los pies. */
 export const Personaje: React.FC<{
-  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina" | "romano" | "maestro" | "monge" | "oficial"; mira?: 1 | -1; andando?: boolean;
+  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina" | "romano" | "maestro" | "monge" | "oficial" | "estudiante"; mira?: 1 | -1; andando?: boolean;
   brazo?: "abajo" | "señalar" | "arriba" | "baston"; boca?: "cerrada" | "hablando" | "sonrisa" | "o";
-  escala?: number; aparece?: number;
-}> = ({ x, y, tipo, mira = 1, andando = false, brazo = "abajo", boca = "cerrada", escala = 1, aparece }) => {
+  escala?: number; aparece?: number; cejas?: "enfado" | "sorpresa" | "pena";
+}> = ({ x, y, tipo, mira = 1, andando = false, brazo = "abajo", boca = "cerrada", escala = 1, aparece, cejas }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const fase = t * 9;
@@ -62,12 +65,12 @@ export const Personaje: React.FC<{
   const PIEL: Record<string, [string, string]> = {
     tales: ["#eeb98f", "#d89b70"], egipcio: ["#b97a4b", "#9a6038"], ingeniero: ["#f1c6a0", "#d9a37c"],
     obrero: ["#d79d6e", "#b97f52"], nina: ["#8d5a3b", "#6f4329"], romano: ["#e8b48a", "#cf9468"], maestro: ["#e9b892", "#cc9870"],
-    monge: ["#f1c6a0", "#d9a37c"], oficial: ["#e8b48a", "#cf9468"],
+    monge: ["#f1c6a0", "#d9a37c"], oficial: ["#e8b48a", "#cf9468"], estudiante: ["#e2a77c", "#c4865c"],
   };
   const [piel, sombraPiel] = PIEL[tipo];
   const ropa = tipo === "tales" || tipo === "romano" ? "#f4f1ea" : "#fbf7ee";
-  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel, romano: ropa, maestro: "#8a5a3b", monge: "#2f4f8f", oficial: "#1f3a7a" };
-  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel, romano: piel, maestro: "#5a4632", monge: "#f4f1ea", oficial: "#f4f1ea" };
+  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel, romano: ropa, maestro: "#8a5a3b", monge: "#2f4f8f", oficial: "#1f3a7a", estudiante: "#ff4fa3" };
+  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel, romano: piel, maestro: "#5a4632", monge: "#f4f1ea", oficial: "#f4f1ea", estudiante: "#3b3f63" };
 
   const anguloDelantero =
     brazo === "señalar" ? -100 : brazo === "arriba" ? -155 : brazo === "baston" ? -25 : -swing * 0.8 + 6;
@@ -166,6 +169,15 @@ export const Personaje: React.FC<{
           <path d="M-44,-180 Q-30,-192 -18,-180 M18,-180 Q30,-192 44,-180" fill="none" stroke="#e7b424" strokeWidth={10} strokeLinecap="round" />
         </g>
       )}
+      {tipo === "estudiante" && (
+        <g>
+          <path d="M-38,-180 Q-44,-120 -42,-54 L42,-54 Q44,-120 38,-180 Q0,-194 -38,-180 Z" fill="#ff4fa3" stroke={TINTA} strokeWidth={4} />
+          <path d="M-24,-100 L24,-100 L28,-70 L-28,-70 Z" fill="#e0378a" stroke={TINTA} strokeWidth={3} />
+          <path d="M-8,-180 L-10,-130 M8,-180 L10,-130" stroke="white" strokeWidth={4} strokeLinecap="round" />
+          <path d="M-42,-60 L42,-60 L42,-52 L-42,-52 Z" fill="#c6f432" stroke={TINTA} strokeWidth={3} />
+          <text x={0} y={-140} textAnchor="middle" fontFamily="Bloque" fontSize={22} fill="#c6f432" stroke={TINTA} strokeWidth={1}>DT</text>
+        </g>
+      )}
       {/* cabeza */}
       <g transform="translate(0,-214)">
         <rect x={-10} y={14} width={20} height={20} fill={piel} stroke={TINTA} strokeWidth={4} />
@@ -235,11 +247,26 @@ export const Personaje: React.FC<{
             <path d="M4,6 Q12,0 24,6" fill="none" stroke="#5a3a22" strokeWidth={5} strokeLinecap="round" />
           </>
         )}
+        {tipo === "estudiante" && (
+          <>
+            <path d="M-40,-8 Q-50,-40 -26,-50 Q-20,-66 0,-58 Q14,-72 28,-56 Q46,-56 40,-30 Q42,-16 36,-8 Q30,-30 10,-34 Q-10,-26 -30,-30 Q-38,-22 -40,-8 Z" fill="#3a2418" stroke={TINTA} strokeWidth={3} />
+            <path d="M-6,-54 q6,-16 16,-12" fill="none" stroke="#3a2418" strokeWidth={6} strokeLinecap="round" />
+          </>
+        )}
         {/* ojos */}
         <ellipse cx={-6} cy={-10} rx={5} ry={7 * parpadeo} fill={TINTA} />
         <ellipse cx={16} cy={-10} rx={5} ry={7 * parpadeo} fill={TINTA} />
         {tipo === "egipcio" && <path d="M-14,-12 h-8 M24,-12 h8" stroke={TINTA} strokeWidth={3} />}
         <path d="M30,-2 q8,6 0,10" fill="none" stroke={TINTA} strokeWidth={3} />
+        {tipo === "estudiante" && (
+          <g fill="rgba(255,255,255,0.25)" stroke={TINTA} strokeWidth={4}>
+            <circle cx={-6} cy={-10} r={13} /><circle cx={18} cy={-10} r={13} />
+            <path d="M7,-10 h-2 M-19,-12 L-34,-16" fill="none" />
+          </g>
+        )}
+        {cejas === "enfado" && <path d="M-16,-28 L2,-20 M8,-20 L28,-28" stroke={TINTA} strokeWidth={6} strokeLinecap="round" />}
+        {cejas === "sorpresa" && <path d="M-16,-30 q10,-8 20,0 M8,-30 q10,-8 20,0" fill="none" stroke={TINTA} strokeWidth={5} strokeLinecap="round" />}
+        {cejas === "pena" && <path d="M-16,-22 L2,-30 M8,-30 L28,-22" stroke={TINTA} strokeWidth={6} strokeLinecap="round" />}
         {/* boca */}
         {boca === "sonrisa" && <path d="M0,12 Q10,22 22,12" fill="none" stroke={TINTA} strokeWidth={4} strokeLinecap="round" />}
         {boca === "cerrada" && <path d="M2,14 h16" stroke={TINTA} strokeWidth={4} strokeLinecap="round" />}
@@ -388,5 +415,158 @@ export const PortatilLamina: React.FC<{
         <text x={0} y={8} textAnchor="middle" fontFamily="Rotulo" fontSize={32} fill="#2b2233">danidemiguel.com</text>
       </g>
     </g>
+  );
+};
+
+
+/* ==================================================================================================================
+ * ESTILO V2 (desde el 14-dic-2026, pedido por Daniel: TikTok veía todos los vídeos iguales).
+ * Pizarra oscura + colores neón, letras de cómic (Comic = Bangers, Bloque = Archivo Black, Texto = Poppins Bold),
+ * pegatinas torcidas con sombra dura en vez de etiquetas redondeadas, bocadillos de cómic y subtítulos sin recuadro.
+ * Úsalo en todos los vídeos nuevos (con `estilo: "v2"` en el DefVideo). Modelo: src/videos/pentagono_humor.tsx.
+ * ================================================================================================================== */
+export const V2 = {
+  noche: "#16132b", // fondo / pizarra
+  pizarra: "#221d3f",
+  lineaPizarra: "#2e2852",
+  tinta: "#121018",
+  lima: "#c6f432",
+  rosa: "#ff4fa3",
+  cian: "#39d5ff",
+  naranja: "#ff8a1f",
+  violeta: "#9b7bff",
+  crema: "#fff6e0",
+  rojo: "#ff3b4e",
+};
+
+/** Pegatina (sustituye a Etiqueta en el estilo v2): rectángulo torcido, sombra dura, entra deslizando con estiramiento. */
+export const Pegatina: React.FC<{
+  x: number; y: number; texto: string; desde: number; hasta?: number; color?: string; tam?: number; sub?: string;
+  giro?: number; hacia?: [number, number]; desdeLado?: 1 | -1;
+}> = ({ x, y, texto, desde, hasta, color = V2.lima, tam = 52, sub, giro = -3, hacia, desdeLado = 1 }) => {
+  const t = useT();
+  const { fps } = useVideoConfig();
+  if (t < desde) return null;
+  const k = spring({ frame: Math.round((t - desde) * FPS), fps, config: { damping: 13, stiffness: 190, mass: 0.6 } });
+  const salida = hasta !== undefined ? interpolate(t, [hasta, hasta + 0.25], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
+  if (salida <= 0) return null;
+  const dx = (1 - k) * 700 * desdeLado;
+  const estira = 1 + (1 - k) * 0.6;
+  const ancho = texto.length * tam * 0.5 + 70;
+  const alto = tam + (sub ? tam * 0.7 : 0) + 40;
+  const linea = interpolate(t, [desde + 0.15, desde + 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <g opacity={salida}>
+      {hacia && linea > 0 && (
+        <>
+          <path d={`M${x},${y} Q${(x + hacia[0]) / 2 + 60},${Math.min(y, hacia[1]) - 80} ${x + (hacia[0] - x) * linea},${y + (hacia[1] - y) * linea}`}
+            fill="none" stroke={color} strokeWidth={7} strokeLinecap="round" />
+          <circle cx={hacia[0]} cy={hacia[1]} r={14 * linea} fill={color} stroke={V2.tinta} strokeWidth={5} />
+        </>
+      )}
+      <g transform={`translate(${x + dx},${y}) rotate(${giro}) scale(${estira},${1 / estira})`}>
+        <rect x={-ancho / 2 + 12} y={-alto / 2 + 12} width={ancho} height={alto} fill={V2.tinta} />
+        <rect x={-ancho / 2} y={-alto / 2} width={ancho} height={alto} fill={color} stroke={V2.tinta} strokeWidth={6} />
+        <text x={0} y={sub ? -alto / 2 + tam + 14 : tam * 0.36} textAnchor="middle" fontFamily="Comic" fontSize={tam * 1.1} letterSpacing={2} fill={V2.tinta}>{texto}</text>
+        {sub && <text x={0} y={alto / 2 - 22} textAnchor="middle" fontFamily="Texto" fontSize={tam * 0.55} fill={V2.tinta}>{sub}</text>}
+      </g>
+    </g>
+  );
+};
+
+/** Bocadillo de cómic con cola (habla un personaje u objeto). cola = punto al que apunta la cola. */
+export const BocadilloComic: React.FC<{
+  x: number; y: number; texto: string; desde: number; hasta?: number; cola: [number, number]; tam?: number;
+  grito?: boolean; color?: string;
+}> = ({ x, y, texto, desde, hasta, cola, tam = 46, grito = false, color = "white" }) => {
+  const t = useT();
+  const p = usePop(desde, 8);
+  const salida = hasta !== undefined ? interpolate(t, [hasta, hasta + 0.25], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
+  if (t < desde || salida <= 0) return null;
+  const w = texto.length * tam * 0.5 + 80;
+  const h = tam + 56;
+  const tiembla = grito ? Math.sin(t * 40) * 3 : 0;
+  // contorno: elipse normal o estrella de grito
+  const n = 22;
+  const puntos = Array.from({ length: n }, (_, i) => {
+    const a = (i / n) * Math.PI * 2;
+    const r = grito && i % 2 ? 0.8 : 1.12;
+    return `${(Math.cos(a) * w * 0.62 * r).toFixed(1)},${(Math.sin(a) * h * 0.85 * r).toFixed(1)}`;
+  }).join(" ");
+  const cx = cola[0] - x, cy = cola[1] - y;
+  return (
+    <g opacity={salida} transform={`translate(${x + tiembla},${y}) scale(${p})`}>
+      <path d={`M${-w * 0.12},${h * 0.3} L${cx},${cy} L${w * 0.12},${h * 0.3} Z`} fill={color} stroke={V2.tinta} strokeWidth={6} strokeLinejoin="round" />
+      {grito
+        ? <polygon points={puntos} fill={color} stroke={V2.tinta} strokeWidth={6} strokeLinejoin="round" />
+        : <ellipse rx={w * 0.62} ry={h * 0.85} fill={color} stroke={V2.tinta} strokeWidth={6} />}
+      <path d={`M${-w * 0.1},${h * 0.32} L${w * 0.1},${h * 0.32}`} stroke={color} strokeWidth={10} />
+      <text x={0} y={tam * 0.36} textAnchor="middle" fontFamily="Comic" fontSize={tam} letterSpacing={1.5} fill={V2.tinta}>{texto}</text>
+    </g>
+  );
+};
+
+/** Golpe de cómic («¡ZAS!», «¡PUM!») con estrella de puntas. */
+export const Onomatopeya: React.FC<{ x: number; y: number; texto: string; desde: number; dura?: number; color?: string; tam?: number }> = ({ x, y, texto, desde, dura = 1.2, color = V2.naranja, tam = 80 }) => {
+  const t = useT();
+  const p = usePop(desde, 7);
+  if (t < desde || t > desde + dura + 0.3) return null;
+  const sal = interpolate(t, [desde + dura, desde + dura + 0.3], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const r = texto.length * tam * 0.32 + 60;
+  const pts = Array.from({ length: 24 }, (_, i) => {
+    const a = (i / 24) * Math.PI * 2;
+    const k = i % 2 ? 0.62 : 1;
+    return `${(Math.cos(a) * r * k).toFixed(1)},${(Math.sin(a) * r * 0.7 * k).toFixed(1)}`;
+  }).join(" ");
+  return (
+    <g transform={`translate(${x},${y}) scale(${p * sal}) rotate(${-8 + Math.sin(t * 30) * 2})`}>
+      <polygon points={pts} fill={color} stroke={V2.tinta} strokeWidth={7} strokeLinejoin="round" />
+      <text x={0} y={tam * 0.35} textAnchor="middle" fontFamily="Comic" fontSize={tam} fill="white" stroke={V2.tinta} strokeWidth={10} paintOrder="stroke">{texto}</text>
+    </g>
+  );
+};
+
+/** Subtítulos v2: letra Bloque en mayúsculas, sin recuadro; la palabra que suena sale en lima, más grande y dando un saltito. */
+export const SubtitulosV2: React.FC<{ frases: FraseVoz[]; destacar?: string[] }> = ({ frases, destacar = [] }) => {
+  const t = useCurrentFrame() / FPS;
+  const k = frases.findIndex((f, i) => t >= f.desde - 0.05 && t < (i + 1 < frases.length ? frases[i + 1].desde - 0.05 : f.hasta + 0.6));
+  if (k < 0) return null;
+  const f = frases[k];
+  const palabras = f.palabras.map((w) => w.p);
+  let actual = -1;
+  f.palabras.forEach((w, i) => { if (t >= w.desde - 0.03) actual = i; });
+  if (actual < 0) actual = 0;
+  // trozos de máx. 16 caracteres
+  const grupos: number[][] = [];
+  let cur: number[] = [], len = 0;
+  palabras.forEach((p, i) => {
+    if (cur.length && len + 1 + p.length > 16) { grupos.push(cur); cur = []; len = 0; }
+    cur.push(i); len += (len ? 1 : 0) + p.length;
+  });
+  if (cur.length) grupos.push(cur);
+  if (grupos.length > 1 && grupos[grupos.length - 1].length === 1) grupos[grupos.length - 2].push(...grupos.pop()!);
+  const grupo = grupos.find((g) => g.includes(actual))!;
+  const tg = f.palabras[grupo[0]].desde;
+  const entrada = interpolate(t, [tg - 0.05, tg + 0.1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", top: 320, left: 30, right: 30, display: "flex", justifyContent: "center", whiteSpace: "nowrap",
+      transform: `translateY(${(1 - entrada) * 30}px) rotate(-2deg)`, opacity: entrada }}>
+      {grupo.map((i) => {
+        const p = palabras[i];
+        const w = f.palabras[i];
+        const es = i === actual && t <= w.hasta + 0.25;
+        const salto = es ? Math.max(0, Math.sin(Math.min(1, (t - w.desde) / 0.18) * Math.PI)) * -14 : 0;
+        const clave = destacar.some((d) => p.toLowerCase().includes(d.toLowerCase()));
+        return (
+          <span key={i} style={{
+            display: "inline-block", margin: "0 9px", fontFamily: "Bloque", fontSize: es ? 72 : 64, lineHeight: 1.1,
+            textTransform: "uppercase", color: es ? V2.lima : clave ? V2.rosa : "white",
+            transform: `translateY(${salto}px)`,
+            WebkitTextStroke: "12px #121018", paintOrder: "stroke fill",
+            textShadow: "6px 7px 0 #121018",
+          }}>{p}</span>
+        );
+      })}
+    </div>
   );
 };

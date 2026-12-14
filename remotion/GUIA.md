@@ -1,5 +1,31 @@
 # Guía para hacer un vídeo nuevo (leer SOLO esto)
 
+## ⚠️ ESTILO V2 + HUMOR EN TODOS LOS VÍDEOS (desde el 14-dic-2026, pedido por Daniel) — manda sobre lo de abajo
+Daniel cree que TikTok ya ve los vídeos como repetitivos por la estética (aunque la información cambie) y que el humor
+funciona mejor. Desde ahora, en **todos** los vídeos (GUÍAS de lunes a viernes y dato curioso del domingo):
+- **Estética v2** (`estilo: "v2"` en el DefVideo): pizarra oscura con cuadrícula (`V2.pizarra`), colores neón (`V2.lima`,
+  `V2.rosa`, `V2.cian`, `V2.naranja`, `V2.violeta`), hojas de papel crema con cuadrícula pegadas con cinta, letras de
+  cómic (`Comic`, `Bloque`, `Texto`), `Pegatina` (en vez de `Etiqueta`), `BocadilloComic` (con `grito` para chillar),
+  `Onomatopeya` («¡ZAS!», «¡ÑAAA!», «¡2×1!»), protagonista `Personaje tipo="estudiante"` con `cejas` (`enfado`,
+  `sorpresa`, `pena`), rotulador fluorescente bajo la línea clave, insignias 1/2/3 cuadradas y torcidas, final
+  «GUÁRDALO» en pegatina lima + tarjeta de comentario. Con `estilo: "v2"` el marco ya pone los subtítulos y el cierre
+  nuevos. **Modelo: `src/videos/pentagono_humor.tsx`** (cópialo en vez de `pau_dt_3_pasos.tsx`). No vuelvas a los
+  colores pastel, a la niña (`nina`), a `Rotulo`/`Sans800` ni a las etiquetas redondeadas.
+- Varía el escenario de un vídeo a otro (pizarra, mesa de estudio, examen, biblioteca de noche…) y los objetos de humor,
+  pero con la paleta y las piezas v2. Daniel irá diciendo si se cambia más o se deja.
+- **Humor en todos**, no solo en diédrico: la frase 1 empieza con un **gancho con palabrota**, en tono de queja o
+  enfado, contra el tema (nunca contra personas): «¿Cómo coño se hace un pentágono sin transportador?», «¿Quién inventó
+  el puto diédrico?», «¿Por qué cojones no me sale esta tangencia?». Luego 1-2 bromas más (una puede llevar otra
+  palabrota suave: «joder»). Sin insultar a nadie, sin burlarse de quien suspende y sin palabrotas más fuertes.
+  La broma no se come la explicación: los 3 pasos siguen siendo concretos y correctos (vale todo lo de «NIVEL DE LA
+  INFORMACIÓN»).
+- **Voz más enfadada en algunos momentos**: en el guion pon `"estabilidad": 0.3, "estilo": 0.6` (más expresiva) y usa
+  signos de exclamación en las frases de queja. Añade también `"humor": true` y `"estilo_visual": "v2"`.
+- **`descripcion_tiktok`**: el primer hashtag es siempre `#humor` (p. ej. `#humor #dibujotecnico #PAU #selectividad
+  #bachillerato`), y sigue invitando a comentar.
+- De lunes a viernes, mezcla temas de diédrico (2-3 por semana, puedes seguir la lista de abajo) con otros de DT/PAU.
+- En «Temas ya hechos» márcalos como `(guía humor v2, …)` o `(dato humor v2, …)`.
+
 ## Qué publicamos (desde diciembre 2026)
 - **1 publicación al día.** De lunes a viernes: vídeo en formato **GUÍA** (abajo). **Sábados**: carrusel (lo hace el
   bot, sin vídeo). **Domingos**: vídeo de **dato curioso** (formato antiguo, ver «Formato dato curioso»).
@@ -72,7 +98,7 @@ NO sabía o no sabía hacer:
 - **Solo contenido correcto**: si no estás seguro al 100 % de una construcción o de una regla, elige otra. Ante la
   duda entre un paso sencillo y uno avanzado pero dudoso, cambia de tema.
 
-## PRUEBA (desde el 7-dic-2026): GUÍAS de DIÉDRICO con humor — pedido por Daniel
+## (ANTIGUA, sustituida el 14-dic-2026 por «ESTILO V2 + HUMOR EN TODOS» de arriba) PRUEBA: GUÍAS de DIÉDRICO con humor
 El diédrico es el tema más difícil de DT y a casi nadie le gusta: estos vídeos se «meten» con él a base de bromas,
 pero lo siguen explicando de verdad. Es una prueba: se hacen algunos, se mira cómo funcionan y Daniel dirá si se
 sigue, se cambia o se vuelve a lo de antes. Hasta que diga otra cosa:
@@ -178,3 +204,4 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - punto_en_plano_humor · (guía humor, sin web) meter un punto en un plano en diédrico sin drama (pertenencia punto-plano con una horizontal del plano): error típico (A' sobre la traza horizontal, solo vale con cota cero), paso 1 h'' por A'' paralela a la LT y donde corta la traza vertical (v'') bajar a la LT (v'), paso 2 h' por v' paralela a la traza horizontal, paso 3 bajar de A'' hasta h' = A'; truco: todas las horizontales del plano tienen h' paralela a la traza horizontal
 - brunelleschi_perspectiva · (dato, historia pura) Brunelleschi en Florencia pinta el baptisterio en una tabla con las líneas que se alejan juntándose en un punto, hace un agujero en ese punto y se mira por detrás con un espejo; al bajar el espejo, la pintura encaja con el edificio real; Alberti escribe las reglas (De pictura, 1435); punto de fuga y perspectiva cónica
 - interseccion_planos_humor · (guía humor, sin web) intersección de dos planos en diédrico sin choques: error típico (unir directamente los dos cruces de trazas), paso 1 cruce de trazas horizontales = h' y h'' en la LT, paso 2 cruce de trazas verticales = v'' y v' en la LT, paso 3 unir h'-v' (r') y h''-v'' (r''); truco: trazas horizontales paralelas → r'' paralela a la LT (y r' paralela a ellas)
+- pentagono_humor · (guía humor v2, sin web) (pendiente de publicar) primer vídeo del estilo v2: pentágono inscrito sin transportador: error típico (llevar el lado dando la vuelta entera, el error se acumula), paso 1 diámetros perpendiculares y M punto medio de un radio, paso 2 arco de centro M y radio MA que corta el diámetro en N, paso 3 AN = lado, llevarlo desde A dos veces a cada lado; truco: ON = lado del decágono; «¿sale torcido? repite el arco»

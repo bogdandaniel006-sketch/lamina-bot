@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, Easing, useCurrentFrame } from "remotion";
-import { FPS, Reloj, Subtitulos, FraseVoz, fuentes, mapa, s2f, useT } from "./lib";
+import { FPS, Reloj, Subtitulos, SubtitulosV2, FraseVoz, fuentes, mapa, s2f, useT, V2 } from "./lib";
 
 /**
  * Definición de un vídeo. Todo se anima en "tiempo de diseño": D[i] es el segundo (de diseño) en que empieza la
@@ -17,6 +17,7 @@ export type DefVideo = {
   defs?: React.ReactNode; // <defs> SVG (degradados…)
   sonidos: [number, string, number?][]; // [segundo de diseño, efecto (pop, whoosh, ding, golpe, tic, paso), volumen]
   pasos?: [number, number][]; // tramos de diseño con pasos
+  estilo?: "v2"; // estética nueva (14-dic-2026): subtítulos, cierre y viñeta del estilo v2. Sin él, todo como antes.
 };
 
 export type Voz = { duracion: number; frases: FraseVoz[] };
@@ -61,6 +62,30 @@ const Cierre: React.FC<{ d: number }> = ({ d }) => {
   );
 };
 
+/** Cierre del estilo v2: pizarra oscura con cuadrícula lima, letras de cómic y la URL en una pegatina rosa. */
+const CierreV2: React.FC<{ d: number }> = ({ d }) => {
+  const t = useT();
+  if (t < d) return null;
+  const e = t - d;
+  const p = interpolate(e, [0, 0.4], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const p2 = interpolate(e, [0.35, 0.85], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2.2)) });
+  const tiembla = Math.sin(e * 22) * 2;
+  return (
+    <AbsoluteFill style={{ background: V2.noche, clipPath: `circle(${p * 160}% at 50% 50%)`, justifyContent: "center", alignItems: "center", flexDirection: "column", overflow: "hidden",
+      backgroundImage: `linear-gradient(${V2.lineaPizarra} 3px, transparent 3px), linear-gradient(90deg, ${V2.lineaPizarra} 3px, transparent 3px)`, backgroundSize: "90px 90px", backgroundPosition: `${e * 40}px ${e * 40}px` }}>
+      <div style={{ fontFamily: "Comic", fontSize: 104, letterSpacing: 3, color: "white", textAlign: "center", padding: "0 70px", lineHeight: 1.0,
+        WebkitTextStroke: "14px #121018", paintOrder: "stroke fill", textShadow: "8px 9px 0 #121018", transform: `rotate(-3deg) translateY(${Math.sin(e * 3) * 6}px)` }}>
+        ¿PRACTICAS DIBUJO TÉCNICO <span style={{ color: V2.lima }}>PARA LA PAU?</span>
+      </div>
+      <div style={{ marginTop: 70, transform: `scale(${p2}) rotate(${2 + tiembla * 0.3}deg)`, background: V2.rosa, border: "9px solid #121018", padding: "22px 50px",
+        fontFamily: "Bloque", fontSize: 88, color: "#121018", boxShadow: "18px 18px 0 #121018" }}>
+        danidemiguel.com
+      </div>
+      <div style={{ marginTop: 50, fontFamily: "Texto", fontSize: 48, color: V2.cian, opacity: p2 }}>mesa de dibujo técnico gratis</div>
+    </AbsoluteFill>
+  );
+};
+
 export const MarcoVideo: React.FC<{ def: DefVideo; voz: Voz }> = ({ def, voz }) => {
   const frame = useCurrentFrame();
   const { aDiseno, aReal } = tiemposVideo(def, voz);
@@ -79,9 +104,19 @@ export const MarcoVideo: React.FC<{ def: DefVideo; voz: Voz }> = ({ def, voz }) 
           <defs>{def.defs}</defs>
           <g style={{ transform: tr }}><Mundo /></g>
         </svg>
-        <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 700, background: "linear-gradient(rgba(20,10,30,0.35), rgba(20,10,30,0))" }} />
-        <Subtitulos frases={voz.frases} destacar={def.destacar} />
-        <Cierre d={fin} />
+        {def.estilo === "v2" ? (
+          <>
+            <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 55%, rgba(8,6,20,0.55) 100%)" }} />
+            <SubtitulosV2 frases={voz.frases} destacar={def.destacar} />
+            <CierreV2 d={fin} />
+          </>
+        ) : (
+          <>
+            <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 700, background: "linear-gradient(rgba(20,10,30,0.35), rgba(20,10,30,0))" }} />
+            <Subtitulos frases={voz.frases} destacar={def.destacar} />
+            <Cierre d={fin} />
+          </>
+        )}
         <Audio src={staticFile("sfx/musica.wav")} volume={0.16} />
         <Audio src={staticFile(`voz/${def.id}.mp3`)} volume={1} />
         {[...def.sonidos, [fin, "whoosh"] as [number, string], [fin + 0.5, "pop"] as [number, string]].map(([s, n, v], i) => (

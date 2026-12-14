@@ -1,0 +1,22 @@
+{
+  "titulo": "Cómo hacer un pentágono sin transportador",
+  "tipo": "guia",
+  "humor": true,
+  "web": false,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "Pentágono perfecto sin transportador y, de regalo, el decágono 😤📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Cómo coño se hace un pentágono sin transportador? Tranquilo, guárdalo.",
+    "Error típico: llevar el lado dando la vuelta entera. El error se acumula.",
+    "Paso uno: dos diámetros perpendiculares y M, punto medio de un radio.",
+    "Paso dos: centro en M, radio hasta A, arriba; corta el diámetro en N.",
+    "Paso tres: de A a N es el lado. Llévalo desde A, dos a cada lado.",
+    "Truco: del centro a N, lado del decágono. Dos polígonos por uno.",
+    "¿Sale torcido? No es arte moderno, joder: repite el arco.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
