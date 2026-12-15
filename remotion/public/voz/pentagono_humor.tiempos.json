@@ -1,0 +1,556 @@
+{
+ "duracion": 45.0,
+ "frases": [
+  {
+   "texto": "¿Cómo coño se hace un pentágono sin transportador? Tranquilo, guárdalo.",
+   "desde": 0.0,
+   "hasta": 4.284,
+   "palabras": [
+    {
+     "p": "¿Cómo",
+     "desde": 0.0,
+     "hasta": 0.29
+    },
+    {
+     "p": "coño",
+     "desde": 0.36,
+     "hasta": 0.662
+    },
+    {
+     "p": "se",
+     "desde": 0.72,
+     "hasta": 0.801
+    },
+    {
+     "p": "hace",
+     "desde": 0.848,
+     "hasta": 1.01
+    },
+    {
+     "p": "un",
+     "desde": 1.068,
+     "hasta": 1.138
+    },
+    {
+     "p": "pentágono",
+     "desde": 1.196,
+     "hasta": 1.8
+    },
+    {
+     "p": "sin",
+     "desde": 1.846,
+     "hasta": 1.985
+    },
+    {
+     "p": "transportador?",
+     "desde": 2.02,
+     "hasta": 2.902
+    },
+    {
+     "p": "Tranquilo,",
+     "desde": 3.216,
+     "hasta": 3.738
+    },
+    {
+     "p": "guárdalo.",
+     "desde": 3.762,
+     "hasta": 4.284
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: llevar el lado dando la vuelta entera. El error se acumula.",
+   "desde": 4.354,
+   "hasta": 8.789,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.354,
+     "hasta": 4.702
+    },
+    {
+     "p": "típico:",
+     "desde": 4.783,
+     "hasta": 5.317
+    },
+    {
+     "p": "llevar",
+     "desde": 5.387,
+     "hasta": 5.724
+    },
+    {
+     "p": "el",
+     "desde": 5.782,
+     "hasta": 5.828
+    },
+    {
+     "p": "lado",
+     "desde": 5.921,
+     "hasta": 6.165
+    },
+    {
+     "p": "dando",
+     "desde": 6.211,
+     "hasta": 6.432
+    },
+    {
+     "p": "la",
+     "desde": 6.478,
+     "hasta": 6.525
+    },
+    {
+     "p": "vuelta",
+     "desde": 6.571,
+     "hasta": 6.792
+    },
+    {
+     "p": "entera.",
+     "desde": 6.815,
+     "hasta": 7.349
+    },
+    {
+     "p": "El",
+     "desde": 7.546,
+     "hasta": 7.686
+    },
+    {
+     "p": "error",
+     "desde": 7.732,
+     "hasta": 7.964
+    },
+    {
+     "p": "se",
+     "desde": 8.022,
+     "hasta": 8.104
+    },
+    {
+     "p": "acumula.",
+     "desde": 8.127,
+     "hasta": 8.789
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: dos diámetros perpendiculares y M, punto medio de un radio.",
+   "desde": 9.149,
+   "hasta": 14.338,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.149,
+     "hasta": 9.462
+    },
+    {
+     "p": "uno:",
+     "desde": 9.532,
+     "hasta": 10.066
+    },
+    {
+     "p": "dos",
+     "desde": 10.263,
+     "hasta": 10.449
+    },
+    {
+     "p": "diámetros",
+     "desde": 10.495,
+     "hasta": 11.018
+    },
+    {
+     "p": "perpendiculares",
+     "desde": 11.076,
+     "hasta": 11.9
+    },
+    {
+     "p": "y",
+     "desde": 11.97,
+     "hasta": 12.086
+    },
+    {
+     "p": "M,",
+     "desde": 12.144,
+     "hasta": 12.539
+    },
+    {
+     "p": "punto",
+     "desde": 12.701,
+     "hasta": 13.05
+    },
+    {
+     "p": "medio",
+     "desde": 13.108,
+     "hasta": 13.433
+    },
+    {
+     "p": "de",
+     "desde": 13.479,
+     "hasta": 13.549
+    },
+    {
+     "p": "un",
+     "desde": 13.642,
+     "hasta": 13.723
+    },
+    {
+     "p": "radio.",
+     "desde": 13.839,
+     "hasta": 14.338
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: centro en M, radio hasta A, arriba; corta el diámetro en N.",
+   "desde": 14.826,
+   "hasta": 21.339,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 14.826,
+     "hasta": 15.116
+    },
+    {
+     "p": "dos:",
+     "desde": 15.174,
+     "hasta": 15.615
+    },
+    {
+     "p": "centro",
+     "desde": 15.929,
+     "hasta": 16.37
+    },
+    {
+     "p": "en",
+     "desde": 16.405,
+     "hasta": 16.486
+    },
+    {
+     "p": "M,",
+     "desde": 16.521,
+     "hasta": 16.95
+    },
+    {
+     "p": "radio",
+     "desde": 17.264,
+     "hasta": 17.589
+    },
+    {
+     "p": "hasta",
+     "desde": 17.624,
+     "hasta": 17.972
+    },
+    {
+     "p": "A,",
+     "desde": 18.007,
+     "hasta": 18.239
+    },
+    {
+     "p": "arriba;",
+     "desde": 18.402,
+     "hasta": 19.11
+    },
+    {
+     "p": "corta",
+     "desde": 19.249,
+     "hasta": 19.609
+    },
+    {
+     "p": "el",
+     "desde": 19.632,
+     "hasta": 19.679
+    },
+    {
+     "p": "diámetro",
+     "desde": 19.76,
+     "hasta": 20.317
+    },
+    {
+     "p": "en",
+     "desde": 20.48,
+     "hasta": 20.654
+    },
+    {
+     "p": "N.",
+     "desde": 20.793,
+     "hasta": 21.339
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: de A a N es el lado. Llévalo desde A, dos a cada lado.",
+   "desde": 21.653,
+   "hasta": 28.061,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 21.653,
+     "hasta": 21.966
+    },
+    {
+     "p": "tres:",
+     "desde": 22.012,
+     "hasta": 22.593
+    },
+    {
+     "p": "de",
+     "desde": 22.906,
+     "hasta": 23.034
+    },
+    {
+     "p": "A",
+     "desde": 23.197,
+     "hasta": 23.266
+    },
+    {
+     "p": "a",
+     "desde": 23.429,
+     "hasta": 23.696
+    },
+    {
+     "p": "N",
+     "desde": 23.893,
+     "hasta": 24.16
+    },
+    {
+     "p": "es",
+     "desde": 24.358,
+     "hasta": 24.567
+    },
+    {
+     "p": "el",
+     "desde": 24.659,
+     "hasta": 24.718
+    },
+    {
+     "p": "lado.",
+     "desde": 24.787,
+     "hasta": 25.24
+    },
+    {
+     "p": "Llévalo",
+     "desde": 25.507,
+     "hasta": 25.983
+    },
+    {
+     "p": "desde",
+     "desde": 26.064,
+     "hasta": 26.355
+    },
+    {
+     "p": "A,",
+     "desde": 26.436,
+     "hasta": 26.691
+    },
+    {
+     "p": "dos",
+     "desde": 26.958,
+     "hasta": 27.179
+    },
+    {
+     "p": "a",
+     "desde": 27.26,
+     "hasta": 27.283
+    },
+    {
+     "p": "cada",
+     "desde": 27.33,
+     "hasta": 27.539
+    },
+    {
+     "p": "lado.",
+     "desde": 27.585,
+     "hasta": 28.061
+    }
+   ]
+  },
+  {
+   "texto": "Truco: del centro a N, lado del decágono. Dos polígonos por uno.",
+   "desde": 28.549,
+   "hasta": 34.504,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 28.549,
+     "hasta": 29.211
+    },
+    {
+     "p": "del",
+     "desde": 29.443,
+     "hasta": 29.605
+    },
+    {
+     "p": "centro",
+     "desde": 29.652,
+     "hasta": 30.116
+    },
+    {
+     "p": "a",
+     "desde": 30.279,
+     "hasta": 30.476
+    },
+    {
+     "p": "N,",
+     "desde": 30.639,
+     "hasta": 31.068
+    },
+    {
+     "p": "lado",
+     "desde": 31.428,
+     "hasta": 31.765
+    },
+    {
+     "p": "del",
+     "desde": 31.846,
+     "hasta": 31.985
+    },
+    {
+     "p": "decágono.",
+     "desde": 32.067,
+     "hasta": 32.775
+    },
+    {
+     "p": "Dos",
+     "desde": 33.007,
+     "hasta": 33.239
+    },
+    {
+     "p": "polígonos",
+     "desde": 33.297,
+     "hasta": 33.831
+    },
+    {
+     "p": "por",
+     "desde": 33.901,
+     "hasta": 34.017
+    },
+    {
+     "p": "uno.",
+     "desde": 34.086,
+     "hasta": 34.504
+    }
+   ]
+  },
+  {
+   "texto": "¿Sale torcido? No es arte moderno, joder: repite el arco.",
+   "desde": 34.818,
+   "hasta": 39.369,
+   "palabras": [
+    {
+     "p": "¿Sale",
+     "desde": 34.818,
+     "hasta": 35.259
+    },
+    {
+     "p": "torcido?",
+     "desde": 35.306,
+     "hasta": 35.944
+    },
+    {
+     "p": "No",
+     "desde": 36.258,
+     "hasta": 36.42
+    },
+    {
+     "p": "es",
+     "desde": 36.467,
+     "hasta": 36.548
+    },
+    {
+     "p": "arte",
+     "desde": 36.629,
+     "hasta": 36.838
+    },
+    {
+     "p": "moderno,",
+     "desde": 36.873,
+     "hasta": 37.279
+    },
+    {
+     "p": "joder:",
+     "desde": 37.302,
+     "hasta": 37.813
+    },
+    {
+     "p": "repite",
+     "desde": 38.231,
+     "hasta": 38.672
+    },
+    {
+     "p": "el",
+     "desde": 38.696,
+     "hasta": 38.777
+    },
+    {
+     "p": "arco.",
+     "desde": 38.835,
+     "hasta": 39.369
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 40.031,
+   "hasta": 45.0,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 40.031,
+     "hasta": 40.495
+    },
+    {
+     "p": "y",
+     "desde": 40.53,
+     "hasta": 40.553
+    },
+    {
+     "p": "comenta:",
+     "desde": 40.623,
+     "hasta": 41.366
+    },
+    {
+     "p": "¿qué",
+     "desde": 41.482,
+     "hasta": 41.819
+    },
+    {
+     "p": "paso",
+     "desde": 41.9,
+     "hasta": 42.248
+    },
+    {
+     "p": "te",
+     "desde": 42.306,
+     "hasta": 42.388
+    },
+    {
+     "p": "cuesta",
+     "desde": 42.422,
+     "hasta": 42.678
+    },
+    {
+     "p": "más?",
+     "desde": 42.713,
+     "hasta": 43.131
+    },
+    {
+     "p": "¿Qué",
+     "desde": 43.27,
+     "hasta": 43.525
+    },
+    {
+     "p": "tema",
+     "desde": 43.572,
+     "hasta": 43.769
+    },
+    {
+     "p": "quieres",
+     "desde": 43.816,
+     "hasta": 44.071
+    },
+    {
+     "p": "después?",
+     "desde": 44.118,
+     "hasta": 45.0
+    }
+   ]
+  }
+ ]
+}
