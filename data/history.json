@@ -975,5 +975,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261215-1040-video",
+  "local_date": "2026-12-15",
+  "created_at": "2026-12-15T09:40:27+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "pentagono_humor",
+  "title": "Cómo hacer un pentágono sin transportador",
+  "caption": "Pentágono perfecto sin transportador y, de regalo, el decágono 😤📐 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #dibujotecnico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7719463047274137622",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
