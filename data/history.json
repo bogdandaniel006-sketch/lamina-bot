@@ -998,5 +998,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261216-1055-video",
+  "local_date": "2026-12-16",
+  "created_at": "2026-12-16T09:55:29+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "verdadera_magnitud_humor",
+  "title": "Cuánto mide de verdad un segmento en diédrico",
+  "caption": "Tus proyecciones te mienten: así sacas la verdadera magnitud de un segmento en diédrico 😤📏 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #dibujotecnico #diedrico #PAU #selectividad",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7719835470678771734",
+  "status": "PROCESSING_UPLOAD",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
