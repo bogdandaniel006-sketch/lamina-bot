@@ -1,0 +1,551 @@
+{
+ "duracion": 42.028,
+ "frases": [
+  {
+   "texto": "¿Por qué cojones este segmento mide distinto en cada vista? ¡Guárdalo!",
+   "desde": 0.0,
+   "hasta": 4.714,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 0.0,
+     "hasta": 0.29
+    },
+    {
+     "p": "qué",
+     "desde": 0.348,
+     "hasta": 0.441
+    },
+    {
+     "p": "cojones",
+     "desde": 0.499,
+     "hasta": 1.01
+    },
+    {
+     "p": "este",
+     "desde": 1.091,
+     "hasta": 1.324
+    },
+    {
+     "p": "segmento",
+     "desde": 1.393,
+     "hasta": 1.892
+    },
+    {
+     "p": "mide",
+     "desde": 1.95,
+     "hasta": 2.148
+    },
+    {
+     "p": "distinto",
+     "desde": 2.206,
+     "hasta": 2.647
+    },
+    {
+     "p": "en",
+     "desde": 2.694,
+     "hasta": 2.763
+    },
+    {
+     "p": "cada",
+     "desde": 2.821,
+     "hasta": 3.053
+    },
+    {
+     "p": "vista?",
+     "desde": 3.1,
+     "hasta": 3.622
+    },
+    {
+     "p": "¡Guárdalo!",
+     "desde": 3.855,
+     "hasta": 4.714
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: medir una proyección. ¡Miente! Si está inclinado, sale más corto.",
+   "desde": 5.132,
+   "hasta": 11.505,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 5.132,
+     "hasta": 5.503
+    },
+    {
+     "p": "típico:",
+     "desde": 5.596,
+     "hasta": 6.258
+    },
+    {
+     "p": "medir",
+     "desde": 6.455,
+     "hasta": 6.885
+    },
+    {
+     "p": "una",
+     "desde": 6.954,
+     "hasta": 7.14
+    },
+    {
+     "p": "proyección.",
+     "desde": 7.187,
+     "hasta": 8.104
+    },
+    {
+     "p": "¡Miente!",
+     "desde": 8.417,
+     "hasta": 9.207
+    },
+    {
+     "p": "Si",
+     "desde": 9.567,
+     "hasta": 9.706
+    },
+    {
+     "p": "está",
+     "desde": 9.752,
+     "hasta": 9.927
+    },
+    {
+     "p": "inclinado,",
+     "desde": 9.985,
+     "hasta": 10.53
+    },
+    {
+     "p": "sale",
+     "desde": 10.565,
+     "hasta": 10.774
+    },
+    {
+     "p": "más",
+     "desde": 10.82,
+     "hasta": 10.96
+    },
+    {
+     "p": "corto.",
+     "desde": 11.006,
+     "hasta": 11.505
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: mide en el alzado la diferencia de cotas.",
+   "desde": 11.668,
+   "hasta": 15.081,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 11.668,
+     "hasta": 12.005
+    },
+    {
+     "p": "uno:",
+     "desde": 12.086,
+     "hasta": 12.434
+    },
+    {
+     "p": "mide",
+     "desde": 12.597,
+     "hasta": 12.875
+    },
+    {
+     "p": "en",
+     "desde": 12.934,
+     "hasta": 12.992
+    },
+    {
+     "p": "el",
+     "desde": 13.073,
+     "hasta": 13.154
+    },
+    {
+     "p": "alzado",
+     "desde": 13.212,
+     "hasta": 13.653
+    },
+    {
+     "p": "la",
+     "desde": 13.723,
+     "hasta": 13.793
+    },
+    {
+     "p": "diferencia",
+     "desde": 13.839,
+     "hasta": 14.385
+    },
+    {
+     "p": "de",
+     "desde": 14.431,
+     "hasta": 14.489
+    },
+    {
+     "p": "cotas.",
+     "desde": 14.536,
+     "hasta": 15.081
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: en la planta, perpendicular por B prima, y lleva esa diferencia.",
+   "desde": 15.244,
+   "hasta": 20.469,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 15.244,
+     "hasta": 15.569
+    },
+    {
+     "p": "dos:",
+     "desde": 15.615,
+     "hasta": 16.068
+    },
+    {
+     "p": "en",
+     "desde": 16.335,
+     "hasta": 16.416
+    },
+    {
+     "p": "la",
+     "desde": 16.463,
+     "hasta": 16.544
+    },
+    {
+     "p": "planta,",
+     "desde": 16.591,
+     "hasta": 17.125
+    },
+    {
+     "p": "perpendicular",
+     "desde": 17.287,
+     "hasta": 17.996
+    },
+    {
+     "p": "por",
+     "desde": 18.077,
+     "hasta": 18.239
+    },
+    {
+     "p": "B",
+     "desde": 18.332,
+     "hasta": 18.379
+    },
+    {
+     "p": "prima,",
+     "desde": 18.495,
+     "hasta": 18.959
+    },
+    {
+     "p": "y",
+     "desde": 19.075,
+     "hasta": 19.191
+    },
+    {
+     "p": "lleva",
+     "desde": 19.226,
+     "hasta": 19.482
+    },
+    {
+     "p": "esa",
+     "desde": 19.528,
+     "hasta": 19.702
+    },
+    {
+     "p": "diferencia.",
+     "desde": 19.749,
+     "hasta": 20.469
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: une con A prima. ¡Esa hipotenusa es la longitud real, joder!",
+   "desde": 20.608,
+   "hasta": 26.297,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 20.608,
+     "hasta": 20.898
+    },
+    {
+     "p": "tres:",
+     "desde": 20.945,
+     "hasta": 21.49
+    },
+    {
+     "p": "une",
+     "desde": 21.757,
+     "hasta": 22.013
+    },
+    {
+     "p": "con",
+     "desde": 22.094,
+     "hasta": 22.315
+    },
+    {
+     "p": "A",
+     "desde": 22.477,
+     "hasta": 22.593
+    },
+    {
+     "p": "prima.",
+     "desde": 22.756,
+     "hasta": 23.359
+    },
+    {
+     "p": "¡Esa",
+     "desde": 23.522,
+     "hasta": 23.917
+    },
+    {
+     "p": "hipotenusa",
+     "desde": 23.952,
+     "hasta": 24.59
+    },
+    {
+     "p": "es",
+     "desde": 24.613,
+     "hasta": 24.683
+    },
+    {
+     "p": "la",
+     "desde": 24.764,
+     "hasta": 24.846
+    },
+    {
+     "p": "longitud",
+     "desde": 24.892,
+     "hasta": 25.391
+    },
+    {
+     "p": "real,",
+     "desde": 25.484,
+     "hasta": 25.763
+    },
+    {
+     "p": "joder!",
+     "desde": 25.786,
+     "hasta": 26.297
+    }
+   ]
+  },
+  {
+   "texto": "Truco: el ángulo en A prima es la inclinación con el plano horizontal.",
+   "desde": 26.877,
+   "hasta": 31.405,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 26.877,
+     "hasta": 27.551
+    },
+    {
+     "p": "el",
+     "desde": 27.748,
+     "hasta": 27.887
+    },
+    {
+     "p": "ángulo",
+     "desde": 27.957,
+     "hasta": 28.247
+    },
+    {
+     "p": "en",
+     "desde": 28.317,
+     "hasta": 28.387
+    },
+    {
+     "p": "A",
+     "desde": 28.468,
+     "hasta": 28.491
+    },
+    {
+     "p": "prima",
+     "desde": 28.561,
+     "hasta": 28.955
+    },
+    {
+     "p": "es",
+     "desde": 29.095,
+     "hasta": 29.269
+    },
+    {
+     "p": "la",
+     "desde": 29.339,
+     "hasta": 29.385
+    },
+    {
+     "p": "inclinación",
+     "desde": 29.431,
+     "hasta": 30.024
+    },
+    {
+     "p": "con",
+     "desde": 30.07,
+     "hasta": 30.186
+    },
+    {
+     "p": "el",
+     "desde": 30.244,
+     "hasta": 30.302
+    },
+    {
+     "p": "plano",
+     "desde": 30.36,
+     "hasta": 30.639
+    },
+    {
+     "p": "horizontal.",
+     "desde": 30.662,
+     "hasta": 31.405
+    }
+   ]
+  },
+  {
+   "texto": "¿Planta paralela a la línea de tierra? Ni triángulo ni leches: mide el alzado.",
+   "desde": 31.568,
+   "hasta": 36.85,
+   "palabras": [
+    {
+     "p": "¿Planta",
+     "desde": 31.568,
+     "hasta": 32.044
+    },
+    {
+     "p": "paralela",
+     "desde": 32.09,
+     "hasta": 32.566
+    },
+    {
+     "p": "a",
+     "desde": 32.624,
+     "hasta": 32.659
+    },
+    {
+     "p": "la",
+     "desde": 32.717,
+     "hasta": 32.787
+    },
+    {
+     "p": "línea",
+     "desde": 32.845,
+     "hasta": 33.112
+    },
+    {
+     "p": "de",
+     "desde": 33.158,
+     "hasta": 33.228
+    },
+    {
+     "p": "tierra?",
+     "desde": 33.274,
+     "hasta": 33.75
+    },
+    {
+     "p": "Ni",
+     "desde": 34.017,
+     "hasta": 34.168
+    },
+    {
+     "p": "triángulo",
+     "desde": 34.226,
+     "hasta": 34.76
+    },
+    {
+     "p": "ni",
+     "desde": 34.818,
+     "hasta": 34.9
+    },
+    {
+     "p": "leches:",
+     "desde": 34.946,
+     "hasta": 35.561
+    },
+    {
+     "p": "mide",
+     "desde": 35.724,
+     "hasta": 36.003
+    },
+    {
+     "p": "el",
+     "desde": 36.026,
+     "hasta": 36.107
+    },
+    {
+     "p": "alzado.",
+     "desde": 36.177,
+     "hasta": 36.85
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 37.048,
+   "hasta": 42.028,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 37.048,
+     "hasta": 37.582
+    },
+    {
+     "p": "y",
+     "desde": 37.663,
+     "hasta": 37.698
+    },
+    {
+     "p": "comenta:",
+     "desde": 37.767,
+     "hasta": 38.452
+    },
+    {
+     "p": "¿qué",
+     "desde": 38.534,
+     "hasta": 38.812
+    },
+    {
+     "p": "paso",
+     "desde": 38.882,
+     "hasta": 39.219
+    },
+    {
+     "p": "te",
+     "desde": 39.277,
+     "hasta": 39.358
+    },
+    {
+     "p": "cuesta",
+     "desde": 39.393,
+     "hasta": 39.729
+    },
+    {
+     "p": "más?",
+     "desde": 39.776,
+     "hasta": 40.205
+    },
+    {
+     "p": "¿Qué",
+     "desde": 40.345,
+     "hasta": 40.577
+    },
+    {
+     "p": "tema",
+     "desde": 40.635,
+     "hasta": 40.856
+    },
+    {
+     "p": "quieres",
+     "desde": 40.914,
+     "hasta": 41.192
+    },
+    {
+     "p": "después?",
+     "desde": 41.25,
+     "hasta": 42.028
+    }
+   ]
+  }
+ ]
+}
