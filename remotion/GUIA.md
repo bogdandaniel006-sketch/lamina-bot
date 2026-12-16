@@ -1,5 +1,36 @@
 # Guía para hacer un vídeo nuevo (leer SOLO esto)
 
+## 🎯 ENFOQUE: DIÉDRICO + MODO DIÉDRICO DE LA WEB (desde el 16-dic-2026, pedido por Daniel) — manda sobre todo lo de abajo
+El diédrico es lo que más preocupa en 2.º de Bachillerato, y danidemiguel.com tiene ahora un **modo diédrico** que lo
+facilita mucho. El estilo v2, el humor, los 3 pasos y el nivel de la información siguen igual; cambia el tema:
+- **De lunes a viernes, al menos 4 de cada 5 GUÍAS son de diédrico.** Mira los últimos temas hechos: solo toca otro tema
+  de DT/PAU si los 4 vídeos de guía anteriores fueron de diédrico. Los domingos (dato curioso), cuando haya un dato
+  verdadero que encaje, acércalo a la geometría descriptiva, sin repetir `monge_secreto_diedrico`.
+- **Di «diédrico» claramente**: en la frase 1, en el título enorme del segundo 0, en `titulo` y en `descripcion_tiktok`
+  (con `#diedrico` justo después de `#humor`).
+- **Todas las GUÍAS de diédrico mencionan el modo diédrico** en la frase 7 (`"web": true`), en una frase corta y
+  natural, nombrando la función que sirve para ESE vídeo. Cambia la frase y la función de un vídeo a otro. Ejemplos:
+  «En danidemiguel punto com, el modo diédrico te saca las trazas solo. Gratis.» · «¿Te lías con las primas? El modo
+  diédrico de danidemiguel punto com pone los nombres solo.» También en `descripcion_tiktok`, en pocas palabras.
+- **Lo que hace el modo diédrico (dicho por Daniel; no añadas nada más)**: línea de tierra automática; trazas
+  automáticas; nombra solo rectas y planos en sus proyecciones, distinguiendo lo que está por encima y por debajo de la
+  línea de tierra; visibilidades. NO digas que resuelve o corrige ejercicios, ni que hace intersecciones,
+  abatimientos, verdaderas magnitudes o 3D. Si el tema del vídeo no tiene función propia, di lo que sí ayuda
+  (p. ej. «te pone la línea de tierra y los nombres para que practiques esto»).
+- **El vídeo enseña a hacerlo a mano** (es lo que se pide en el examen); la web es para practicar y comprobar. No vendas
+  la web en más de una frase: el truco de experto tiene que seguir estando (en la frase 6 o dentro de un paso).
+- **En pantalla**: `PortatilDiedrico` de `lib.tsx` (estilo v2) durante la frase 7, con `foco` en la función que se
+  nombra (`lt|nombres|trazas|visibilidad`); tarda unos 3 s en completarse, así que aparece al empezar la frase. No uses
+  el `PortatilLamina` antiguo en vídeos v2.
+- **Temas de diédrico por hacer** (uno por vídeo; no repitas los de «Temas ya hechos»): notación y leer un punto por su
+  cota y alejamiento (en qué cuadrante está), visibilidad de una recta (por qué cuadrantes pasa), posiciones de la recta
+  (horizontal, frontal, de punta, vertical, de perfil), posiciones del plano y cómo reconocerlo por sus trazas, plano por
+  dos rectas o tres puntos (unir trazas del mismo nombre), recta contenida en un plano, rectas notables del plano (máxima
+  pendiente e inclinación), intersección recta-plano (plano auxiliar) y su visibilidad, paralelismo, perpendicularidad
+  recta-plano, distancia punto-plano y entre planos paralelos, abatimientos, cambios de plano, giros, secciones planas
+  de prisma o pirámide, representación de poliedros. Empieza por lo básico y sube de nivel; mismo aviso de siempre: si
+  dudas de una construcción, elige otro tema.
+
 ## ⚠️ ESTILO V2 + HUMOR EN TODOS LOS VÍDEOS (desde el 14-dic-2026, pedido por Daniel) — manda sobre lo de abajo
 Daniel cree que TikTok ya ve los vídeos como repetitivos por la estética (aunque la información cambie) y que el humor
 funciona mejor. Desde ahora, en **todos** los vídeos (GUÍAS de lunes a viernes y dato curioso del domingo):
@@ -23,7 +54,7 @@ funciona mejor. Desde ahora, en **todos** los vídeos (GUÍAS de lunes a viernes
   signos de exclamación en las frases de queja. Añade también `"humor": true` y `"estilo_visual": "v2"`.
 - **`descripcion_tiktok`**: el primer hashtag es siempre `#humor` (p. ej. `#humor #dibujotecnico #PAU #selectividad
   #bachillerato`), y sigue invitando a comentar.
-- De lunes a viernes, mezcla temas de diédrico (2-3 por semana, puedes seguir la lista de abajo) con otros de DT/PAU.
+- Reparto de temas: ver «ENFOQUE: DIÉDRICO» arriba (al menos 4 de cada 5 GUÍAS).
 - En «Temas ya hechos» márcalos como `(guía humor v2, …)` o `(dato humor v2, …)`.
 
 ## Qué publicamos (desde diciembre 2026)
@@ -149,7 +180,7 @@ También aquí, desde el segundo 0, un título grande con la pregunta-gancho.
   vídeo dibujada en su lámina. Di SOLO lo que la web tiene de verdad: mesa de dibujo técnico online y gratis; compás,
   escuadra y cartabón, perpendiculares, mediatrices, cotas y texto sobre tus láminas en PDF o imagen; ejercicios de
   geometría, diédrico y PAU (pestañas de homología, afinidad, inversión, tangencias de cónicas, ejercicios PAU); capas
-  con lápiz 2H/H/HB. No inventes funciones (nada de «corrige solo», «vídeos», «IA»…).
+  con lápiz 2H/H/HB; y el modo diédrico (funciones exactas en «ENFOQUE: DIÉDRICO»). No inventes funciones (nada de «corrige solo», «vídeos», «IA»…).
 
 ## Archivos de cada vídeo (id = `slug_con_guiones_bajos`)
 1. `voz/guiones/<id>.json`:

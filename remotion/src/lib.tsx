@@ -570,3 +570,77 @@ export const SubtitulosV2: React.FC<{ frases: FraseVoz[]; destacar?: string[] }>
     </div>
   );
 };
+
+/**
+ * Portátil v2 con el MODO DIÉDRICO de danidemiguel.com (16-dic-2026, pedido por Daniel). Dibujo esquemático (no es una
+ * captura): sale sola la línea de tierra, se dibuja la recta r y aparecen automáticos los nombres (r'' arriba y r'
+ * abajo de la LT), las trazas H y V y la visibilidad (continuo en el primer diedro, discontinuo fuera).
+ * Tarda unos 3 s en completarse desde `desde`. `foco` resalta la función que toca en el vídeo. Con `children` se
+ * sustituye la recta de ejemplo por el dibujo del vídeo (coordenadas: LT en y = 0, x de -300 a 300, y de -165 a 165).
+ * Ocupa 860 x 560 (escala 1), con la base en (x, y).
+ */
+export const PortatilDiedrico: React.FC<{
+  x: number; y: number; escala?: number; desde: number; hasta?: number;
+  foco?: "lt" | "nombres" | "trazas" | "visibilidad"; children?: React.ReactNode;
+}> = ({ x, y, escala = 1, desde, hasta, foco, children }) => {
+  const t = useT();
+  const p = usePop(desde, 9);
+  const c = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
+  const sal = hasta !== undefined ? interpolate(t, [hasta, hasta + 0.25], [1, 0], c) : 1;
+  if (t < desde || sal <= 0) return null;
+  const e = t - desde;
+  const va = (a: number, b: number) => interpolate(e, [a, b], [0, 1], c);
+  const lt = va(0.4, 0.8), recta = va(0.9, 1.4), nombres = va(1.5, 1.7), trazas = va(2.0, 2.2), vis = va(2.5, 2.8);
+  // V = (-130, cota 120) y H = (130, alejamiento 110): r'' une v''-h'' y r' une v'-h'
+  const alz = (px: number) => -120 + ((px + 130) / 260) * 120;
+  const pla = (px: number) => ((px + 130) / 260) * 110;
+  const tramo = (f: (n: number) => number, a: number, b: number, color: string, dash?: string) => (
+    <line x1={a} y1={f(a)} x2={b} y2={f(b)} stroke={color} strokeWidth={7} strokeDasharray={dash} strokeLinecap="round" />
+  );
+  const rotulo = (px: number, py: number, s: string, color: string, o: number) => (
+    <text x={px} y={py} textAnchor="middle" fontFamily="Comic" fontSize={36} fill={color} stroke="white" strokeWidth={8} paintOrder="stroke" opacity={o}>{s}</text>
+  );
+  const punto = (px: number, py: number, color: string) => <circle cx={px} cy={py} r={9 * trazas} fill={color} stroke={V2.tinta} strokeWidth={4} />;
+  const AZ = "#1673c9", RO = "#e5197d";
+  const chips: [string, string, number][] = [["lt", "LT", lt], ["nombres", "NOMBRES", nombres], ["trazas", "TRAZAS", trazas], ["visibilidad", "VISIBILIDAD", vis]];
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * p})`} opacity={sal}>
+      <rect x={-380} y={-500} width={760} height={500} rx={22} fill={V2.tinta} transform="translate(14,14)" />
+      <rect x={-380} y={-500} width={760} height={500} rx={22} fill="#1e1f24" stroke={V2.tinta} strokeWidth={8} />
+      <rect x={-352} y={-474} width={704} height={52} rx={10} fill="#2b2d36" />
+      <text x={-330} y={-437} fontFamily="Bloque" fontSize={28} fill="white">MODO DIÉDRICO</text>
+      <rect x={236} y={-464} width={96} height={32} rx={16} fill={V2.lima} stroke={V2.tinta} strokeWidth={4} /><circle cx={314} cy={-448} r={12} fill={V2.tinta} />
+      <rect x={-322} y={-410} width={644} height={340} fill="white" stroke={V2.tinta} strokeWidth={5} />
+      <g transform="translate(0,-240)">
+        <line x1={-300} y1={0} x2={-300 + 600 * lt} y2={0} stroke={V2.tinta} strokeWidth={6} />
+        {lt >= 1 && <path d="M-300,11 h30 M270,11 h30" stroke={V2.tinta} strokeWidth={5} />}
+        {children ?? (
+          <g>
+            {recta > 0 && (
+              <g opacity={recta}>
+                {tramo(alz, -130, 130, AZ)}{tramo(pla, -130, 130, RO)}
+                {tramo(alz, -205, -130, AZ, vis > 0.5 ? "12 14" : undefined)}{tramo(alz, 130, 220, AZ, vis > 0.5 ? "12 14" : undefined)}
+                {tramo(pla, -205, -130, RO, vis > 0.5 ? "12 14" : undefined)}{tramo(pla, 130, 220, RO, vis > 0.5 ? "12 14" : undefined)}
+              </g>
+            )}
+            {trazas > 0 && <g opacity={trazas}><path d="M-130,-120 V0 M130,0 V110" stroke="#5c5470" strokeWidth={3} strokeDasharray="8 7" /></g>}
+            {punto(-130, -120, AZ)}{punto(-130, 0, RO)}{punto(130, 110, RO)}{punto(130, 0, AZ)}
+            {rotulo(10, -82, "r''", AZ, nombres)}{rotulo(-10, 98, "r'", RO, nombres)}
+            {rotulo(-92, -124, "v''", AZ, trazas)}{rotulo(-152, 42, "v'", RO, trazas)}{rotulo(92, 134, "h'", RO, trazas)}{rotulo(152, -18, "h''", AZ, trazas)}
+          </g>
+        )}
+      </g>
+      {chips.map(([id, s, o], i) => (
+        <g key={id} transform={`translate(${[-304, -186, 0, 214][i]},-38) scale(${o * (foco === id ? 1.12 + 0.04 * Math.sin(t * 7) : 1)})`}>
+          <rect x={-[38, 76, 70, 100][i]} y={-19} width={[76, 152, 140, 200][i]} height={38} rx={8} fill={!foco || foco === id ? V2.lima : "#4a4d5a"} stroke={V2.tinta} strokeWidth={4} />
+          <text y={9} textAnchor="middle" fontFamily="Bloque" fontSize={22} fill={!foco || foco === id ? V2.tinta : "white"}>{s}</text>
+        </g>
+      ))}
+      <path d="M-430,0 L430,0 L460,36 L-460,36 Z" fill="#c9ccd3" stroke={V2.tinta} strokeWidth={7} strokeLinejoin="round" />
+      <g transform="translate(0,-524) rotate(-2)">
+        <rect x={-200} y={-36} width={400} height={62} fill={V2.rosa} stroke={V2.tinta} strokeWidth={6} />
+        <text y={11} textAnchor="middle" fontFamily="Bloque" fontSize={36} fill={V2.tinta}>danidemiguel.com</text>
+      </g>
+    </g>
+  );
+};
