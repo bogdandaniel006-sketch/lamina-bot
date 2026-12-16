@@ -1,0 +1,22 @@
+{
+  "titulo": "Cuánto mide de verdad un segmento en diédrico",
+  "tipo": "guia",
+  "humor": true,
+  "web": false,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "Tus proyecciones te mienten: así sacas la verdadera magnitud de un segmento en diédrico 😤📏 Guárdalo y dime en comentarios qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #dibujotecnico #diedrico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Por qué cojones este segmento mide distinto en cada vista? ¡Guárdalo!",
+    "Error típico: medir una proyección. ¡Miente! Si está inclinado, sale más corto.",
+    "Paso uno: mide en el alzado la diferencia de cotas.",
+    "Paso dos: en la planta, perpendicular por B prima, y lleva esa diferencia.",
+    "Paso tres: une con A prima. ¡Esa hipotenusa es la longitud real, joder!",
+    "Truco: el ángulo en A prima es la inclinación con el plano horizontal.",
+    "¿Planta paralela a la línea de tierra? Ni triángulo ni leches: mide el alzado.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
