@@ -1,0 +1,42 @@
+# Pregunta a TikTok si el último vídeo enviado ha llegado a la bandeja. NO envía ni reenvía nada.
+name: Comprobar estado del vídeo en TikTok
+on:
+  workflow_dispatch:
+concurrency: lamina-bot
+permissions:
+  contents: write
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+      PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Consultar estado
+        run: |
+          python - <<'PY'
+          from bot import main, tiktok
+          h = main.load_history()
+          p = [x for x in h if x.get("format") == "video" and x.get("publish_id")][-1]
+          token = tiktok.access_token()
+          # espera hasta 20 min a que TikTok termine de procesarlo
+          st = tiktok.wait_status(token, p["publish_id"], timeout_s=1200)
+          print("ESTADO_TIKTOK", p.get("guion"), st)
+          if st.get("status"):
+              p["status"] = st["status"]
+              main.save_history(h)
+          PY
+      - if: always()
+        run: |
+          git config user.name "lamina-bot"
+          git config user.email "lamina-bot@users.noreply.github.com"
+          git add data && (git diff --cached --quiet || git commit -m "Estado del vídeo en TikTok actualizado"); git pull --rebase && git push
