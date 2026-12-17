@@ -1,0 +1,561 @@
+{
+ "duracion": 45.093,
+ "frases": [
+  {
+   "texto": "¿Por qué cojones mi recta en diédrico va a rayas? ¡Guárdalo!",
+   "desde": 0.0,
+   "hasta": 4.052,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 0.0,
+     "hasta": 0.313
+    },
+    {
+     "p": "qué",
+     "desde": 0.372,
+     "hasta": 0.476
+    },
+    {
+     "p": "cojones",
+     "desde": 0.522,
+     "hasta": 0.964
+    },
+    {
+     "p": "mi",
+     "desde": 1.033,
+     "hasta": 1.138
+    },
+    {
+     "p": "recta",
+     "desde": 1.219,
+     "hasta": 1.521
+    },
+    {
+     "p": "en",
+     "desde": 1.544,
+     "hasta": 1.602
+    },
+    {
+     "p": "diédrico",
+     "desde": 1.66,
+     "hasta": 2.148
+    },
+    {
+     "p": "va",
+     "desde": 2.206,
+     "hasta": 2.31
+    },
+    {
+     "p": "a",
+     "desde": 2.334,
+     "hasta": 2.357
+    },
+    {
+     "p": "rayas?",
+     "desde": 2.426,
+     "hasta": 3.065
+    },
+    {
+     "p": "¡Guárdalo!",
+     "desde": 3.181,
+     "hasta": 4.052
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: pintarla entera continua. ¡Solo se ve lo del primer cuadrante!",
+   "desde": 4.145,
+   "hasta": 9.346,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.145,
+     "hasta": 4.505
+    },
+    {
+     "p": "típico:",
+     "desde": 4.598,
+     "hasta": 5.236
+    },
+    {
+     "p": "pintarla",
+     "desde": 5.375,
+     "hasta": 5.909
+    },
+    {
+     "p": "entera",
+     "desde": 5.933,
+     "hasta": 6.269
+    },
+    {
+     "p": "continua.",
+     "desde": 6.327,
+     "hasta": 7.024
+    },
+    {
+     "p": "¡Solo",
+     "desde": 7.291,
+     "hasta": 7.697
+    },
+    {
+     "p": "se",
+     "desde": 7.744,
+     "hasta": 7.814
+    },
+    {
+     "p": "ve",
+     "desde": 7.86,
+     "hasta": 7.964
+    },
+    {
+     "p": "lo",
+     "desde": 8.011,
+     "hasta": 8.081
+    },
+    {
+     "p": "del",
+     "desde": 8.127,
+     "hasta": 8.243
+    },
+    {
+     "p": "primer",
+     "desde": 8.278,
+     "hasta": 8.557
+    },
+    {
+     "p": "cuadrante!",
+     "desde": 8.615,
+     "hasta": 9.346
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: sus trazas, V y H, cortan la recta en tres trozos.",
+   "desde": 9.927,
+   "hasta": 14.373,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.927,
+     "hasta": 10.263
+    },
+    {
+     "p": "uno:",
+     "desde": 10.344,
+     "hasta": 10.612
+    },
+    {
+     "p": "sus",
+     "desde": 10.646,
+     "hasta": 10.867
+    },
+    {
+     "p": "trazas,",
+     "desde": 10.925,
+     "hasta": 11.494
+    },
+    {
+     "p": "V",
+     "desde": 11.564,
+     "hasta": 11.587
+    },
+    {
+     "p": "y",
+     "desde": 11.749,
+     "hasta": 11.784
+    },
+    {
+     "p": "H,",
+     "desde": 11.831,
+     "hasta": 12.307
+    },
+    {
+     "p": "cortan",
+     "desde": 12.469,
+     "hasta": 12.817
+    },
+    {
+     "p": "la",
+     "desde": 12.875,
+     "hasta": 12.957
+    },
+    {
+     "p": "recta",
+     "desde": 13.026,
+     "hasta": 13.351
+    },
+    {
+     "p": "en",
+     "desde": 13.386,
+     "hasta": 13.444
+    },
+    {
+     "p": "tres",
+     "desde": 13.514,
+     "hasta": 13.723
+    },
+    {
+     "p": "trozos.",
+     "desde": 13.769,
+     "hasta": 14.373
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: un punto por trozo. ¿P dos primas arriba, P prima abajo? Primer cuadrante: continua.",
+   "desde": 14.605,
+   "hasta": 21.571,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 14.605,
+     "hasta": 14.93
+    },
+    {
+     "p": "dos:",
+     "desde": 14.977,
+     "hasta": 15.325
+    },
+    {
+     "p": "un",
+     "desde": 15.523,
+     "hasta": 15.615
+    },
+    {
+     "p": "punto",
+     "desde": 15.685,
+     "hasta": 16.033
+    },
+    {
+     "p": "por",
+     "desde": 16.08,
+     "hasta": 16.184
+    },
+    {
+     "p": "trozo.",
+     "desde": 16.242,
+     "hasta": 16.799
+    },
+    {
+     "p": "¿P",
+     "desde": 16.857,
+     "hasta": 17.113
+    },
+    {
+     "p": "dos",
+     "desde": 17.229,
+     "hasta": 17.368
+    },
+    {
+     "p": "primas",
+     "desde": 17.438,
+     "hasta": 17.751
+    },
+    {
+     "p": "arriba,",
+     "desde": 17.833,
+     "hasta": 18.227
+    },
+    {
+     "p": "P",
+     "desde": 18.285,
+     "hasta": 18.425
+    },
+    {
+     "p": "prima",
+     "desde": 18.587,
+     "hasta": 18.947
+    },
+    {
+     "p": "abajo?",
+     "desde": 18.994,
+     "hasta": 19.597
+    },
+    {
+     "p": "Primer",
+     "desde": 19.864,
+     "hasta": 20.201
+    },
+    {
+     "p": "cuadrante:",
+     "desde": 20.271,
+     "hasta": 20.863
+    },
+    {
+     "p": "continua.",
+     "desde": 20.909,
+     "hasta": 21.571
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: ¿las dos arriba? Segundo. ¿Las dos abajo? Cuarto. ¡A rayas!",
+   "desde": 21.803,
+   "hasta": 27.527,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 21.803,
+     "hasta": 22.082
+    },
+    {
+     "p": "tres:",
+     "desde": 22.128,
+     "hasta": 22.569
+    },
+    {
+     "p": "¿las",
+     "desde": 22.593,
+     "hasta": 22.883
+    },
+    {
+     "p": "dos",
+     "desde": 22.941,
+     "hasta": 23.092
+    },
+    {
+     "p": "arriba?",
+     "desde": 23.15,
+     "hasta": 23.614
+    },
+    {
+     "p": "Segundo.",
+     "desde": 23.881,
+     "hasta": 24.659
+    },
+    {
+     "p": "¿Las",
+     "desde": 24.799,
+     "hasta": 25.089
+    },
+    {
+     "p": "dos",
+     "desde": 25.135,
+     "hasta": 25.263
+    },
+    {
+     "p": "abajo?",
+     "desde": 25.333,
+     "hasta": 25.832
+    },
+    {
+     "p": "Cuarto.",
+     "desde": 25.948,
+     "hasta": 26.552
+    },
+    {
+     "p": "¡A",
+     "desde": 26.598,
+     "hasta": 26.83
+    },
+    {
+     "p": "rayas!",
+     "desde": 26.923,
+     "hasta": 27.527
+    }
+   ]
+  },
+  {
+   "texto": "Truco: pisa tres cuadrantes como mucho. ¿Te salen cuatro? ¡Repite, joder!",
+   "desde": 27.945,
+   "hasta": 33.425,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 27.945,
+     "hasta": 28.537
+    },
+    {
+     "p": "pisa",
+     "desde": 28.804,
+     "hasta": 29.117
+    },
+    {
+     "p": "tres",
+     "desde": 29.176,
+     "hasta": 29.373
+    },
+    {
+     "p": "cuadrantes",
+     "desde": 29.431,
+     "hasta": 29.953
+    },
+    {
+     "p": "como",
+     "desde": 30.0,
+     "hasta": 30.186
+    },
+    {
+     "p": "mucho.",
+     "desde": 30.22,
+     "hasta": 30.708
+    },
+    {
+     "p": "¿Te",
+     "desde": 30.871,
+     "hasta": 31.114
+    },
+    {
+     "p": "salen",
+     "desde": 31.149,
+     "hasta": 31.381
+    },
+    {
+     "p": "cuatro?",
+     "desde": 31.416,
+     "hasta": 31.939
+    },
+    {
+     "p": "¡Repite,",
+     "desde": 32.136,
+     "hasta": 32.821
+    },
+    {
+     "p": "joder!",
+     "desde": 32.844,
+     "hasta": 33.425
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com marca la visibilidad solo. Compruébalo gratis.",
+   "desde": 33.912,
+   "hasta": 39.659,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 33.912,
+     "hasta": 34.052
+    },
+    {
+     "p": "modo",
+     "desde": 34.098,
+     "hasta": 34.307
+    },
+    {
+     "p": "diédrico",
+     "desde": 34.353,
+     "hasta": 34.853
+    },
+    {
+     "p": "de",
+     "desde": 34.911,
+     "hasta": 34.98
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 35.038,
+     "hasta": 35.631
+    },
+    {
+     "p": "punto",
+     "desde": 35.689,
+     "hasta": 35.944
+    },
+    {
+     "p": "com",
+     "desde": 35.99,
+     "hasta": 36.13
+    },
+    {
+     "p": "marca",
+     "desde": 36.223,
+     "hasta": 36.571
+    },
+    {
+     "p": "la",
+     "desde": 36.617,
+     "hasta": 36.675
+    },
+    {
+     "p": "visibilidad",
+     "desde": 36.733,
+     "hasta": 37.395
+    },
+    {
+     "p": "solo.",
+     "desde": 37.442,
+     "hasta": 37.987
+    },
+    {
+     "p": "Compruébalo",
+     "desde": 38.301,
+     "hasta": 38.963
+    },
+    {
+     "p": "gratis.",
+     "desde": 38.997,
+     "hasta": 39.659
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 39.973,
+   "hasta": 45.093,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 39.973,
+     "hasta": 40.391
+    },
+    {
+     "p": "y",
+     "desde": 40.414,
+     "hasta": 40.437
+    },
+    {
+     "p": "comenta:",
+     "desde": 40.495,
+     "hasta": 41.134
+    },
+    {
+     "p": "¿qué",
+     "desde": 41.215,
+     "hasta": 41.505
+    },
+    {
+     "p": "paso",
+     "desde": 41.598,
+     "hasta": 41.912
+    },
+    {
+     "p": "te",
+     "desde": 41.97,
+     "hasta": 42.051
+    },
+    {
+     "p": "cuesta",
+     "desde": 42.097,
+     "hasta": 42.411
+    },
+    {
+     "p": "más?",
+     "desde": 42.457,
+     "hasta": 42.898
+    },
+    {
+     "p": "¿Qué",
+     "desde": 43.258,
+     "hasta": 43.56
+    },
+    {
+     "p": "tema",
+     "desde": 43.63,
+     "hasta": 43.92
+    },
+    {
+     "p": "quieres",
+     "desde": 44.001,
+     "hasta": 44.326
+    },
+    {
+     "p": "después?",
+     "desde": 44.373,
+     "hasta": 45.093
+    }
+   ]
+  }
+ ]
+}
