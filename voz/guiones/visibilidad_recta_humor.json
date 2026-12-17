@@ -1,0 +1,22 @@
+{
+  "titulo": "Por qué una recta va a rayas en diédrico: la visibilidad en 3 pasos",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "¿Qué parte de la recta se ve en diédrico y por qué cuadrantes pasa? En 3 pasos 😤🚇 Compruébalo con el modo diédrico de danidemiguel.com. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Por qué cojones mi recta en diédrico va a rayas? ¡Guárdalo!",
+    "Error típico: pintarla entera continua. ¡Solo se ve lo del primer cuadrante!",
+    "Paso uno: sus trazas, V y H, cortan la recta en tres trozos.",
+    "Paso dos: un punto por trozo. ¿P dos primas arriba, P prima abajo? Primer cuadrante: continua.",
+    "Paso tres: ¿las dos arriba? Segundo. ¿Las dos abajo? Cuarto. ¡A rayas!",
+    "Truco: pisa tres cuadrantes como mucho. ¿Te salen cuatro? ¡Repite, joder!",
+    "El modo diédrico de danidemiguel punto com marca la visibilidad solo. Compruébalo gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
