@@ -1,0 +1,551 @@
+{
+ "duracion": 44.954,
+ "frases": [
+  {
+   "texto": "¿Qué coño de recta es esta en diédrico? ¡Guárdalo!",
+   "desde": 0.0,
+   "hasta": 2.601,
+   "palabras": [
+    {
+     "p": "¿Qué",
+     "desde": 0.0,
+     "hasta": 0.163
+    },
+    {
+     "p": "coño",
+     "desde": 0.232,
+     "hasta": 0.453
+    },
+    {
+     "p": "de",
+     "desde": 0.499,
+     "hasta": 0.557
+    },
+    {
+     "p": "recta",
+     "desde": 0.627,
+     "hasta": 0.917
+    },
+    {
+     "p": "es",
+     "desde": 0.94,
+     "hasta": 1.01
+    },
+    {
+     "p": "esta",
+     "desde": 1.091,
+     "hasta": 1.3
+    },
+    {
+     "p": "en",
+     "desde": 1.324,
+     "hasta": 1.382
+    },
+    {
+     "p": "diédrico?",
+     "desde": 1.44,
+     "hasta": 1.916
+    },
+    {
+     "p": "¡Guárdalo!",
+     "desde": 1.939,
+     "hasta": 2.601
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: r prima paralela a la línea de tierra... ¿horizontal? ¡No, frontal!",
+   "desde": 2.914,
+   "hasta": 8.998,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 2.914,
+     "hasta": 3.262
+    },
+    {
+     "p": "típico:",
+     "desde": 3.344,
+     "hasta": 3.959
+    },
+    {
+     "p": "r",
+     "desde": 4.272,
+     "hasta": 4.342
+    },
+    {
+     "p": "prima",
+     "desde": 4.574,
+     "hasta": 4.946
+    },
+    {
+     "p": "paralela",
+     "desde": 5.004,
+     "hasta": 5.492
+    },
+    {
+     "p": "a",
+     "desde": 5.515,
+     "hasta": 5.55
+    },
+    {
+     "p": "la",
+     "desde": 5.619,
+     "hasta": 5.689
+    },
+    {
+     "p": "línea",
+     "desde": 5.747,
+     "hasta": 6.06
+    },
+    {
+     "p": "de",
+     "desde": 6.118,
+     "hasta": 6.2
+    },
+    {
+     "p": "tierra...",
+     "desde": 6.246,
+     "hasta": 6.78
+    },
+    {
+     "p": "¿horizontal?",
+     "desde": 6.873,
+     "hasta": 7.848
+    },
+    {
+     "p": "¡No,",
+     "desde": 7.918,
+     "hasta": 8.324
+    },
+    {
+     "p": "frontal!",
+     "desde": 8.371,
+     "hasta": 8.998
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: ¿r dos primas paralela? Horizontal. ¿r prima paralela? Frontal.",
+   "desde": 9.114,
+   "hasta": 15.499,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.114,
+     "hasta": 9.392
+    },
+    {
+     "p": "uno:",
+     "desde": 9.451,
+     "hasta": 9.834
+    },
+    {
+     "p": "¿r",
+     "desde": 9.973,
+     "hasta": 10.403
+    },
+    {
+     "p": "dos",
+     "desde": 10.542,
+     "hasta": 10.751
+    },
+    {
+     "p": "primas",
+     "desde": 10.844,
+     "hasta": 11.238
+    },
+    {
+     "p": "paralela?",
+     "desde": 11.297,
+     "hasta": 11.912
+    },
+    {
+     "p": "Horizontal.",
+     "desde": 12.225,
+     "hasta": 13.108
+    },
+    {
+     "p": "¿r",
+     "desde": 13.27,
+     "hasta": 13.63
+    },
+    {
+     "p": "prima",
+     "desde": 13.723,
+     "hasta": 14.025
+    },
+    {
+     "p": "paralela?",
+     "desde": 14.06,
+     "hasta": 14.64
+    },
+    {
+     "p": "Frontal.",
+     "desde": 14.779,
+     "hasta": 15.499
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: ¿r dos primas es un punto? De punta. ¿r prima? Vertical.",
+   "desde": 15.662,
+   "hasta": 22.117,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 15.662,
+     "hasta": 15.94
+    },
+    {
+     "p": "dos:",
+     "desde": 15.987,
+     "hasta": 16.428
+    },
+    {
+     "p": "¿r",
+     "desde": 16.591,
+     "hasta": 17.067
+    },
+    {
+     "p": "dos",
+     "desde": 17.229,
+     "hasta": 17.404
+    },
+    {
+     "p": "primas",
+     "desde": 17.473,
+     "hasta": 17.868
+    },
+    {
+     "p": "es",
+     "desde": 17.949,
+     "hasta": 18.008
+    },
+    {
+     "p": "un",
+     "desde": 18.089,
+     "hasta": 18.147
+    },
+    {
+     "p": "punto?",
+     "desde": 18.193,
+     "hasta": 18.727
+    },
+    {
+     "p": "De",
+     "desde": 18.925,
+     "hasta": 19.018
+    },
+    {
+     "p": "punta.",
+     "desde": 19.064,
+     "hasta": 19.621
+    },
+    {
+     "p": "¿r",
+     "desde": 19.737,
+     "hasta": 20.213
+    },
+    {
+     "p": "prima?",
+     "desde": 20.446,
+     "hasta": 21.003
+    },
+    {
+     "p": "Vertical.",
+     "desde": 21.316,
+     "hasta": 22.117
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: ¿las dos perpendiculares a la línea? De perfil. Necesitas dos puntos.",
+   "desde": 22.28,
+   "hasta": 28.085,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 22.28,
+     "hasta": 22.57
+    },
+    {
+     "p": "tres:",
+     "desde": 22.628,
+     "hasta": 23.209
+    },
+    {
+     "p": "¿las",
+     "desde": 23.302,
+     "hasta": 23.604
+    },
+    {
+     "p": "dos",
+     "desde": 23.662,
+     "hasta": 23.859
+    },
+    {
+     "p": "perpendiculares",
+     "desde": 23.917,
+     "hasta": 24.66
+    },
+    {
+     "p": "a",
+     "desde": 24.73,
+     "hasta": 24.753
+    },
+    {
+     "p": "la",
+     "desde": 24.788,
+     "hasta": 24.857
+    },
+    {
+     "p": "línea?",
+     "desde": 24.904,
+     "hasta": 25.357
+    },
+    {
+     "p": "De",
+     "desde": 25.519,
+     "hasta": 25.624
+    },
+    {
+     "p": "perfil.",
+     "desde": 25.682,
+     "hasta": 26.285
+    },
+    {
+     "p": "Necesitas",
+     "desde": 26.599,
+     "hasta": 27.191
+    },
+    {
+     "p": "dos",
+     "desde": 27.237,
+     "hasta": 27.377
+    },
+    {
+     "p": "puntos.",
+     "desde": 27.435,
+     "hasta": 28.085
+    }
+   ]
+  },
+  {
+   "texto": "Truco: en horizontal y frontal, la otra está en verdadera magnitud. ¡Mide ahí, joder!",
+   "desde": 28.503,
+   "hasta": 34.401,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 28.503,
+     "hasta": 29.107
+    },
+    {
+     "p": "en",
+     "desde": 29.269,
+     "hasta": 29.409
+    },
+    {
+     "p": "horizontal",
+     "desde": 29.455,
+     "hasta": 30.035
+    },
+    {
+     "p": "y",
+     "desde": 30.07,
+     "hasta": 30.094
+    },
+    {
+     "p": "frontal,",
+     "desde": 30.14,
+     "hasta": 30.79
+    },
+    {
+     "p": "la",
+     "desde": 30.953,
+     "hasta": 31.057
+    },
+    {
+     "p": "otra",
+     "desde": 31.115,
+     "hasta": 31.336
+    },
+    {
+     "p": "está",
+     "desde": 31.371,
+     "hasta": 31.603
+    },
+    {
+     "p": "en",
+     "desde": 31.672,
+     "hasta": 31.731
+    },
+    {
+     "p": "verdadera",
+     "desde": 31.789,
+     "hasta": 32.264
+    },
+    {
+     "p": "magnitud.",
+     "desde": 32.311,
+     "hasta": 32.996
+    },
+    {
+     "p": "¡Mide",
+     "desde": 33.077,
+     "hasta": 33.472
+    },
+    {
+     "p": "ahí,",
+     "desde": 33.518,
+     "hasta": 33.797
+    },
+    {
+     "p": "joder!",
+     "desde": 33.82,
+     "hasta": 34.401
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com te pone los nombres solo. Gratis.",
+   "desde": 34.76,
+   "hasta": 39.997,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 34.76,
+     "hasta": 34.923
+    },
+    {
+     "p": "modo",
+     "desde": 34.969,
+     "hasta": 35.19
+    },
+    {
+     "p": "diédrico",
+     "desde": 35.236,
+     "hasta": 35.712
+    },
+    {
+     "p": "de",
+     "desde": 35.759,
+     "hasta": 35.84
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 35.887,
+     "hasta": 36.514
+    },
+    {
+     "p": "punto",
+     "desde": 36.583,
+     "hasta": 36.873
+    },
+    {
+     "p": "com",
+     "desde": 36.943,
+     "hasta": 37.175
+    },
+    {
+     "p": "te",
+     "desde": 37.489,
+     "hasta": 37.605
+    },
+    {
+     "p": "pone",
+     "desde": 37.663,
+     "hasta": 37.883
+    },
+    {
+     "p": "los",
+     "desde": 37.93,
+     "hasta": 38.069
+    },
+    {
+     "p": "nombres",
+     "desde": 38.127,
+     "hasta": 38.452
+    },
+    {
+     "p": "solo.",
+     "desde": 38.487,
+     "hasta": 38.998
+    },
+    {
+     "p": "Gratis.",
+     "desde": 39.265,
+     "hasta": 39.997
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?",
+   "desde": 40.229,
+   "hasta": 44.954,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 40.229,
+     "hasta": 40.67
+    },
+    {
+     "p": "y",
+     "desde": 40.728,
+     "hasta": 40.774
+    },
+    {
+     "p": "comenta:",
+     "desde": 40.856,
+     "hasta": 41.506
+    },
+    {
+     "p": "¿qué",
+     "desde": 41.552,
+     "hasta": 41.912
+    },
+    {
+     "p": "paso",
+     "desde": 42.005,
+     "hasta": 42.319
+    },
+    {
+     "p": "te",
+     "desde": 42.377,
+     "hasta": 42.458
+    },
+    {
+     "p": "cuesta",
+     "desde": 42.504,
+     "hasta": 42.783
+    },
+    {
+     "p": "más?",
+     "desde": 42.818,
+     "hasta": 43.236
+    },
+    {
+     "p": "¿Qué",
+     "desde": 43.271,
+     "hasta": 43.538
+    },
+    {
+     "p": "tema",
+     "desde": 43.619,
+     "hasta": 43.839
+    },
+    {
+     "p": "quieres",
+     "desde": 43.897,
+     "hasta": 44.199
+    },
+    {
+     "p": "después?",
+     "desde": 44.246,
+     "hasta": 44.954
+    }
+   ]
+  }
+ ]
+}
