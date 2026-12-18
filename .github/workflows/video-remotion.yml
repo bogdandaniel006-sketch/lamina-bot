@@ -50,9 +50,8 @@ jobs:
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
       - name: Renderizar vídeo
         working-directory: remotion
-        run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709
-      - if: inputs.modo == 'vista_previa'
-        name: Guardar la vista previa en la rama 'vista-previa'
+        run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=23 --pixel-format=yuv420p --color-space=bt709
+      - name: Guardar el vídeo en la rama 'vista-previa' (enlace de descarga, también en modo tiktok)
         run: |
           mkdir -p /tmp/vp && cp "remotion/out/$VIDEO.mp4" /tmp/vp/ && cd /tmp/vp
           git init -q -b vista-previa && git add -A && git -c user.name=lamina-bot -c user.email=lamina-bot@users.noreply.github.com commit -qm "Vista previa: $VIDEO"
@@ -78,6 +77,14 @@ jobs:
             fi
             echo
             DUR=$(python3 -c "import json;d=json.load(open('remotion/public/voz/$VIDEO.tiempos.json'))['duracion']+4;d=int(d);print(f'{d//60}:{d%60:02d}')")
+            ESTADO=$(python3 -c "import json;print(json.load(open('data/history.json'))[-1].get('status') or '')")
+            if [ "$ESTADO" != "SEND_TO_USER_INBOX" ] && [ "$ESTADO" != "PUBLISH_COMPLETE" ] && [ "${{ steps.subir.outputs.modo }}" != "privado" ]; then
+              echo "⚠️ **TikTok aún no ha confirmado que el borrador haya llegado** (estado: $ESTADO). Si no lo ves en la bandeja, descárgalo y súbelo a mano:"
+            else
+              echo "Si no te aparece en TikTok, descárgalo aquí y súbelo a mano:"
+            fi
+            echo "⬇️ https://github.com/${{ github.repository }}/raw/vista-previa/$VIDEO.mp4"
+            echo
             echo "⏱️ **El vídeo dura unos $DUR** y termina con la tarjeta de danidemiguel.com. Antes de publicar, comprueba en el editor de TikTok que dura eso (que no se haya recortado) y **no le añadas sonido de TikTok** (ya lleva voz y música; un sonido puede acortarlo)."
             echo
             echo '```'
