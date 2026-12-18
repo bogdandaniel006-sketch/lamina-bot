@@ -52,6 +52,7 @@ jobs:
         working-directory: remotion
         run: npx remotion render src/index.ts "${VIDEO//_/-}" "out/$VIDEO.mp4" --codec=h264 --crf=23 --pixel-format=yuv420p --color-space=bt709
       - name: Guardar el vídeo en la rama 'vista-previa' (enlace de descarga, también en modo tiktok)
+        continue-on-error: true
         run: |
           mkdir -p /tmp/vp && cp "remotion/out/$VIDEO.mp4" /tmp/vp/ && cd /tmp/vp
           git init -q -b vista-previa && git add -A && git -c user.name=lamina-bot -c user.email=lamina-bot@users.noreply.github.com commit -qm "Vista previa: $VIDEO"
