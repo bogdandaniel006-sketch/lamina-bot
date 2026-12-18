@@ -1,0 +1,22 @@
+{
+  "titulo": "Qué recta es cada una en diédrico: las posiciones en 3 pasos",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "Horizontal, frontal, de punta, vertical o de perfil: reconoce cualquier recta en diédrico en 3 pasos 😤🔍 Practícalo con el modo diédrico de danidemiguel.com, que te pone los nombres solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Qué coño de recta es esta en diédrico? ¡Guárdalo!",
+    "Error típico: r prima paralela a la línea de tierra... ¿horizontal? ¡No, frontal!",
+    "Paso uno: ¿r dos primas paralela? Horizontal. ¿r prima paralela? Frontal.",
+    "Paso dos: ¿r dos primas es un punto? De punta. ¿r prima? Vertical.",
+    "Paso tres: ¿las dos perpendiculares a la línea? De perfil. Necesitas dos puntos.",
+    "Truco: en horizontal y frontal, la otra está en verdadera magnitud. ¡Mide ahí, joder!",
+    "El modo diédrico de danidemiguel punto com te pone los nombres solo. Gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres después?"
+  ]
+}
