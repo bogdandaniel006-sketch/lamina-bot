@@ -1089,5 +1089,20 @@
   "status": "PROCESSING_UPLOAD",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261218-1132-video",
+  "local_date": "2026-12-18",
+  "created_at": "2026-12-18T10:32:06+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "posiciones_recta_humor",
+  "title": "Qué recta es cada una en diédrico: las posiciones en 3 pasos",
+  "caption": "Horizontal, frontal, de punta, vertical o de perfil: reconoce cualquier recta en diédrico en 3 pasos 😤🔍 Practícalo con el modo diédrico de danidemiguel.com, que te pone los nombres solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7720587058091739158",
+  "status": "PROCESSING_UPLOAD",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
