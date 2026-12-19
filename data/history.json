@@ -1119,5 +1119,23 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261219-1038",
+  "local_date": "2026-12-19",
+  "created_at": "2026-12-19T09:38:58+00:00",
+  "texts": [
+   "Odiaba dibujo técnico y saqué un 10 💀📐",
+   "TIP 1: Haz un croquis a sucio para no emborronar la lámina 📝😮‍💨",
+   "TIP 2: Haz láminas de PAU en danidemiguel.com desde el PC y gratis 💻😎"
+  ],
+  "title": "Cómo pasé de odiar dibujo técnico a sacar un 10 📐💻",
+  "caption": "Dejarte los ojos borrando láminas no sirve de nada para la PAU. Practica todos los ejercicios directamente en danidemiguel.com 📐💻 #dibujotecnico #2bachillerato #PAU #selectividad #bachillerato",
+  "format": "tips",
+  "scene": "escritorio_noche",
+  "hook": "dolor",
+  "publish_id": "p_inbox_url~v2.7720946985343371286",
+  "status": "SEND_TO_USER_INBOX",
+  "metrics": null
  }
 ]
