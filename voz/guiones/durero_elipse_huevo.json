@@ -1,0 +1,21 @@
+{
+  "titulo": "Durero dibujó la elipse con forma de huevo",
+  "tipo": "dato",
+  "humor": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "Hasta Durero la lió con la elipse 🥚📐 La sacó con alzado y planta, como en diédrico, siglos antes que Monge… y le salió un huevo. ¿Qué genio quieres que pille ahora? Te leo en comentarios 👇 #humor #diedrico #dibujotecnico #historiadelarte #PAU",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Por qué cojones la elipse de Durero parece un huevo?",
+    "En mil quinientos veinticinco, el pintor Alberto Durero publicó un libro de geometría para artistas.",
+    "Cortó un cono con un plano y buscó la curva con dos vistas.",
+    "Alzado y planta, como en el diédrico, ¡más de doscientos cincuenta años antes que Monge!",
+    "Pero le salió más gorda por abajo: ¡una elipse con forma de huevo!",
+    "Seguramente pensó: si el cono se ensancha abajo, la curva también. ¡Pues no, joder!",
+    "La sección es una elipse perfecta, simétrica respecto a sus dos ejes.",
+    "Si hasta Durero la lió, tu elipse tiene perdón. ¿Qué genio quieres que pille ahora?"
+  ]
+}
