@@ -1145,5 +1145,20 @@
   "publish_id": "p_inbox_url~v2.7720946985343371286",
   "status": "SEND_TO_USER_INBOX",
   "metrics": null
+ },
+ {
+  "id": "20261220-1045-video",
+  "local_date": "2026-12-20",
+  "created_at": "2026-12-20T09:45:50+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "durero_elipse_huevo",
+  "title": "Durero dibujó la elipse con forma de huevo",
+  "caption": "Hasta Durero la lió con la elipse 🥚📐 La sacó con alzado y planta, como en diédrico, siglos antes que Monge… y le salió un huevo. ¿Qué genio quieres que pille ahora? Te leo en comentarios 👇 #humor #diedrico #dibujotecnico #historiadelarte #PAU",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7721319855516977174",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
