@@ -1,0 +1,596 @@
+{
+ "duracion": 43.886,
+ "frases": [
+  {
+   "texto": "¿Por qué cojones la elipse de Durero parece un huevo?",
+   "desde": 0.0,
+   "hasta": 4.087,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 0.0,
+     "hasta": 0.221
+    },
+    {
+     "p": "qué",
+     "desde": 0.302,
+     "hasta": 0.395
+    },
+    {
+     "p": "cojones",
+     "desde": 0.453,
+     "hasta": 0.929
+    },
+    {
+     "p": "la",
+     "desde": 0.987,
+     "hasta": 1.068
+    },
+    {
+     "p": "elipse",
+     "desde": 1.115,
+     "hasta": 1.486
+    },
+    {
+     "p": "de",
+     "desde": 1.556,
+     "hasta": 1.637
+    },
+    {
+     "p": "Durero",
+     "desde": 1.707,
+     "hasta": 2.171
+    },
+    {
+     "p": "parece",
+     "desde": 2.659,
+     "hasta": 3.193
+    },
+    {
+     "p": "un",
+     "desde": 3.274,
+     "hasta": 3.413
+    },
+    {
+     "p": "huevo?",
+     "desde": 3.46,
+     "hasta": 4.087
+    }
+   ]
+  },
+  {
+   "texto": "En mil quinientos veinticinco, el pintor Alberto Durero publicó un libro de geometría para artistas.",
+   "desde": 4.865,
+   "hasta": 10.751,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 4.865,
+     "hasta": 4.969
+    },
+    {
+     "p": "mil",
+     "desde": 5.004,
+     "hasta": 5.178
+    },
+    {
+     "p": "quinientos",
+     "desde": 5.248,
+     "hasta": 5.747
+    },
+    {
+     "p": "veinticinco,",
+     "desde": 5.793,
+     "hasta": 6.444
+    },
+    {
+     "p": "el",
+     "desde": 6.467,
+     "hasta": 6.536
+    },
+    {
+     "p": "pintor",
+     "desde": 6.618,
+     "hasta": 7.094
+    },
+    {
+     "p": "Alberto",
+     "desde": 7.152,
+     "hasta": 7.581
+    },
+    {
+     "p": "Durero",
+     "desde": 7.628,
+     "hasta": 8.022
+    },
+    {
+     "p": "publicó",
+     "desde": 8.069,
+     "hasta": 8.464
+    },
+    {
+     "p": "un",
+     "desde": 8.487,
+     "hasta": 8.545
+    },
+    {
+     "p": "libro",
+     "desde": 8.638,
+     "hasta": 8.928
+    },
+    {
+     "p": "de",
+     "desde": 8.986,
+     "hasta": 9.044
+    },
+    {
+     "p": "geometría",
+     "desde": 9.091,
+     "hasta": 9.683
+    },
+    {
+     "p": "para",
+     "desde": 9.741,
+     "hasta": 9.903
+    },
+    {
+     "p": "artistas.",
+     "desde": 9.927,
+     "hasta": 10.751
+    }
+   ]
+  },
+  {
+   "texto": "Cortó un cono con un plano y buscó la curva con dos vistas.",
+   "desde": 10.983,
+   "hasta": 15.105,
+   "palabras": [
+    {
+     "p": "Cortó",
+     "desde": 10.983,
+     "hasta": 11.366
+    },
+    {
+     "p": "un",
+     "desde": 11.424,
+     "hasta": 11.482
+    },
+    {
+     "p": "cono",
+     "desde": 11.598,
+     "hasta": 11.912
+    },
+    {
+     "p": "con",
+     "desde": 11.97,
+     "hasta": 12.086
+    },
+    {
+     "p": "un",
+     "desde": 12.167,
+     "hasta": 12.225
+    },
+    {
+     "p": "plano",
+     "desde": 12.283,
+     "hasta": 12.69
+    },
+    {
+     "p": "y",
+     "desde": 13.003,
+     "hasta": 13.096
+    },
+    {
+     "p": "buscó",
+     "desde": 13.166,
+     "hasta": 13.468
+    },
+    {
+     "p": "la",
+     "desde": 13.514,
+     "hasta": 13.572
+    },
+    {
+     "p": "curva",
+     "desde": 13.618,
+     "hasta": 13.932
+    },
+    {
+     "p": "con",
+     "desde": 13.99,
+     "hasta": 14.141
+    },
+    {
+     "p": "dos",
+     "desde": 14.211,
+     "hasta": 14.385
+    },
+    {
+     "p": "vistas.",
+     "desde": 14.454,
+     "hasta": 15.105
+    }
+   ]
+  },
+  {
+   "texto": "Alzado y planta, como en el diédrico, ¡más de doscientos cincuenta años antes que Monge!",
+   "desde": 15.523,
+   "hasta": 22.129,
+   "palabras": [
+    {
+     "p": "Alzado",
+     "desde": 15.523,
+     "hasta": 16.173
+    },
+    {
+     "p": "y",
+     "desde": 16.231,
+     "hasta": 16.266
+    },
+    {
+     "p": "planta,",
+     "desde": 16.382,
+     "hasta": 17.055
+    },
+    {
+     "p": "como",
+     "desde": 17.218,
+     "hasta": 17.473
+    },
+    {
+     "p": "en",
+     "desde": 17.508,
+     "hasta": 17.578
+    },
+    {
+     "p": "el",
+     "desde": 17.659,
+     "hasta": 17.729
+    },
+    {
+     "p": "diédrico,",
+     "desde": 17.822,
+     "hasta": 18.704
+    },
+    {
+     "p": "¡más",
+     "desde": 18.901,
+     "hasta": 19.296
+    },
+    {
+     "p": "de",
+     "desde": 19.342,
+     "hasta": 19.412
+    },
+    {
+     "p": "doscientos",
+     "desde": 19.47,
+     "hasta": 20.132
+    },
+    {
+     "p": "cincuenta",
+     "desde": 20.167,
+     "hasta": 20.666
+    },
+    {
+     "p": "años",
+     "desde": 20.701,
+     "hasta": 20.968
+    },
+    {
+     "p": "antes",
+     "desde": 21.026,
+     "hasta": 21.328
+    },
+    {
+     "p": "que",
+     "desde": 21.374,
+     "hasta": 21.444
+    },
+    {
+     "p": "Monge!",
+     "desde": 21.502,
+     "hasta": 22.129
+    }
+   ]
+  },
+  {
+   "texto": "Pero le salió más gorda por abajo: ¡una elipse con forma de huevo!",
+   "desde": 22.709,
+   "hasta": 26.959,
+   "palabras": [
+    {
+     "p": "Pero",
+     "desde": 22.709,
+     "hasta": 22.965
+    },
+    {
+     "p": "le",
+     "desde": 23.023,
+     "hasta": 23.104
+    },
+    {
+     "p": "salió",
+     "desde": 23.151,
+     "hasta": 23.418
+    },
+    {
+     "p": "más",
+     "desde": 23.487,
+     "hasta": 23.638
+    },
+    {
+     "p": "gorda",
+     "desde": 23.696,
+     "hasta": 23.963
+    },
+    {
+     "p": "por",
+     "desde": 24.01,
+     "hasta": 24.114
+    },
+    {
+     "p": "abajo:",
+     "desde": 24.161,
+     "hasta": 24.788
+    },
+    {
+     "p": "¡una",
+     "desde": 25.055,
+     "hasta": 25.368
+    },
+    {
+     "p": "elipse",
+     "desde": 25.391,
+     "hasta": 25.798
+    },
+    {
+     "p": "con",
+     "desde": 25.856,
+     "hasta": 25.972
+    },
+    {
+     "p": "forma",
+     "desde": 26.041,
+     "hasta": 26.332
+    },
+    {
+     "p": "de",
+     "desde": 26.378,
+     "hasta": 26.436
+    },
+    {
+     "p": "huevo!",
+     "desde": 26.471,
+     "hasta": 26.959
+    }
+   ]
+  },
+  {
+   "texto": "Seguramente pensó: si el cono se ensancha abajo, la curva también. ¡Pues no, joder!",
+   "desde": 27.319,
+   "hasta": 33.251,
+   "palabras": [
+    {
+     "p": "Seguramente",
+     "desde": 27.319,
+     "hasta": 27.922
+    },
+    {
+     "p": "pensó:",
+     "desde": 27.969,
+     "hasta": 28.584
+    },
+    {
+     "p": "si",
+     "desde": 28.781,
+     "hasta": 28.921
+    },
+    {
+     "p": "el",
+     "desde": 28.967,
+     "hasta": 29.037
+    },
+    {
+     "p": "cono",
+     "desde": 29.118,
+     "hasta": 29.339
+    },
+    {
+     "p": "se",
+     "desde": 29.397,
+     "hasta": 29.466
+    },
+    {
+     "p": "ensancha",
+     "desde": 29.49,
+     "hasta": 29.977
+    },
+    {
+     "p": "abajo,",
+     "desde": 30.012,
+     "hasta": 30.581
+    },
+    {
+     "p": "la",
+     "desde": 30.72,
+     "hasta": 30.825
+    },
+    {
+     "p": "curva",
+     "desde": 30.894,
+     "hasta": 31.196
+    },
+    {
+     "p": "también.",
+     "desde": 31.243,
+     "hasta": 31.846
+    },
+    {
+     "p": "¡Pues",
+     "desde": 32.009,
+     "hasta": 32.334
+    },
+    {
+     "p": "no,",
+     "desde": 32.404,
+     "hasta": 32.589
+    },
+    {
+     "p": "joder!",
+     "desde": 32.613,
+     "hasta": 33.251
+    }
+   ]
+  },
+  {
+   "texto": "La sección es una elipse perfecta, simétrica respecto a sus dos ejes.",
+   "desde": 34.157,
+   "hasta": 38.51,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 34.157,
+     "hasta": 34.284
+    },
+    {
+     "p": "sección",
+     "desde": 34.331,
+     "hasta": 34.76
+    },
+    {
+     "p": "es",
+     "desde": 34.818,
+     "hasta": 34.888
+    },
+    {
+     "p": "una",
+     "desde": 34.958,
+     "hasta": 35.085
+    },
+    {
+     "p": "elipse",
+     "desde": 35.109,
+     "hasta": 35.527
+    },
+    {
+     "p": "perfecta,",
+     "desde": 35.585,
+     "hasta": 36.165
+    },
+    {
+     "p": "simétrica",
+     "desde": 36.188,
+     "hasta": 36.839
+    },
+    {
+     "p": "respecto",
+     "desde": 36.92,
+     "hasta": 37.361
+    },
+    {
+     "p": "a",
+     "desde": 37.407,
+     "hasta": 37.431
+    },
+    {
+     "p": "sus",
+     "desde": 37.466,
+     "hasta": 37.663
+    },
+    {
+     "p": "dos",
+     "desde": 37.733,
+     "hasta": 37.942
+    },
+    {
+     "p": "ejes.",
+     "desde": 38.058,
+     "hasta": 38.51
+    }
+   ]
+  },
+  {
+   "texto": "Si hasta Durero la lió, tu elipse tiene perdón. ¿Qué genio quieres que pille ahora?",
+   "desde": 38.928,
+   "hasta": 43.886,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 38.928,
+     "hasta": 39.079
+    },
+    {
+     "p": "hasta",
+     "desde": 39.126,
+     "hasta": 39.358
+    },
+    {
+     "p": "Durero",
+     "desde": 39.404,
+     "hasta": 39.753
+    },
+    {
+     "p": "la",
+     "desde": 39.811,
+     "hasta": 39.892
+    },
+    {
+     "p": "lió,",
+     "desde": 39.938,
+     "hasta": 40.182
+    },
+    {
+     "p": "tu",
+     "desde": 40.229,
+     "hasta": 40.368
+    },
+    {
+     "p": "elipse",
+     "desde": 40.403,
+     "hasta": 40.809
+    },
+    {
+     "p": "tiene",
+     "desde": 40.879,
+     "hasta": 41.088
+    },
+    {
+     "p": "perdón.",
+     "desde": 41.123,
+     "hasta": 41.633
+    },
+    {
+     "p": "¿Qué",
+     "desde": 41.866,
+     "hasta": 42.156
+    },
+    {
+     "p": "genio",
+     "desde": 42.202,
+     "hasta": 42.562
+    },
+    {
+     "p": "quieres",
+     "desde": 42.609,
+     "hasta": 42.899
+    },
+    {
+     "p": "que",
+     "desde": 42.945,
+     "hasta": 43.027
+    },
+    {
+     "p": "pille",
+     "desde": 43.062,
+     "hasta": 43.294
+    },
+    {
+     "p": "ahora?",
+     "desde": 43.363,
+     "hasta": 43.886
+    }
+   ]
+  }
+ ]
+}
