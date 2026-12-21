@@ -1,0 +1,22 @@
+{
+  "titulo": "Cómo sacar un plano con tres puntos en diédrico",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "Tres puntos y te piden el plano en diédrico: sácalo en 3 pasos 😤☕ Comprueba las trazas con el modo diédrico de danidemiguel.com. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Cómo coño saco un plano con tres puntos en diédrico? ¡Guárdalo!",
+    "Error típico: unir los tres puntos. ¡Eso es un nacho, no las trazas!",
+    "Paso uno: une A con B y B con C, en ambas vistas.",
+    "Paso dos: donde cada recta corta la línea de tierra, perpendicular: trazas H y V.",
+    "Paso tres: une H con H y V con V. ¡Nunca mezcles, joder!",
+    "Truco: ambas trazas se juntan en la línea de tierra. ¿No? ¡Repite!",
+    "¿Pereza? El modo diédrico de danidemiguel punto com saca las trazas solo. Gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}

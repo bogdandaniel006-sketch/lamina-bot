@@ -22,5 +22,6 @@ import { verdadera_magnitud_humor } from "./verdadera_magnitud_humor";
 import { visibilidad_recta_humor } from "./visibilidad_recta_humor";
 import { posiciones_recta_humor } from "./posiciones_recta_humor";
 import { durero_elipse_huevo } from "./durero_elipse_huevo";
+import { plano_tres_puntos_humor } from "./plano_tres_puntos_humor";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos, trazas_recta_humor, vistas_europeo_3_pasos, punto_en_plano_humor, brunelleschi_perspectiva, interseccion_planos_humor, pentagono_humor, verdadera_magnitud_humor, visibilidad_recta_humor, posiciones_recta_humor, durero_elipse_huevo];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, panteon_roma, arco_gotico, pau_dt_3_pasos, diedrico_3_pasos, tiempo_examen_3_pasos, monge_secreto_diedrico, tangencias_3_pasos, limpieza_lamina_3_pasos, trazas_recta_humor, vistas_europeo_3_pasos, punto_en_plano_humor, brunelleschi_perspectiva, interseccion_planos_humor, pentagono_humor, verdadera_magnitud_humor, visibilidad_recta_humor, posiciones_recta_humor, durero_elipse_huevo, plano_tres_puntos_humor];
