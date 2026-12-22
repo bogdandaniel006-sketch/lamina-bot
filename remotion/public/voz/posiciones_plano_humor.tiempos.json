@@ -1,0 +1,561 @@
+{
+ "duracion": 48.623,
+ "frases": [
+  {
+   "texto": "¿Por qué coño el plano horizontal no tiene traza horizontal? ¡Diédrico, guárdalo!",
+   "desde": 0.0,
+   "hasta": 5.12,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 0.0,
+     "hasta": 0.186
+    },
+    {
+     "p": "qué",
+     "desde": 0.244,
+     "hasta": 0.325
+    },
+    {
+     "p": "coño",
+     "desde": 0.383,
+     "hasta": 0.615
+    },
+    {
+     "p": "el",
+     "desde": 0.639,
+     "hasta": 0.697
+    },
+    {
+     "p": "plano",
+     "desde": 0.755,
+     "hasta": 0.987
+    },
+    {
+     "p": "horizontal",
+     "desde": 1.022,
+     "hasta": 1.591
+    },
+    {
+     "p": "no",
+     "desde": 1.672,
+     "hasta": 1.753
+    },
+    {
+     "p": "tiene",
+     "desde": 1.788,
+     "hasta": 2.02
+    },
+    {
+     "p": "traza",
+     "desde": 2.067,
+     "hasta": 2.345
+    },
+    {
+     "p": "horizontal?",
+     "desde": 2.368,
+     "hasta": 3.053
+    },
+    {
+     "p": "¡Diédrico,",
+     "desde": 3.471,
+     "hasta": 4.331
+    },
+    {
+     "p": "guárdalo!",
+     "desde": 4.447,
+     "hasta": 5.12
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: buscarla. ¡Es paralelo, nunca lo corta!",
+   "desde": 5.317,
+   "hasta": 9.834,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 5.317,
+     "hasta": 5.666
+    },
+    {
+     "p": "típico:",
+     "desde": 5.735,
+     "hasta": 6.385
+    },
+    {
+     "p": "buscarla.",
+     "desde": 6.618,
+     "hasta": 7.465
+    },
+    {
+     "p": "¡Es",
+     "desde": 7.883,
+     "hasta": 8.22
+    },
+    {
+     "p": "paralelo,",
+     "desde": 8.278,
+     "hasta": 8.812
+    },
+    {
+     "p": "nunca",
+     "desde": 8.858,
+     "hasta": 9.149
+    },
+    {
+     "p": "lo",
+     "desde": 9.183,
+     "hasta": 9.253
+    },
+    {
+     "p": "corta!",
+     "desde": 9.3,
+     "hasta": 9.834
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: solo traza vertical, paralela a la línea de tierra: horizontal. Solo horizontal: frontal.",
+   "desde": 10.321,
+   "hasta": 17.392,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 10.321,
+     "hasta": 10.646
+    },
+    {
+     "p": "uno:",
+     "desde": 10.716,
+     "hasta": 11.169
+    },
+    {
+     "p": "solo",
+     "desde": 11.366,
+     "hasta": 11.598
+    },
+    {
+     "p": "traza",
+     "desde": 11.645,
+     "hasta": 11.9
+    },
+    {
+     "p": "vertical,",
+     "desde": 11.947,
+     "hasta": 12.481
+    },
+    {
+     "p": "paralela",
+     "desde": 12.504,
+     "hasta": 12.992
+    },
+    {
+     "p": "a",
+     "desde": 13.015,
+     "hasta": 13.038
+    },
+    {
+     "p": "la",
+     "desde": 13.096,
+     "hasta": 13.177
+    },
+    {
+     "p": "línea",
+     "desde": 13.224,
+     "hasta": 13.479
+    },
+    {
+     "p": "de",
+     "desde": 13.537,
+     "hasta": 13.595
+    },
+    {
+     "p": "tierra:",
+     "desde": 13.642,
+     "hasta": 14.141
+    },
+    {
+     "p": "horizontal.",
+     "desde": 14.234,
+     "hasta": 15.023
+    },
+    {
+     "p": "Solo",
+     "desde": 15.441,
+     "hasta": 15.697
+    },
+    {
+     "p": "horizontal:",
+     "desde": 15.72,
+     "hasta": 16.51
+    },
+    {
+     "p": "frontal.",
+     "desde": 16.707,
+     "hasta": 17.392
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: ¿una traza perpendicular? Proyectante, y se apellida como la oblicua.",
+   "desde": 17.88,
+   "hasta": 23.731,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 17.88,
+     "hasta": 18.193
+    },
+    {
+     "p": "dos:",
+     "desde": 18.251,
+     "hasta": 18.727
+    },
+    {
+     "p": "¿una",
+     "desde": 19.041,
+     "hasta": 19.354
+    },
+    {
+     "p": "traza",
+     "desde": 19.4,
+     "hasta": 19.656
+    },
+    {
+     "p": "perpendicular?",
+     "desde": 19.714,
+     "hasta": 20.55
+    },
+    {
+     "p": "Proyectante,",
+     "desde": 20.91,
+     "hasta": 21.862
+    },
+    {
+     "p": "y",
+     "desde": 21.978,
+     "hasta": 22.059
+    },
+    {
+     "p": "se",
+     "desde": 22.14,
+     "hasta": 22.21
+    },
+    {
+     "p": "apellida",
+     "desde": 22.256,
+     "hasta": 22.709
+    },
+    {
+     "p": "como",
+     "desde": 22.767,
+     "hasta": 22.953
+    },
+    {
+     "p": "la",
+     "desde": 23.0,
+     "hasta": 23.046
+    },
+    {
+     "p": "oblicua.",
+     "desde": 23.092,
+     "hasta": 23.731
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: dos perpendiculares, de perfil; dos paralelas, paralelo a la línea de tierra; si no, oblicuo.",
+   "desde": 23.998,
+   "hasta": 31.626,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 23.998,
+     "hasta": 24.311
+    },
+    {
+     "p": "tres:",
+     "desde": 24.358,
+     "hasta": 24.892
+    },
+    {
+     "p": "dos",
+     "desde": 25.205,
+     "hasta": 25.403
+    },
+    {
+     "p": "perpendiculares,",
+     "desde": 25.484,
+     "hasta": 26.506
+    },
+    {
+     "p": "de",
+     "desde": 26.541,
+     "hasta": 26.61
+    },
+    {
+     "p": "perfil;",
+     "desde": 26.68,
+     "hasta": 27.272
+    },
+    {
+     "p": "dos",
+     "desde": 27.539,
+     "hasta": 27.725
+    },
+    {
+     "p": "paralelas,",
+     "desde": 27.794,
+     "hasta": 28.479
+    },
+    {
+     "p": "paralelo",
+     "desde": 28.514,
+     "hasta": 29.002
+    },
+    {
+     "p": "a",
+     "desde": 29.037,
+     "hasta": 29.072
+    },
+    {
+     "p": "la",
+     "desde": 29.13,
+     "hasta": 29.199
+    },
+    {
+     "p": "línea",
+     "desde": 29.257,
+     "hasta": 29.548
+    },
+    {
+     "p": "de",
+     "desde": 29.606,
+     "hasta": 29.675
+    },
+    {
+     "p": "tierra;",
+     "desde": 29.722,
+     "hasta": 30.151
+    },
+    {
+     "p": "si",
+     "desde": 30.267,
+     "hasta": 30.395
+    },
+    {
+     "p": "no,",
+     "desde": 30.476,
+     "hasta": 30.79
+    },
+    {
+     "p": "oblicuo.",
+     "desde": 30.952,
+     "hasta": 31.626
+    }
+   ]
+  },
+  {
+   "texto": "Truco: en un proyectante, todo cae sobre su traza oblicua. ¡Medio ejercicio, joder!",
+   "desde": 32.206,
+   "hasta": 37.686,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 32.206,
+     "hasta": 32.787
+    },
+    {
+     "p": "en",
+     "desde": 32.95,
+     "hasta": 33.066
+    },
+    {
+     "p": "un",
+     "desde": 33.147,
+     "hasta": 33.193
+    },
+    {
+     "p": "proyectante,",
+     "desde": 33.24,
+     "hasta": 33.913
+    },
+    {
+     "p": "todo",
+     "desde": 33.936,
+     "hasta": 34.134
+    },
+    {
+     "p": "cae",
+     "desde": 34.18,
+     "hasta": 34.401
+    },
+    {
+     "p": "sobre",
+     "desde": 34.447,
+     "hasta": 34.703
+    },
+    {
+     "p": "su",
+     "desde": 34.749,
+     "hasta": 34.854
+    },
+    {
+     "p": "traza",
+     "desde": 34.912,
+     "hasta": 35.225
+    },
+    {
+     "p": "oblicua.",
+     "desde": 35.295,
+     "hasta": 35.898
+    },
+    {
+     "p": "¡Medio",
+     "desde": 36.061,
+     "hasta": 36.444
+    },
+    {
+     "p": "ejercicio,",
+     "desde": 36.467,
+     "hasta": 37.152
+    },
+    {
+     "p": "joder!",
+     "desde": 37.176,
+     "hasta": 37.686
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com saca las trazas solo. Gratis.",
+   "desde": 37.919,
+   "hasta": 43.793,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 37.919,
+     "hasta": 38.081
+    },
+    {
+     "p": "modo",
+     "desde": 38.174,
+     "hasta": 38.476
+    },
+    {
+     "p": "diédrico",
+     "desde": 38.557,
+     "hasta": 39.184
+    },
+    {
+     "p": "de",
+     "desde": 39.277,
+     "hasta": 39.393
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 39.463,
+     "hasta": 40.287
+    },
+    {
+     "p": "punto",
+     "desde": 40.484,
+     "hasta": 40.809
+    },
+    {
+     "p": "com",
+     "desde": 40.868,
+     "hasta": 41.1
+    },
+    {
+     "p": "saca",
+     "desde": 41.297,
+     "hasta": 41.599
+    },
+    {
+     "p": "las",
+     "desde": 41.645,
+     "hasta": 41.773
+    },
+    {
+     "p": "trazas",
+     "desde": 41.831,
+     "hasta": 42.214
+    },
+    {
+     "p": "solo.",
+     "desde": 42.249,
+     "hasta": 42.679
+    },
+    {
+     "p": "Gratis.",
+     "desde": 43.097,
+     "hasta": 43.793
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?",
+   "desde": 43.956,
+   "hasta": 48.623,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 43.956,
+     "hasta": 44.455
+    },
+    {
+     "p": "y",
+     "desde": 44.571,
+     "hasta": 44.664
+    },
+    {
+     "p": "comenta:",
+     "desde": 44.734,
+     "hasta": 45.326
+    },
+    {
+     "p": "¿qué",
+     "desde": 45.639,
+     "hasta": 46.022
+    },
+    {
+     "p": "paso",
+     "desde": 46.115,
+     "hasta": 46.405
+    },
+    {
+     "p": "te",
+     "desde": 46.452,
+     "hasta": 46.522
+    },
+    {
+     "p": "cuesta",
+     "desde": 46.568,
+     "hasta": 46.823
+    },
+    {
+     "p": "más?",
+     "desde": 46.858,
+     "hasta": 47.23
+    },
+    {
+     "p": "¿Qué",
+     "desde": 47.392,
+     "hasta": 47.659
+    },
+    {
+     "p": "tema",
+     "desde": 47.729,
+     "hasta": 47.938
+    },
+    {
+     "p": "quieres?",
+     "desde": 47.984,
+     "hasta": 48.623
+    }
+   ]
+  }
+ ]
+}
