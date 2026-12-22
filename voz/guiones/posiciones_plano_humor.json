@@ -1,0 +1,22 @@
+{
+  "titulo": "El plano horizontal no tiene traza horizontal: las posiciones del plano en diédrico",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "¿Horizontal, frontal, proyectante, de perfil? Reconoce cualquier plano en diédrico solo mirando sus trazas, en 3 pasos 😤📺 Practica con el modo diédrico de danidemiguel.com, que te saca las trazas solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Por qué coño el plano horizontal no tiene traza horizontal? ¡Diédrico, guárdalo!",
+    "Error típico: buscarla. ¡Es paralelo, nunca lo corta!",
+    "Paso uno: solo traza vertical, paralela a la línea de tierra: horizontal. Solo horizontal: frontal.",
+    "Paso dos: ¿una traza perpendicular? Proyectante, y se apellida como la oblicua.",
+    "Paso tres: dos perpendiculares, de perfil; dos paralelas, paralelo a la línea de tierra; si no, oblicuo.",
+    "Truco: en un proyectante, todo cae sobre su traza oblicua. ¡Medio ejercicio, joder!",
+    "El modo diédrico de danidemiguel punto com saca las trazas solo. Gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}
