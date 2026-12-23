@@ -1222,5 +1222,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261223-1047-video",
+  "local_date": "2026-12-23",
+  "created_at": "2026-12-23T09:47:19+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "maxima_pendiente_humor",
+  "title": "La recta de máxima pendiente en diédrico, en 3 pasos",
+  "caption": "¿Recta de máxima pendiente en diédrico? Es por donde rodaría una bola de nieve ⛷️ Sácala en 3 pasos y sin confundirla con la perpendicular al plano 😤 Practica con el modo diédrico de danidemiguel.com, que te saca las trazas solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7722433508689381398",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
