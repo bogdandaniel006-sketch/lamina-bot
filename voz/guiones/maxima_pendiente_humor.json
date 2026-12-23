@@ -1,0 +1,22 @@
+{
+  "titulo": "La recta de máxima pendiente en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "¿Recta de máxima pendiente en diédrico? Es por donde rodaría una bola de nieve ⛷️ Sácala en 3 pasos y sin confundirla con la perpendicular al plano 😤 Practica con el modo diédrico de danidemiguel.com, que te saca las trazas solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Qué coño es la máxima pendiente en diédrico? ¡Guárdalo!",
+    "Error típico: ambas proyecciones perpendiculares a las trazas. ¡Esa es perpendicular al plano!",
+    "Paso uno: r prima perpendicular a la traza horizontal; marca h prima y v prima.",
+    "Paso dos: v dos primas, sobre la traza vertical; h dos primas, en la línea de tierra.",
+    "Paso tres: únelas: r dos primas. ¡No es perpendicular a nada!",
+    "Truco: por ahí rodaría una bola; su inclinación es la del plano. ¡Joder!",
+    "El modo diédrico de danidemiguel punto com saca las trazas solo.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}
