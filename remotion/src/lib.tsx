@@ -652,8 +652,8 @@ export const PortatilDiedrico: React.FC<{
  * ESTILO V3 (desde el 24-dic-2026, pedido por Daniel): colores de la web (blanco y azul), más sobrio y «normalito»,
  * más promoción de danidemiguel.com, sin palabrotas. Letra Inter (como una web), tarjetas blancas redondeadas con
  * sombra suave, píldoras azules (como la etiqueta «danidemiguel.com» de los carruseles) y subtítulos en caja blanca.
- * Úsalo con `estilo: "v3"` en el DefVideo. Modelo: src/videos/plano_paralelo_web.tsx (plantilla «dentro de la web»).
- * Las piezas sirven para varias composiciones distintas (ver «PLANTILLAS» en GUIA.md): no repitas la de ayer.
+ * Úsalo con `estilo: "v3"` en el DefVideo. Modelo: src/videos/plano_paralelo_web.tsx (mundo con personajes PersonajeV3).
+ * La web NO va de fondo: solo sus colores (BarraLamina/CursorV3 quedan como piezas sueltas, p. ej. dentro de una pantalla).
  * ================================================================================================================== */
 export const V3 = {
   fondo: "#f4f7fb", // gris azulado muy claro
@@ -827,5 +827,173 @@ export const SubtitulosV3: React.FC<{ frases: FraseVoz[]; destacar?: string[] }>
         })}
       </div>
     </div>
+  );
+};
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * ESTILO V3 · PERSONAJES (24-dic-2026, Daniel: «contado por personajes como antes, sin poner la página de fondo, solo
+ * sus colores, y los personajes hechos de otra manera»). Dibujo plano y moderno: sin contorno negro, formas redondeadas,
+ * ropa en azules y blancos, cara sencilla (ojos de punto, cejas, mejillas). Origen en los pies; mide ~560 a escala 1.
+ * ------------------------------------------------------------------------------------------------------------------ */
+export type TipoV3 = "lucia" | "marco" | "profe" | "nora";
+const ESTILOS_V3: Record<TipoV3, { piel: string; pelo: string; camisa: string; detalle: string; pantalon: string; zapato: string }> = {
+  lucia: { piel: "#f2c7a5", pelo: "#3b2a24", camisa: "#1f96f3", detalle: "#ffffff", pantalon: "#1d3557", zapato: "#ffffff" },
+  marco: { piel: "#c98f65", pelo: "#1c1c24", camisa: "#ffffff", detalle: "#1f96f3", pantalon: "#5c6b80", zapato: "#1d3557" },
+  profe: { piel: "#e8b894", pelo: "#b8bfc9", camisa: "#1d3557", detalle: "#74c0fc", pantalon: "#2b3a52", zapato: "#14213d" },
+  nora: { piel: "#8d5a3b", pelo: "#14110f", camisa: "#74c0fc", detalle: "#1167b1", pantalon: "#ffffff", zapato: "#1f96f3" },
+};
+
+export const PersonajeV3: React.FC<{
+  x: number; y: number; tipo?: TipoV3; mira?: 1 | -1; andando?: boolean;
+  brazo?: "abajo" | "señalar" | "arriba" | "pensar" | "saludar"; boca?: "cerrada" | "hablando" | "sonrisa" | "o";
+  cejas?: "normal" | "duda" | "sorpresa" | "pena"; escala?: number; lleva?: "nada" | "lapiz" | "movil" | "carpeta";
+}> = ({ x, y, tipo = "lucia", mira = 1, andando = false, brazo = "abajo", boca = "sonrisa", cejas = "normal", escala = 1, lleva = "nada" }) => {
+  const t = useT();
+  const c = ESTILOS_V3[tipo];
+  const fase = andando ? t * 9 : 0;
+  const pierna = andando ? Math.sin(fase) * 22 : 0;
+  const bote = andando ? Math.abs(Math.sin(fase)) * -10 : Math.sin(t * 2.2) * 2.5;
+  const parpadeo = (t * 1.0) % 3.4 < 0.12;
+  const habla = boca === "hablando" ? Math.abs(Math.sin(t * 14)) : 0;
+  // brazos: ángulos desde la vertical hacia abajo, positivos hacia delante (+x). [brazo, antebrazo]
+  const ANG: Record<string, [number, number]> = { abajo: [12, 6], señalar: [84, 90], arriba: [164, 176], pensar: [20, 200], saludar: [130, 168 + Math.sin(t * 10) * 18] };
+  const brazoP = (hx: number, a1: number, a2: number) => {
+    const r1 = (a1 * Math.PI) / 180, r2 = (a2 * Math.PI) / 180;
+    const ax = hx + 95 * Math.sin(r1), ay = -330 + 95 * Math.cos(r1);
+    return { ax, ay, bx: ax + 90 * Math.sin(r2), by: ay + 90 * Math.cos(r2) };
+  };
+  const [d1, d2] = ANG[brazo];
+  const angDel = d1;
+  const atr = andando ? -pierna * 0.9 - 6 : -8;
+  const del = brazoP(56, d1, d2);
+  const tra = brazoP(-56, atr, atr - 4);
+  const brazoSVG = (b: { ax: number; ay: number; bx: number; by: number }, hx: number, manga: string) => (
+    <g>
+      <path d={`M${hx},-330 L${b.ax},${b.ay} L${b.bx},${b.by}`} fill="none" stroke={manga} strokeWidth={40} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={`M${b.ax},${b.ay} L${b.bx},${b.by}`} fill="none" stroke={c.piel} strokeWidth={30} strokeLinecap="round" />
+      <circle cx={b.bx} cy={b.by} r={20} fill={c.piel} />
+    </g>
+  );
+  const manga = c.camisa;
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * mira},${escala})`}>
+      <ellipse cx={0} cy={6} rx={120} ry={18} fill="rgba(20,33,61,0.12)" />
+      <g transform={`translate(0,${bote})`}>
+        {/* brazo trasero */}
+        {brazoSVG(tra, -56, manga)}
+        {/* piernas */}
+        {[-1, 1].map((s) => (
+          <g key={s} transform={`translate(${s * 30},-190) rotate(${s * pierna})`}>
+            <rect x={-24} y={0} width={48} height={185} rx={22} fill={c.pantalon} />
+            <path d="M-26,172 h70 a18,18 0 0 1 0,24 h-70 Z" fill={c.zapato} stroke="rgba(20,33,61,0.25)" strokeWidth={3} />
+          </g>
+        ))}
+        {/* torso */}
+        <path d="M-78,-345 Q-82,-370 -40,-376 L40,-376 Q82,-370 78,-345 L86,-180 Q86,-160 66,-160 L-66,-160 Q-86,-160 -86,-180 Z" fill={c.camisa} />
+        {tipo === "lucia" && <g><path d="M-40,-376 Q0,-330 40,-376 M-12,-352 v42 M12,-352 v42" stroke={c.detalle} strokeWidth={7} fill="none" strokeLinecap="round" /><rect x={-52} y={-250} width={104} height={50} rx={18} fill="#1a86dc" /></g>}
+        {tipo === "marco" && <g><path d="M-30,-376 L0,-340 L30,-376" fill="none" stroke={c.detalle} strokeWidth={9} /><rect x={-55} y={-290} width={110} height={26} rx={13} fill={c.detalle} /></g>}
+        {tipo === "profe" && <g><path d="M-26,-376 L0,-300 L26,-376 Z" fill="#ffffff" /><path d="M0,-350 L-10,-300 L0,-280 L10,-300 Z" fill={c.detalle} /></g>}
+        {tipo === "nora" && <path d="M-80,-250 H84" stroke={c.detalle} strokeWidth={22} />}
+        {/* cabeza */}
+        <g transform="translate(0,-440)">
+          <rect x={-18} y={40} width={36} height={40} fill={c.piel} />
+          {tipo === "lucia" && <path d="M40,-40 Q110,-10 90,70 Q80,20 50,0 Z" fill={c.pelo} />}
+          {tipo === "nora" && <circle cx={0} cy={-50} r={74} fill={c.pelo} />}
+          <circle cx={0} cy={0} r={70} fill={c.piel} />
+          {tipo === "lucia" && <path d="M-72,6 Q-80,-78 0,-78 Q76,-78 72,0 Q40,-40 -10,-36 Q-50,-30 -72,6 Z" fill={c.pelo} />}
+          {tipo === "marco" && <path d="M-72,-4 Q-86,-60 -40,-74 Q-20,-96 10,-82 Q50,-96 66,-60 Q86,-40 72,-6 Q60,-40 30,-44 Q-20,-30 -72,-4 Z" fill={c.pelo} />}
+          {tipo === "profe" && <g><path d="M-72,-6 Q-70,-50 -40,-62 L-58,-4 Z M72,-6 Q70,-50 40,-62 L58,-4 Z" fill={c.pelo} /><circle cx={-26} cy={-6} r={20} fill="none" stroke={V3.tinta} strokeWidth={5} /><circle cx={30} cy={-6} r={20} fill="none" stroke={V3.tinta} strokeWidth={5} /><path d="M-6,-6 h16" stroke={V3.tinta} strokeWidth={5} /></g>}
+          {tipo === "nora" && <path d="M-70,-10 Q-60,-70 0,-72 Q60,-70 70,-10 Q30,-46 -70,-10 Z" fill={c.pelo} />}
+          {/* cara (mira hacia +x) */}
+          {parpadeo
+            ? <path d="M-34,-4 h16 M24,-4 h16" stroke={V3.tinta} strokeWidth={5} strokeLinecap="round" />
+            : <g fill={V3.tinta}><ellipse cx={-26} cy={-4} rx={7} ry={cejas === "sorpresa" ? 11 : 9} /><ellipse cx={32} cy={-4} rx={7} ry={cejas === "sorpresa" ? 11 : 9} /></g>}
+          {cejas !== "normal" && (
+            <path d={{ duda: "M-38,-26 l22,-6 M20,-34 l24,4", sorpresa: "M-38,-30 q12,-10 24,0 M20,-30 q12,-10 24,0", pena: "M-38,-30 l22,8 M20,-22 l24,-8" }[cejas]}
+              stroke={V3.tinta} strokeWidth={5} fill="none" strokeLinecap="round" />
+          )}
+          <circle cx={-40} cy={22} r={11} fill="#ff8fa3" opacity={0.35} />
+          <circle cx={48} cy={22} r={11} fill="#ff8fa3" opacity={0.35} />
+          {boca === "sonrisa" && <path d="M-8,26 Q6,42 22,26" stroke={V3.tinta} strokeWidth={5} fill="none" strokeLinecap="round" />}
+          {boca === "cerrada" && <path d="M-4,32 h20" stroke={V3.tinta} strokeWidth={5} strokeLinecap="round" />}
+          {boca === "hablando" && <ellipse cx={8} cy={32} rx={12} ry={4 + habla * 10} fill={V3.tinta} />}
+          {boca === "o" && <ellipse cx={8} cy={34} rx={10} ry={13} fill={V3.tinta} />}
+        </g>
+        {/* brazo delantero y lo que lleva */}
+        {brazoSVG(del, 56, manga)}
+        {lleva === "lapiz" && <g transform={`translate(${del.bx},${del.by}) rotate(${-angDel - 30})`}><rect x={-8} y={-70} width={16} height={90} rx={4} fill="#ffd43b" /><path d="M-8,-70 L0,-92 L8,-70 Z" fill="#f2c48d" /></g>}
+        {lleva === "movil" && <rect x={del.bx - 26} y={del.by - 70} width={52} height={92} rx={10} fill={V3.tinta} />}
+        {lleva === "carpeta" && <rect x={del.bx - 20} y={del.by - 80} width={90} height={120} rx={8} fill={V3.azulMedio} transform={`rotate(-8 ${del.bx} ${del.by})`} />}
+      </g>
+    </g>
+  );
+};
+
+/** Bocadillo v3: rectángulo blanco redondeado con borde azul y cola hacia quien habla. `cola` en coordenadas del mundo. */
+export const BocadilloV3: React.FC<{
+  x: number; y: number; texto: string; desde: number; hasta?: number; cola: [number, number]; tam?: number; tono?: "blanco" | "azul" | "rojo";
+}> = ({ x, y, texto, desde, hasta, cola, tam = 42, tono = "blanco" }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  const p = usePop(desde, 12);
+  if (k <= 0) return null;
+  const lineas = texto.split("\n");
+  const w = Math.max(...lineas.map((l) => l.length)) * tam * 0.56 + 70;
+  const h = lineas.length * tam * 1.25 + 44;
+  const fondo = tono === "azul" ? V3.azul : V3.blanco;
+  const borde = tono === "rojo" ? V3.rojo : V3.azul;
+  const color = tono === "azul" ? V3.blanco : V3.tinta;
+  const cx = cola[0] - x, cy = cola[1] - y;
+  const bx = Math.max(-w / 2 + 40, Math.min(w / 2 - 40, cx * 0.4));
+  return (
+    <g opacity={k} transform={`translate(${x},${y}) scale(${0.7 + 0.3 * p})`}>
+      <rect x={-w / 2} y={-h / 2 + 8} width={w} height={h} rx={30} fill="rgba(20,33,61,0.10)" />
+      <path d={`M${bx - 26},${h / 2 - 4} L${cx},${cy} L${bx + 26},${h / 2 - 4} Z`} fill={fondo} stroke={borde} strokeWidth={5} strokeLinejoin="round" />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={30} fill={fondo} stroke={borde} strokeWidth={5} />
+      <rect x={bx - 22} y={h / 2 - 12} width={44} height={14} fill={fondo} />
+      {lineas.map((l, i) => (
+        <text key={i} x={0} y={-h / 2 + 22 + tam * 0.95 + i * tam * 1.25} textAnchor="middle" fontFamily={FUENTE_V3} fontWeight={800} fontSize={tam} fill={color}>{l}</text>
+      ))}
+    </g>
+  );
+};
+
+/** Portátil v3 con el MODO DIÉDRICO de danidemiguel.com (esquema, no captura). Base en (x, y); 860 x 560 a escala 1.
+ * Hijos: dibujo de la pantalla con la LT en y = 0, x de -300 a 300, y de -150 a 150. `foco` resalta una función. */
+export const PortatilV3: React.FC<{
+  x: number; y: number; escala?: number; desde: number; hasta?: number; foco?: "lt" | "nombres" | "trazas" | "visibilidad"; children?: React.ReactNode;
+}> = ({ x, y, escala = 1, desde, hasta, foco, children }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  if (k <= 0) return null;
+  const e = t - desde;
+  const lt = interpolate(e, [0.3, 0.8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const chips: [string, string][] = [["lt", "LT"], ["nombres", "Nombres"], ["trazas", "Trazas"], ["visibilidad", "Visibilidad"]];
+  return (
+    <g transform={`translate(${x},${y + (1 - k) * 40}) scale(${escala})`} opacity={k}>
+      <rect x={-380} y={-500} width={760} height={500} rx={26} fill="rgba(20,33,61,0.12)" transform="translate(0,14)" />
+      <rect x={-380} y={-500} width={760} height={500} rx={26} fill="#dfe7f1" />
+      <rect x={-352} y={-474} width={704} height={448} rx={10} fill="white" />
+      <rect x={-352} y={-474} width={704} height={60} rx={10} fill={V3.blanco} stroke={V3.linea} strokeWidth={3} />
+      <text x={-326} y={-434} fontFamily={FUENTE_V3} fontWeight={800} fontSize={28} fill={V3.tinta}>Lámina</text>
+      <rect x={-200} y={-462} width={190} height={36} rx={10} fill={V3.azulClaro} />
+      <text x={-105} y={-436} textAnchor="middle" fontFamily={FUENTE_V3} fontWeight={700} fontSize={24} fill={V3.azul}>Modo diédrico</text>
+      <g transform="translate(0,-230)">
+        <line x1={-300} y1={0} x2={-300 + 600 * lt} y2={0} stroke={V3.tinta} strokeWidth={5} />
+        {children}
+      </g>
+      {chips.map(([id, s], i) => {
+        const on = !foco || foco === id;
+        const w = s.length * 15 + 40;
+        return (
+          <g key={id} transform={`translate(${-250 + i * 160},-62) scale(${foco === id ? 1.1 + 0.04 * Math.sin(t * 6) : 1})`}>
+            <rect x={-w / 2} y={-20} width={w} height={40} rx={20} fill={on ? V3.azul : V3.azulClaro} />
+            <text y={9} textAnchor="middle" fontFamily={FUENTE_V3} fontWeight={700} fontSize={22} fill={on ? "white" : V3.azul}>{s}</text>
+          </g>
+        );
+      })}
+      <path d="M-440,0 L440,0 L470,34 L-470,34 Z" fill="#c9d3e0" />
+      <rect x={-70} y={0} width={140} height={14} rx={7} fill="#aebbcc" />
+    </g>
   );
 };
