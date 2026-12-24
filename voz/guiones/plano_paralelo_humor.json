@@ -1,0 +1,22 @@
+{
+  "titulo": "Plano paralelo por un punto en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "humor": true,
+  "web": true,
+  "estilo_visual": "v2",
+  "estabilidad": 0.3,
+  "estilo": 0.6,
+  "descripcion_tiktok": "¿Plano paralelo a otro que pase por un punto en diédrico? 🚗 3 pasos con una horizontal y sin trazar nada por P'' a lo loco 😤 Practica con el modo diédrico de danidemiguel.com, que te pone la línea de tierra y los nombres solo. Guárdalo y dime qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #humor #diedrico #dibujotecnico #PAU #selectividad",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Cómo cojones paso un plano paralelo por un punto en diédrico? ¡Guárdalo!",
+    "Error típico: trazar por P dos primas. ¡No toca la traza!",
+    "Paso uno: horizontal r por P; r prima, paralela a la traza horizontal.",
+    "Paso dos: r prima corta la línea de tierra; sube a r dos primas: traza vertical paralela.",
+    "Paso tres: donde corta la línea de tierra, traza horizontal paralela. ¡Clavado!",
+    "Truco: ¿trazas paralelas a la línea de tierra? Falla. ¡Joder! Usa el perfil.",
+    "El modo diédrico de danidemiguel punto com pone los nombres solo.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}
