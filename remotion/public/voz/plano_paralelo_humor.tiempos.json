@@ -1,0 +1,561 @@
+{
+ "duracion": 43.886,
+ "frases": [
+  {
+   "texto": "¿Cómo cojones paso un plano paralelo por un punto en diédrico? ¡Guárdalo!",
+   "desde": 0.0,
+   "hasta": 4.18,
+   "palabras": [
+    {
+     "p": "¿Cómo",
+     "desde": 0.0,
+     "hasta": 0.267
+    },
+    {
+     "p": "cojones",
+     "desde": 0.302,
+     "hasta": 0.697
+    },
+    {
+     "p": "paso",
+     "desde": 0.755,
+     "hasta": 0.952
+    },
+    {
+     "p": "un",
+     "desde": 0.987,
+     "hasta": 1.045
+    },
+    {
+     "p": "plano",
+     "desde": 1.115,
+     "hasta": 1.37
+    },
+    {
+     "p": "paralelo",
+     "desde": 1.416,
+     "hasta": 1.834
+    },
+    {
+     "p": "por",
+     "desde": 1.881,
+     "hasta": 1.974
+    },
+    {
+     "p": "un",
+     "desde": 2.032,
+     "hasta": 2.09
+    },
+    {
+     "p": "punto",
+     "desde": 2.148,
+     "hasta": 2.426
+    },
+    {
+     "p": "en",
+     "desde": 2.461,
+     "hasta": 2.508
+    },
+    {
+     "p": "diédrico?",
+     "desde": 2.566,
+     "hasta": 3.262
+    },
+    {
+     "p": "¡Guárdalo!",
+     "desde": 3.379,
+     "hasta": 4.18
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: trazar por P dos primas. ¡No toca la traza!",
+   "desde": 4.342,
+   "hasta": 8.661,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.342,
+     "hasta": 4.737
+    },
+    {
+     "p": "típico:",
+     "desde": 4.818,
+     "hasta": 5.399
+    },
+    {
+     "p": "trazar",
+     "desde": 5.48,
+     "hasta": 5.921
+    },
+    {
+     "p": "por",
+     "desde": 6.037,
+     "hasta": 6.2
+    },
+    {
+     "p": "P",
+     "desde": 6.316,
+     "hasta": 6.385
+    },
+    {
+     "p": "dos",
+     "desde": 6.548,
+     "hasta": 6.711
+    },
+    {
+     "p": "primas.",
+     "desde": 6.78,
+     "hasta": 7.314
+    },
+    {
+     "p": "¡No",
+     "desde": 7.407,
+     "hasta": 7.663
+    },
+    {
+     "p": "toca",
+     "desde": 7.721,
+     "hasta": 7.941
+    },
+    {
+     "p": "la",
+     "desde": 7.976,
+     "hasta": 8.046
+    },
+    {
+     "p": "traza!",
+     "desde": 8.092,
+     "hasta": 8.661
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: horizontal r por P; r prima, paralela a la traza horizontal.",
+   "desde": 9.021,
+   "hasta": 14.28,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 9.021,
+     "hasta": 9.346
+    },
+    {
+     "p": "uno:",
+     "desde": 9.404,
+     "hasta": 9.729
+    },
+    {
+     "p": "horizontal",
+     "desde": 9.764,
+     "hasta": 10.437
+    },
+    {
+     "p": "r",
+     "desde": 10.6,
+     "hasta": 10.681
+    },
+    {
+     "p": "por",
+     "desde": 10.797,
+     "hasta": 10.937
+    },
+    {
+     "p": "P;",
+     "desde": 11.029,
+     "hasta": 11.355
+    },
+    {
+     "p": "r",
+     "desde": 11.668,
+     "hasta": 11.738
+    },
+    {
+     "p": "prima,",
+     "desde": 11.854,
+     "hasta": 12.341
+    },
+    {
+     "p": "paralela",
+     "desde": 12.504,
+     "hasta": 13.003
+    },
+    {
+     "p": "a",
+     "desde": 13.026,
+     "hasta": 13.05
+    },
+    {
+     "p": "la",
+     "desde": 13.096,
+     "hasta": 13.189
+    },
+    {
+     "p": "traza",
+     "desde": 13.247,
+     "hasta": 13.549
+    },
+    {
+     "p": "horizontal.",
+     "desde": 13.572,
+     "hasta": 14.28
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: r prima corta la línea de tierra; sube a r dos primas: traza vertical paralela.",
+   "desde": 14.478,
+   "hasta": 21.792,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 14.478,
+     "hasta": 14.768
+    },
+    {
+     "p": "dos:",
+     "desde": 14.814,
+     "hasta": 15.209
+    },
+    {
+     "p": "r",
+     "desde": 15.476,
+     "hasta": 15.546
+    },
+    {
+     "p": "prima",
+     "desde": 15.662,
+     "hasta": 16.068
+    },
+    {
+     "p": "corta",
+     "desde": 16.184,
+     "hasta": 16.579
+    },
+    {
+     "p": "la",
+     "desde": 16.625,
+     "hasta": 16.707
+    },
+    {
+     "p": "línea",
+     "desde": 16.753,
+     "hasta": 17.032
+    },
+    {
+     "p": "de",
+     "desde": 17.078,
+     "hasta": 17.148
+    },
+    {
+     "p": "tierra;",
+     "desde": 17.206,
+     "hasta": 17.728
+    },
+    {
+     "p": "sube",
+     "desde": 17.926,
+     "hasta": 18.286
+    },
+    {
+     "p": "a",
+     "desde": 18.344,
+     "hasta": 18.425
+    },
+    {
+     "p": "r",
+     "desde": 18.622,
+     "hasta": 18.715
+    },
+    {
+     "p": "dos",
+     "desde": 18.947,
+     "hasta": 19.156
+    },
+    {
+     "p": "primas:",
+     "desde": 19.238,
+     "hasta": 19.83
+    },
+    {
+     "p": "traza",
+     "desde": 19.992,
+     "hasta": 20.434
+    },
+    {
+     "p": "vertical",
+     "desde": 20.48,
+     "hasta": 20.968
+    },
+    {
+     "p": "paralela.",
+     "desde": 21.06,
+     "hasta": 21.792
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: donde corta la línea de tierra, traza horizontal paralela. ¡Clavado!",
+   "desde": 22.024,
+   "hasta": 27.574,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 22.024,
+     "hasta": 22.338
+    },
+    {
+     "p": "tres:",
+     "desde": 22.384,
+     "hasta": 22.837
+    },
+    {
+     "p": "donde",
+     "desde": 23.069,
+     "hasta": 23.359
+    },
+    {
+     "p": "corta",
+     "desde": 23.406,
+     "hasta": 23.673
+    },
+    {
+     "p": "la",
+     "desde": 23.719,
+     "hasta": 23.789
+    },
+    {
+     "p": "línea",
+     "desde": 23.835,
+     "hasta": 24.067
+    },
+    {
+     "p": "de",
+     "desde": 24.114,
+     "hasta": 24.184
+    },
+    {
+     "p": "tierra,",
+     "desde": 24.218,
+     "hasta": 24.613
+    },
+    {
+     "p": "traza",
+     "desde": 24.729,
+     "hasta": 25.17
+    },
+    {
+     "p": "horizontal",
+     "desde": 25.205,
+     "hasta": 25.809
+    },
+    {
+     "p": "paralela.",
+     "desde": 25.902,
+     "hasta": 26.61
+    },
+    {
+     "p": "¡Clavado!",
+     "desde": 26.877,
+     "hasta": 27.574
+    }
+   ]
+  },
+  {
+   "texto": "Truco: ¿trazas paralelas a la línea de tierra? Falla. ¡Joder! Usa el perfil.",
+   "desde": 27.887,
+   "hasta": 34.25,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 27.887,
+     "hasta": 28.502
+    },
+    {
+     "p": "¿trazas",
+     "desde": 28.595,
+     "hasta": 29.13
+    },
+    {
+     "p": "paralelas",
+     "desde": 29.188,
+     "hasta": 29.722
+    },
+    {
+     "p": "a",
+     "desde": 29.792,
+     "hasta": 29.815
+    },
+    {
+     "p": "la",
+     "desde": 29.861,
+     "hasta": 29.931
+    },
+    {
+     "p": "línea",
+     "desde": 29.977,
+     "hasta": 30.221
+    },
+    {
+     "p": "de",
+     "desde": 30.268,
+     "hasta": 30.326
+    },
+    {
+     "p": "tierra?",
+     "desde": 30.372,
+     "hasta": 30.918
+    },
+    {
+     "p": "Falla.",
+     "desde": 31.58,
+     "hasta": 32.16
+    },
+    {
+     "p": "¡Joder!",
+     "desde": 32.52,
+     "hasta": 33.147
+    },
+    {
+     "p": "Usa",
+     "desde": 33.344,
+     "hasta": 33.576
+    },
+    {
+     "p": "el",
+     "desde": 33.611,
+     "hasta": 33.669
+    },
+    {
+     "p": "perfil.",
+     "desde": 33.739,
+     "hasta": 34.25
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com pone los nombres solo.",
+   "desde": 34.83,
+   "hasta": 39.149,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 34.83,
+     "hasta": 34.993
+    },
+    {
+     "p": "modo",
+     "desde": 35.074,
+     "hasta": 35.318
+    },
+    {
+     "p": "diédrico",
+     "desde": 35.388,
+     "hasta": 35.91
+    },
+    {
+     "p": "de",
+     "desde": 35.968,
+     "hasta": 36.038
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 36.131,
+     "hasta": 36.816
+    },
+    {
+     "p": "punto",
+     "desde": 36.885,
+     "hasta": 37.141
+    },
+    {
+     "p": "com",
+     "desde": 37.199,
+     "hasta": 37.385
+    },
+    {
+     "p": "pone",
+     "desde": 37.617,
+     "hasta": 37.942
+    },
+    {
+     "p": "los",
+     "desde": 37.988,
+     "hasta": 38.151
+    },
+    {
+     "p": "nombres",
+     "desde": 38.232,
+     "hasta": 38.592
+    },
+    {
+     "p": "solo.",
+     "desde": 38.638,
+     "hasta": 39.149
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?",
+   "desde": 39.381,
+   "hasta": 43.886,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 39.381,
+     "hasta": 39.846
+    },
+    {
+     "p": "y",
+     "desde": 39.904,
+     "hasta": 39.927
+    },
+    {
+     "p": "comenta:",
+     "desde": 39.985,
+     "hasta": 40.612
+    },
+    {
+     "p": "¿qué",
+     "desde": 40.751,
+     "hasta": 40.984
+    },
+    {
+     "p": "paso",
+     "desde": 41.042,
+     "hasta": 41.297
+    },
+    {
+     "p": "te",
+     "desde": 41.355,
+     "hasta": 41.425
+    },
+    {
+     "p": "cuesta",
+     "desde": 41.471,
+     "hasta": 41.761
+    },
+    {
+     "p": "más?",
+     "desde": 41.808,
+     "hasta": 42.261
+    },
+    {
+     "p": "¿Qué",
+     "desde": 42.621,
+     "hasta": 42.876
+    },
+    {
+     "p": "tema",
+     "desde": 42.922,
+     "hasta": 43.143
+    },
+    {
+     "p": "quieres?",
+     "desde": 43.201,
+     "hasta": 43.886
+    }
+   ]
+  }
+ ]
+}
