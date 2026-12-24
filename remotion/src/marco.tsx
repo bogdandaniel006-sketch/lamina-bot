@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, Easing, useCurrentFrame } from "remotion";
-import { FPS, Reloj, Subtitulos, SubtitulosV2, FraseVoz, fuentes, mapa, s2f, useT, V2 } from "./lib";
+import { FPS, Reloj, Subtitulos, SubtitulosV2, SubtitulosV3, FraseVoz, fuentes, mapa, s2f, useT, V2, V3 } from "./lib";
 
 /**
  * Definición de un vídeo. Todo se anima en "tiempo de diseño": D[i] es el segundo (de diseño) en que empieza la
@@ -17,7 +17,7 @@ export type DefVideo = {
   defs?: React.ReactNode; // <defs> SVG (degradados…)
   sonidos: [number, string, number?][]; // [segundo de diseño, efecto (pop, whoosh, ding, golpe, tic, paso), volumen]
   pasos?: [number, number][]; // tramos de diseño con pasos
-  estilo?: "v2"; // estética nueva (14-dic-2026): subtítulos, cierre y viñeta del estilo v2. Sin él, todo como antes.
+  estilo?: "v2" | "v3"; // v2 (14-dic-2026): neón y cómic · v3 (24-dic-2026): blanco y azul de la web. Sin él, todo como antes.
 };
 
 export type Voz = { duracion: number; frases: FraseVoz[] };
@@ -86,6 +86,39 @@ const CierreV2: React.FC<{ d: number }> = ({ d }) => {
   );
 };
 
+/** Cierre del estilo v3 (24-dic-2026): fondo blanco, la web en grande con su píldora azul y una maqueta de la mesa. */
+const CierreV3: React.FC<{ d: number }> = ({ d }) => {
+  const t = useT();
+  if (t < d) return null;
+  const e = t - d;
+  const p = interpolate(e, [0, 0.4], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const p2 = interpolate(e, [0.3, 0.8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(1.6)) });
+  const p3 = interpolate(e, [0.6, 1.1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const f = "Inter, 'DejaVu Sans', sans-serif";
+  return (
+    <AbsoluteFill style={{ background: V3.blanco, opacity: p, justifyContent: "center", alignItems: "center", flexDirection: "column", overflow: "hidden",
+      backgroundImage: `radial-gradient(${V3.linea} 3px, transparent 3px)`, backgroundSize: "44px 44px" }}>
+      <div style={{ fontFamily: f, fontWeight: 800, fontSize: 70, color: V3.tinta, textAlign: "center", padding: "0 90px", lineHeight: 1.15, transform: `translateY(${(1 - p) * 30}px)` }}>
+        Practica Dibujo Técnico <span style={{ color: V3.azul }}>gratis</span>
+      </div>
+      <div style={{ marginTop: 50, transform: `scale(${p2})`, background: V3.azul, borderRadius: 999, padding: "26px 64px", fontFamily: f, fontWeight: 800, fontSize: 84,
+        color: "white", boxShadow: "0 18px 40px rgba(31,150,243,0.35)" }}>danidemiguel.com</div>
+      <div style={{ marginTop: 60, opacity: p3, transform: `translateY(${(1 - p3) * 30}px)`, width: 760, background: "white", borderRadius: 28, border: `3px solid ${V3.linea}`,
+        boxShadow: "0 14px 40px rgba(20,33,61,0.14)", overflow: "hidden" }}>
+        <div style={{ height: 70, borderBottom: `3px solid ${V3.linea}`, display: "flex", alignItems: "center", padding: "0 28px", fontFamily: f, fontWeight: 800, fontSize: 32, color: V3.tinta }}>
+          Lámina <span style={{ marginLeft: 20, background: V3.azulClaro, color: V3.azul, borderRadius: 12, padding: "4px 16px", fontSize: 26 }}>Modo diédrico</span>
+        </div>
+        <svg width={760} height={250} viewBox="0 0 760 250">
+          <line x1={60} y1={125} x2={700} y2={125} stroke={V3.tinta} strokeWidth={5} />
+          <line x1={200} y1={125} x2={200 + 260 * p3} y2={125 - 100 * p3} stroke={V3.azul} strokeWidth={6} strokeLinecap="round" />
+          <line x1={200} y1={125} x2={200 + 260 * p3} y2={125 + 90 * p3} stroke={V3.azulMedio} strokeWidth={6} strokeLinecap="round" />
+        </svg>
+      </div>
+      <div style={{ marginTop: 40, fontFamily: f, fontWeight: 500, fontSize: 40, color: V3.gris, opacity: p3 }}>Mesa de dibujo técnico online y gratis</div>
+    </AbsoluteFill>
+  );
+};
+
 export const MarcoVideo: React.FC<{ def: DefVideo; voz: Voz }> = ({ def, voz }) => {
   const frame = useCurrentFrame();
   const { aDiseno, aReal } = tiemposVideo(def, voz);
@@ -104,7 +137,12 @@ export const MarcoVideo: React.FC<{ def: DefVideo; voz: Voz }> = ({ def, voz }) 
           <defs>{def.defs}</defs>
           <g style={{ transform: tr }}><Mundo /></g>
         </svg>
-        {def.estilo === "v2" ? (
+        {def.estilo === "v3" ? (
+          <>
+            <SubtitulosV3 frases={voz.frases} destacar={def.destacar} />
+            <CierreV3 d={fin} />
+          </>
+        ) : def.estilo === "v2" ? (
           <>
             <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 55%, rgba(8,6,20,0.55) 100%)" }} />
             <SubtitulosV2 frases={voz.frases} destacar={def.destacar} />

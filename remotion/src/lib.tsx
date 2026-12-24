@@ -43,6 +43,9 @@ export const fuentes = `
 @font-face { font-family: Comic; src: url(${staticFile("fuentes/Comic.woff2")}) format("woff2"); }
 @font-face { font-family: Bloque; src: url(${staticFile("fuentes/Bloque.woff2")}) format("woff2"); }
 @font-face { font-family: Texto; src: url(${staticFile("fuentes/Texto.ttf")}); }
+@font-face { font-family: Inter; font-weight: 500; src: url(${staticFile("fuentes/Inter500.woff2")}) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(${staticFile("fuentes/Inter700.woff2")}) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 800; src: url(${staticFile("fuentes/Inter800.woff2")}) format("woff2"); }
 `;
 
 const TINTA = "#2b2233";
@@ -642,5 +645,187 @@ export const PortatilDiedrico: React.FC<{
         <text y={11} textAnchor="middle" fontFamily="Bloque" fontSize={36} fill={V2.tinta}>danidemiguel.com</text>
       </g>
     </g>
+  );
+};
+
+/* ==================================================================================================================
+ * ESTILO V3 (desde el 24-dic-2026, pedido por Daniel): colores de la web (blanco y azul), más sobrio y «normalito»,
+ * más promoción de danidemiguel.com, sin palabrotas. Letra Inter (como una web), tarjetas blancas redondeadas con
+ * sombra suave, píldoras azules (como la etiqueta «danidemiguel.com» de los carruseles) y subtítulos en caja blanca.
+ * Úsalo con `estilo: "v3"` en el DefVideo. Modelo: src/videos/plano_paralelo_web.tsx (plantilla «dentro de la web»).
+ * Las piezas sirven para varias composiciones distintas (ver «PLANTILLAS» en GUIA.md): no repitas la de ayer.
+ * ================================================================================================================== */
+export const V3 = {
+  fondo: "#f4f7fb", // gris azulado muy claro
+  blanco: "#ffffff",
+  azul: "#1f96f3", // azul de la píldora de la web
+  azulOscuro: "#1167b1",
+  azulClaro: "#e6f2fe",
+  azulMedio: "#74c0fc",
+  tinta: "#14213d",
+  gris: "#7b8599",
+  linea: "#dfe7f1",
+  rojo: "#e5484d",
+  verde: "#2fa66a",
+  naranja: "#f08c2e",
+};
+export const FUENTE_V3 = "Inter, 'DejaVu Sans', sans-serif";
+
+const entradaV3 = (t: number, desde: number, hasta?: number) => {
+  const c = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
+  const a = interpolate(t, [desde, desde + 0.35], [0, 1], { ...c, easing: Easing.out(Easing.cubic) });
+  const b = hasta !== undefined ? interpolate(t, [hasta, hasta + 0.3], [1, 0], c) : 1;
+  return Math.min(a, b);
+};
+
+/** Tarjeta blanca redondeada con sombra suave; entra subiendo y con fundido. Hijos en coordenadas locales (centro). */
+export const TarjetaV3: React.FC<{
+  x: number; y: number; w: number; h: number; desde?: number; hasta?: number; radio?: number; fondo?: string; borde?: string;
+  children?: React.ReactNode;
+}> = ({ x, y, w, h, desde = -1, hasta, radio = 28, fondo = V3.blanco, borde = V3.linea, children }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  if (k <= 0) return null;
+  return (
+    <g transform={`translate(${x},${y + (1 - k) * 40})`} opacity={k}>
+      <rect x={-w / 2} y={-h / 2 + 10} width={w} height={h} rx={radio} fill="rgba(20,33,61,0.08)" />
+      <rect x={-w / 2} y={-h / 2 + 4} width={w} height={h} rx={radio} fill="rgba(20,33,61,0.06)" />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={radio} fill={fondo} stroke={borde} strokeWidth={3} />
+      {children}
+    </g>
+  );
+};
+
+/** Píldora azul con texto blanco (como «danidemiguel.com» en los carruseles). */
+export const PildoraV3: React.FC<{ x: number; y: number; texto: string; desde: number; hasta?: number; tam?: number; fondo?: string; color?: string }> = ({ x, y, texto, desde, hasta, tam = 44, fondo = V3.azul, color = V3.blanco }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  if (k <= 0) return null;
+  const w = texto.length * tam * 0.6 + tam * 1.4;
+  const h = tam * 1.9;
+  return (
+    <g transform={`translate(${x},${y}) scale(${0.85 + 0.15 * k})`} opacity={k}>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={h / 2} fill={fondo} />
+      <text y={tam * 0.36} textAnchor="middle" fontFamily={FUENTE_V3} fontWeight={700} fontSize={tam} fill={color}>{texto}</text>
+    </g>
+  );
+};
+
+/** Etiqueta v3: tarjeta blanca con barra de color a la izquierda, texto oscuro y subtítulo gris; línea guía opcional. */
+export const EtiquetaV3: React.FC<{
+  x: number; y: number; texto: string; sub?: string; desde: number; hasta?: number; tam?: number; tono?: "azul" | "rojo" | "verde" | "naranja";
+  hacia?: [number, number];
+}> = ({ x, y, texto, sub, desde, hasta, tam = 46, tono = "azul", hacia }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  if (k <= 0) return null;
+  const color = { azul: V3.azul, rojo: V3.rojo, verde: V3.verde, naranja: V3.naranja }[tono];
+  const w = Math.max(texto.length * tam * 0.58, sub ? sub.length * tam * 0.33 : 0) + 110;
+  const h = tam * 1.5 + (sub ? tam * 0.8 : 0) + 20;
+  return (
+    <g opacity={k}>
+      {hacia && <path d={`M${x},${y} L${x + (hacia[0] - x) * k},${y + (hacia[1] - y) * k}`} stroke={color} strokeWidth={5} strokeDasharray="2 10" strokeLinecap="round" />}
+      {hacia && <circle cx={hacia[0]} cy={hacia[1]} r={12 * k} fill={color} stroke={V3.blanco} strokeWidth={4} />}
+      <g transform={`translate(${x},${y + (1 - k) * 30})`}>
+        <rect x={-w / 2} y={-h / 2 + 8} width={w} height={h} rx={22} fill="rgba(20,33,61,0.10)" />
+        <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={22} fill={V3.blanco} stroke={V3.linea} strokeWidth={3} />
+        <rect x={-w / 2} y={-h / 2} width={18} height={h} rx={9} fill={color} />
+        <text x={-w / 2 + 50} y={sub ? -h / 2 + tam * 1.25 : tam * 0.36} fontFamily={FUENTE_V3} fontWeight={800} fontSize={tam} fill={V3.tinta}>{texto}</text>
+        {sub && <text x={-w / 2 + 50} y={h / 2 - 26} fontFamily={FUENTE_V3} fontWeight={500} fontSize={tam * 0.58} fill={V3.gris}>{sub}</text>}
+      </g>
+    </g>
+  );
+};
+
+/** Paso v3: círculo azul con el número + tarjeta con el texto del paso. */
+export const PasoV3: React.FC<{ n: number; x: number; y: number; desde: number; hasta?: number; texto: string; color?: string }> = ({ n, x, y, desde, hasta, texto, color = V3.azul }) => {
+  const t = useT();
+  const k = entradaV3(t, desde, hasta);
+  const p = usePop(desde, 12);
+  if (k <= 0) return null;
+  const w = texto.length * 27 + 150;
+  return (
+    <g transform={`translate(${x},${y})`} opacity={k}>
+      <rect x={0} y={-48 + 8} width={w} height={96} rx={48} fill="rgba(20,33,61,0.10)" />
+      <rect x={0} y={-48} width={w} height={96} rx={48} fill={V3.blanco} stroke={V3.linea} strokeWidth={3} />
+      <text x={120} y={16} fontFamily={FUENTE_V3} fontWeight={800} fontSize={46} fill={V3.tinta}>{texto}</text>
+      <g transform={`scale(${p})`}>
+        <circle cx={48} cy={0} r={62} fill={color} stroke={V3.blanco} strokeWidth={8} />
+        <text x={48} y={26} textAnchor="middle" fontFamily={FUENTE_V3} fontWeight={800} fontSize={74} fill={V3.blanco}>{n}</text>
+      </g>
+    </g>
+  );
+};
+
+/** Barra superior de la web Lámina en modo claro (dibujo esquemático, no captura). Centro en (x, y). */
+export const BarraLamina: React.FC<{ x: number; y: number; ancho?: number; modo?: string }> = ({ x, y, ancho = 1400, modo = "Modo diédrico" }) => (
+  <g transform={`translate(${x},${y})`}>
+    <rect x={-ancho / 2} y={-50} width={ancho} height={100} fill={V3.blanco} stroke={V3.linea} strokeWidth={3} />
+    <path d={`M${-ancho / 2 + 40},20 L${-ancho / 2 + 40},-22 L${-ancho / 2 + 82},20 Z`} fill="none" stroke={V3.azul} strokeWidth={6} strokeLinejoin="round" />
+    <text x={-ancho / 2 + 100} y={14} fontFamily={FUENTE_V3} fontWeight={800} fontSize={38} fill={V3.tinta}>Lámina</text>
+    <rect x={-ancho / 2 + 290} y={-28} width={modo.length * 21 + 50} height={56} rx={14} fill={V3.azulClaro} />
+    <text x={-ancho / 2 + 315} y={12} fontFamily={FUENTE_V3} fontWeight={700} fontSize={32} fill={V3.azul}>{modo}</text>
+    <text x={ancho / 2 - 40} y={12} textAnchor="end" fontFamily={FUENTE_V3} fontWeight={700} fontSize={32} fill={V3.azul}>✦ danidemiguel.com</text>
+  </g>
+);
+
+/** Cursor de ratón (flecha). Con `clic` dibuja una onda azul. */
+export const CursorV3: React.FC<{ x: number; y: number; clic?: number; escala?: number }> = ({ x, y, clic = 0, escala = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${escala})`}>
+    {clic > 0 && clic < 1 && <circle r={20 + clic * 50} fill="none" stroke={V3.azul} strokeWidth={6} opacity={1 - clic} />}
+    <path d="M0,0 L0,62 L16,48 L28,74 L40,68 L28,43 L50,43 Z" fill={V3.tinta} stroke={V3.blanco} strokeWidth={5} strokeLinejoin="round" />
+  </g>
+);
+
+/** Móvil (marco) con contenido dentro; hijos en coordenadas de pantalla 600 x 1200 con origen arriba a la izquierda. */
+export const MovilV3: React.FC<{ x: number; y: number; escala?: number; children?: React.ReactNode }> = ({ x, y, escala = 1, children }) => (
+  <g transform={`translate(${x},${y}) scale(${escala})`}>
+    <rect x={-336} y={-656} width={672} height={1312} rx={80} fill="rgba(20,33,61,0.12)" transform="translate(0,16)" />
+    <rect x={-336} y={-656} width={672} height={1312} rx={80} fill={V3.tinta} />
+    <g transform="translate(-300,-600)">
+      <rect width={600} height={1200} rx={50} fill={V3.blanco} />
+      {children}
+    </g>
+    <rect x={-70} y={-640} width={140} height={30} rx={15} fill={V3.tinta} />
+  </g>
+);
+
+/** Subtítulos v3: caja blanca redondeada, texto oscuro en Inter; la palabra que suena en azul. */
+export const SubtitulosV3: React.FC<{ frases: FraseVoz[]; destacar?: string[] }> = ({ frases, destacar = [] }) => {
+  const t = useCurrentFrame() / FPS;
+  const k = frases.findIndex((f, i) => t >= f.desde - 0.05 && t < (i + 1 < frases.length ? frases[i + 1].desde - 0.05 : f.hasta + 0.6));
+  if (k < 0) return null;
+  const f = frases[k];
+  const palabras = f.palabras.map((w) => w.p);
+  let actual = -1;
+  f.palabras.forEach((w, i) => { if (t >= w.desde - 0.03) actual = i; });
+  if (actual < 0) actual = 0;
+  const grupos: number[][] = [];
+  let cur: number[] = [], len = 0;
+  palabras.forEach((p, i) => {
+    if (cur.length && len + 1 + p.length > 22) { grupos.push(cur); cur = []; len = 0; }
+    cur.push(i); len += (len ? 1 : 0) + p.length;
+  });
+  if (cur.length) grupos.push(cur);
+  if (grupos.length > 1 && grupos[grupos.length - 1].length === 1) grupos[grupos.length - 2].push(...grupos.pop()!);
+  const grupo = grupos.find((g) => g.includes(actual))!;
+  const tg = f.palabras[grupo[0]].desde;
+  const entrada = interpolate(t, [tg - 0.05, tg + 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", top: 300, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ background: "white", borderRadius: 30, padding: "16px 34px", boxShadow: "0 10px 30px rgba(20,33,61,0.18)", whiteSpace: "nowrap",
+        transform: `translateY(${(1 - entrada) * 16}px)`, opacity: 0.4 + 0.6 * entrada, border: `3px solid ${V3.linea}` }}>
+        {grupo.map((i) => {
+          const p = palabras[i];
+          const w = f.palabras[i];
+          const es = i === actual && t <= w.hasta + 0.25;
+          const clave = destacar.some((d) => p.toLowerCase().includes(d.toLowerCase()));
+          return (
+            <span key={i} style={{ display: "inline-block", margin: "0 8px", fontFamily: "Inter", fontWeight: 800, fontSize: 58, lineHeight: 1.15,
+              color: es ? V3.azul : clave ? V3.azulOscuro : V3.tinta, textDecoration: clave && !es ? `underline 5px ${V3.azulMedio}` : "none" }}>{p}</span>
+          );
+        })}
+      </div>
+    </div>
   );
 };

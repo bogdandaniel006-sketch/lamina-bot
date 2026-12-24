@@ -1,13 +1,58 @@
 # Guía para hacer un vídeo nuevo (leer SOLO esto)
 
-## 🎯 ENFOQUE: DIÉDRICO + MODO DIÉDRICO DE LA WEB (desde el 16-dic-2026, pedido por Daniel) — manda sobre todo lo de abajo
+## 🆕 ESTILO V3: BLANCO Y AZUL DE LA WEB (desde el 24-dic-2026, pedido por Daniel) — manda sobre TODO lo de abajo
+Daniel: «hay que cambiar otra vez la estética, con los colores de la web, blanco y azul, más normalito y más promoción
+de la web; quitamos las palabrotas, coloquial pero tampoco tanto; y hazlos mucho más diferentes; no cambies la
+información ni el tema». Sustituye a «ESTILO V2 + HUMOR» (que queda anulada). **Se mantiene igual**: el calendario, el
+formato GUÍA (8 frases, 90-100 palabras como máximo, 3 pasos, título-promesa desde el segundo 0, «Guárdalo» + llamada a
+comentar), «NIVEL DE LA INFORMACIÓN», el «ENFOQUE: DIÉDRICO» (temas y proporción), lo que hace el modo diédrico y la
+regla de solo contenido correcto.
+- **Estética v3** (`estilo: "v3"` en el DefVideo; el marco pone solos los subtítulos en caja blanca y el cierre blanco
+  con la píldora azul de danidemiguel.com). Paleta `V3` de `lib.tsx` (blanco, `V3.fondo` gris azulado clarísimo,
+  `V3.azul` de acento, `V3.azulOscuro`, `V3.azulClaro`, `V3.tinta` para el texto; `V3.verde`/`V3.naranja`/`V3.rojo`
+  SOLO para «bien», «ojo» y «error»), letra Inter (`FUENTE_V3`), piezas `TarjetaV3`, `PildoraV3`, `EtiquetaV3`,
+  `PasoV3`, `BarraLamina`, `CursorV3`, `MovilV3` (puedes AÑADIR más a lib.tsx en el mismo estilo). **Modelo:
+  `src/videos/plano_paralelo_web.tsx`** (plantilla A). «Normalito»: sobrio, mucho blanco, un solo color fuerte (el
+  azul), sombras suaves, animaciones suaves (fundidos, deslizamientos, zoom de cámara, un cursor o un boli que traza),
+  sonidos suaves (`pop`, `tic`, `ding`, `whoosh` a volumen 0.4-0.6; sin `golpe`). NADA de neón, pizarra oscura, letras
+  de cómic, `Pegatina`, `BocadilloComic`, `Onomatopeya` ni personajes de dibujos animados.
+- **Tono**: sin palabrotas y sin `#humor`. Coloquial pero sin pasarse: tuteo, frases cortas, alguna expresión normal
+  («¿te lías con…?», «ojo», «listo», «así de fácil»); sin gritos ni quejas enfadadas. En el guion quita `"humor"`,
+  `"estabilidad"` y `"estilo"` (voz por defecto, más tranquila) y pon `"estilo_visual": "v3"`. Frase 1: el problema +
+  la promesa + «guárdalo» (p. ej. «¿Plano paralelo por un punto en diédrico? Tres pasos. Guárdalo.»).
+- **Más promoción de la web** (sin inventar funciones, ver «Lo que hace el modo diédrico» y «Conectado con la web»):
+  la web se ve desde el gancho (`BarraLamina` o `PildoraV3` «danidemiguel.com» en los primeros segundos); la frase 7
+  es SIEMPRE la web (en diédrico, una función del modo diédrico que sirva para ese vídeo; en otros temas, la mesa de
+  dibujo online y gratis con compás, escuadra y cartabón…), con la web bien grande en pantalla durante esa frase;
+  `descripcion_tiktok` nombra danidemiguel.com en su segunda frase. Hashtags: `#diedrico` (si toca) `#dibujotecnico
+  #PAU #selectividad #bachillerato`. El vídeo sigue enseñando a hacerlo a mano: la web es para practicarlo.
+- **Mucho más diferentes entre sí: PLANTILLAS.** Cada vídeo usa una composición distinta de la de los DOS vídeos
+  anteriores (mírala en «Temas ya hechos»), todas en blanco y azul:
+  - **A · Dentro de la web** (modelo `plano_paralelo_web`): maqueta de Lámina (barra de arriba, herramientas, hoja
+    blanca, barra de lápiz) y un cursor que traza cada línea; la cámara se acerca a cada paso.
+  - **B · Móvil**: un `MovilV3` grande con la web abierta; el contenido sube como un scroll y aparecen mensajes tipo
+    chat (duda del alumno en burbuja gris, respuesta en burbuja azul) y la construcción dentro de la pantalla.
+  - **C · Cuaderno sobre la mesa** (vista cenital): hoja cuadriculada blanca, un bolígrafo azul dibujado que traza,
+    pósits azul claro con cada paso, regla y escuadra transparentes.
+  - **D · Presentación**: fondo blanco, barra de progreso azul «1 · 2 · 3» arriba, cada paso es una `TarjetaV3`
+    grande que entra de lado con su dibujo y un titular enorme en Inter.
+  - **E · Pizarra blanca de aula**: pizarra blanca con marco gris, rotulador azul y borrador; zooms a cada zona.
+  - **F · Así no / así sí**: pantalla partida en dos para el error y luego la construcción buena a pantalla completa.
+  Varía también dentro de la plantilla: diseño del título del segundo 0, dirección de los movimientos de cámara,
+  dónde salen los rótulos y el objeto que acompaña a cada paso.
+- **Domingos (dato curioso)**: también v3, contado en tono tranquilo, sin palabrotas, con la plantilla que mejor
+  encaje (B, D o una ilustración plana en azul y blanco).
+- En «Temas ya hechos» márcalos como `(guía v3 A, web)`, `(dato v3 D, historia pura)`… (la letra es la plantilla).
+- `plano_paralelo_web` es SOLO el modelo visual (mismo tema que `plano_paralelo_humor`): **no se lanza nunca**.
+
+## 🎯 ENFOQUE: DIÉDRICO + MODO DIÉDRICO DE LA WEB (desde el 16-dic-2026, pedido por Daniel) — sigue vigente con el estilo v3
 El diédrico es lo que más preocupa en 2.º de Bachillerato, y danidemiguel.com tiene ahora un **modo diédrico** que lo
 facilita mucho. El estilo v2, el humor, los 3 pasos y el nivel de la información siguen igual; cambia el tema:
 - **De lunes a viernes, al menos 4 de cada 5 GUÍAS son de diédrico.** Mira los últimos temas hechos: solo toca otro tema
   de DT/PAU si los 4 vídeos de guía anteriores fueron de diédrico. Los domingos (dato curioso), cuando haya un dato
   verdadero que encaje, acércalo a la geometría descriptiva, sin repetir `monge_secreto_diedrico`.
 - **Di «diédrico» claramente**: en la frase 1, en el título enorme del segundo 0, en `titulo` y en `descripcion_tiktok`
-  (con `#diedrico` justo después de `#humor`).
+  (con `#diedrico` como primer hashtag).
 - **Todas las GUÍAS de diédrico mencionan el modo diédrico** en la frase 7 (`"web": true`), en una frase corta y
   natural, nombrando la función que sirve para ESE vídeo. Cambia la frase y la función de un vídeo a otro. Ejemplos:
   «En danidemiguel punto com, el modo diédrico te saca las trazas solo. Gratis.» · «¿Te lías con las primas? El modo
@@ -19,7 +64,7 @@ facilita mucho. El estilo v2, el humor, los 3 pasos y el nivel de la informació
   (p. ej. «te pone la línea de tierra y los nombres para que practiques esto»).
 - **El vídeo enseña a hacerlo a mano** (es lo que se pide en el examen); la web es para practicar y comprobar. No vendas
   la web en más de una frase: el truco de experto tiene que seguir estando (en la frase 6 o dentro de un paso).
-- **En pantalla**: `PortatilDiedrico` de `lib.tsx` (estilo v2) durante la frase 7, con `foco` en la función que se
+- **En pantalla** (en v3, la web a lo grande con piezas v3 o `BarraLamina`; lo de abajo era para v2): `PortatilDiedrico` de `lib.tsx` (estilo v2) durante la frase 7, con `foco` en la función que se
   nombra (`lt|nombres|trazas|visibilidad`); tarda unos 3 s en completarse, así que aparece al empezar la frase. No uses
   el `PortatilLamina` antiguo en vídeos v2.
 - **Temas de diédrico por hacer** (uno por vídeo; no repitas los de «Temas ya hechos»): notación y leer un punto por su
@@ -31,7 +76,7 @@ facilita mucho. El estilo v2, el humor, los 3 pasos y el nivel de la informació
   de prisma o pirámide, representación de poliedros. Empieza por lo básico y sube de nivel; mismo aviso de siempre: si
   dudas de una construcción, elige otro tema.
 
-## ⚠️ ESTILO V2 + HUMOR EN TODOS LOS VÍDEOS (desde el 14-dic-2026, pedido por Daniel) — manda sobre lo de abajo
+## (ANULADA el 24-dic-2026 por «ESTILO V3» de arriba: nada de palabrotas, #humor ni estética v2) ESTILO V2 + HUMOR EN TODOS LOS VÍDEOS
 Daniel cree que TikTok ya ve los vídeos como repetitivos por la estética (aunque la información cambie) y que el humor
 funciona mejor. Desde ahora, en **todos** los vídeos (GUÍAS de lunes a viernes y dato curioso del domingo):
 - **Estética v2** (`estilo: "v2"` en el DefVideo): pizarra oscura con cuadrícula (`V2.pizarra`), colores neón (`V2.lima`,
@@ -244,3 +289,4 @@ Commit y push a main; luego el flujo «Hacer vídeo (Remotion + ElevenLabs)» (`
 - posiciones_plano_humor · (guía humor v2, web) posiciones del plano en diédrico y cómo reconocerlo por sus trazas (escenario: plató del concurso «¿QUÉ PLANO SOY?», atril que suma aciertos, mesa con cara que «no toca el suelo»): error típico (buscar la traza horizontal del plano horizontal: no tiene, es paralelo al PH), paso 1 solo traza vertical paralela a la LT = horizontal, solo horizontal = frontal, paso 2 una traza perpendicular a la LT = proyectante, se apellida como su traza oblicua, paso 3 dos perpendiculares = de perfil, dos paralelas = paralelo a la LT, si no oblicuo; truco: en un proyectante todo cae sobre su traza oblicua (la planta de un triángulo es una raya); web: modo diédrico con foco en trazas
 - maxima_pendiente_humor · (guía humor v2, web) la recta de máxima pendiente de un plano en diédrico (escenario: pista de esquí de noche, cartel «PISTA NEGRA: DIÉDRICO», bola de nieve que baja por la ladera y acaba en la cara de la estudiante): error típico (las dos proyecciones perpendiculares a las trazas: esa es la recta perpendicular al plano, no está en él), paso 1 r' perpendicular a la traza horizontal → h' sobre ella y v' en la LT, paso 2 v'' sobre la traza vertical encima de v' y h'' en la LT, paso 3 unir h''-v'' = r'' (no es perpendicular a nada); truco: es por donde rodaría una bola y su ángulo con el PH es el del plano; web: modo diédrico con foco en trazas
 - plano_paralelo_humor · (guía humor v2, web) plano paralelo a otro que pasa por un punto en diédrico (escenario: autovía de noche con vallas publicitarias, carriles paralelos, coche que pasa a toda leche y señal «NUNCA SE CORTAN»; broma «nunca se cruzan, como tú y tu crush»): error típico (trazar las trazas por P'' y P': P no está en ellas y ni se cortan en la LT), paso 1 horizontal r por P (r'' paralela a la LT, r' paralela a α'), paso 2 r' corta la LT en v', subir a r'' = v'' y por ahí β'' paralela a α'', paso 3 donde β'' corta la LT, β' paralela a α'; truco: si las trazas son paralelas a la LT la horizontal no la corta → usar el perfil; web: modo diédrico con foco en nombres
+- plano_paralelo_web · (MODELO v3 A, NO SE LANZA: mismo tema que plano_paralelo_humor) modelo del estilo v3, plantilla «dentro de la web»
