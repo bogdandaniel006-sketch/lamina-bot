@@ -1,0 +1,606 @@
+{
+ "duracion": 42.771,
+ "frases": [
+  {
+   "texto": "¿Sabías que los planos de antes eran azules? Te cuento por qué.",
+   "desde": 0.0,
+   "hasta": 4.156,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.546
+    },
+    {
+     "p": "que",
+     "desde": 0.604,
+     "hasta": 0.685
+    },
+    {
+     "p": "los",
+     "desde": 0.731,
+     "hasta": 0.859
+    },
+    {
+     "p": "planos",
+     "desde": 0.917,
+     "hasta": 1.265
+    },
+    {
+     "p": "de",
+     "desde": 1.312,
+     "hasta": 1.37
+    },
+    {
+     "p": "antes",
+     "desde": 1.44,
+     "hasta": 1.741
+    },
+    {
+     "p": "eran",
+     "desde": 1.8,
+     "hasta": 1.997
+    },
+    {
+     "p": "azules?",
+     "desde": 2.078,
+     "hasta": 2.763
+    },
+    {
+     "p": "Te",
+     "desde": 3.077,
+     "hasta": 3.216
+    },
+    {
+     "p": "cuento",
+     "desde": 3.251,
+     "hasta": 3.553
+    },
+    {
+     "p": "por",
+     "desde": 3.611,
+     "hasta": 3.727
+    },
+    {
+     "p": "qué.",
+     "desde": 3.796,
+     "hasta": 4.156
+    }
+   ]
+  },
+  {
+   "texto": "Durante siglos, cada copia de un plano se hacía a mano.",
+   "desde": 4.737,
+   "hasta": 8.243,
+   "palabras": [
+    {
+     "p": "Durante",
+     "desde": 4.737,
+     "hasta": 5.132
+    },
+    {
+     "p": "siglos,",
+     "desde": 5.19,
+     "hasta": 5.735
+    },
+    {
+     "p": "cada",
+     "desde": 5.875,
+     "hasta": 6.188
+    },
+    {
+     "p": "copia",
+     "desde": 6.246,
+     "hasta": 6.571
+    },
+    {
+     "p": "de",
+     "desde": 6.618,
+     "hasta": 6.676
+    },
+    {
+     "p": "un",
+     "desde": 6.734,
+     "hasta": 6.792
+    },
+    {
+     "p": "plano",
+     "desde": 6.85,
+     "hasta": 7.175
+    },
+    {
+     "p": "se",
+     "desde": 7.233,
+     "hasta": 7.326
+    },
+    {
+     "p": "hacía",
+     "desde": 7.361,
+     "hasta": 7.674
+    },
+    {
+     "p": "a",
+     "desde": 7.697,
+     "hasta": 7.721
+    },
+    {
+     "p": "mano.",
+     "desde": 7.779,
+     "hasta": 8.243
+    }
+   ]
+  },
+  {
+   "texto": "En mil ochocientos cuarenta y dos, John Herschel inventó la cianotipia: papel que se vuelve azul con la luz.",
+   "desde": 9.021,
+   "hasta": 16.08,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 9.021,
+     "hasta": 9.149
+    },
+    {
+     "p": "mil",
+     "desde": 9.195,
+     "hasta": 9.334
+    },
+    {
+     "p": "ochocientos",
+     "desde": 9.392,
+     "hasta": 9.903
+    },
+    {
+     "p": "cuarenta",
+     "desde": 9.95,
+     "hasta": 10.298
+    },
+    {
+     "p": "y",
+     "desde": 10.333,
+     "hasta": 10.356
+    },
+    {
+     "p": "dos,",
+     "desde": 10.414,
+     "hasta": 10.855
+    },
+    {
+     "p": "John",
+     "desde": 11.088,
+     "hasta": 11.308
+    },
+    {
+     "p": "Herschel",
+     "desde": 11.378,
+     "hasta": 11.831
+    },
+    {
+     "p": "inventó",
+     "desde": 12.063,
+     "hasta": 12.62
+    },
+    {
+     "p": "la",
+     "desde": 12.69,
+     "hasta": 12.771
+    },
+    {
+     "p": "cianotipia:",
+     "desde": 12.817,
+     "hasta": 13.735
+    },
+    {
+     "p": "papel",
+     "desde": 14.002,
+     "hasta": 14.385
+    },
+    {
+     "p": "que",
+     "desde": 14.466,
+     "hasta": 14.547
+    },
+    {
+     "p": "se",
+     "desde": 14.594,
+     "hasta": 14.675
+    },
+    {
+     "p": "vuelve",
+     "desde": 14.71,
+     "hasta": 15.0
+    },
+    {
+     "p": "azul",
+     "desde": 15.047,
+     "hasta": 15.314
+    },
+    {
+     "p": "con",
+     "desde": 15.383,
+     "hasta": 15.511
+    },
+    {
+     "p": "la",
+     "desde": 15.557,
+     "hasta": 15.615
+    },
+    {
+     "p": "luz.",
+     "desde": 15.662,
+     "hasta": 16.08
+    }
+   ]
+  },
+  {
+   "texto": "Encima ponías el dibujo, en papel transparente, y lo dejabas al sol.",
+   "desde": 16.497,
+   "hasta": 20.828,
+   "palabras": [
+    {
+     "p": "Encima",
+     "desde": 16.497,
+     "hasta": 16.95
+    },
+    {
+     "p": "ponías",
+     "desde": 16.997,
+     "hasta": 17.368
+    },
+    {
+     "p": "el",
+     "desde": 17.438,
+     "hasta": 17.508
+    },
+    {
+     "p": "dibujo,",
+     "desde": 17.577,
+     "hasta": 17.972
+    },
+    {
+     "p": "en",
+     "desde": 18.007,
+     "hasta": 18.065
+    },
+    {
+     "p": "papel",
+     "desde": 18.123,
+     "hasta": 18.39
+    },
+    {
+     "p": "transparente,",
+     "desde": 18.448,
+     "hasta": 19.354
+    },
+    {
+     "p": "y",
+     "desde": 19.493,
+     "hasta": 19.574
+    },
+    {
+     "p": "lo",
+     "desde": 19.655,
+     "hasta": 19.737
+    },
+    {
+     "p": "dejabas",
+     "desde": 19.783,
+     "hasta": 20.189
+    },
+    {
+     "p": "al",
+     "desde": 20.259,
+     "hasta": 20.329
+    },
+    {
+     "p": "sol.",
+     "desde": 20.398,
+     "hasta": 20.828
+    }
+   ]
+  },
+  {
+   "texto": "Las líneas tapaban la luz: al lavarlo, quedaban blancas sobre fondo azul.",
+   "desde": 21.246,
+   "hasta": 26.621,
+   "palabras": [
+    {
+     "p": "Las",
+     "desde": 21.246,
+     "hasta": 21.455
+    },
+    {
+     "p": "líneas",
+     "desde": 21.536,
+     "hasta": 21.966
+    },
+    {
+     "p": "tapaban",
+     "desde": 22.035,
+     "hasta": 22.5
+    },
+    {
+     "p": "la",
+     "desde": 22.558,
+     "hasta": 22.628
+    },
+    {
+     "p": "luz:",
+     "desde": 22.686,
+     "hasta": 23.173
+    },
+    {
+     "p": "al",
+     "desde": 23.661,
+     "hasta": 23.765
+    },
+    {
+     "p": "lavarlo,",
+     "desde": 23.823,
+     "hasta": 24.462
+    },
+    {
+     "p": "quedaban",
+     "desde": 24.578,
+     "hasta": 24.973
+    },
+    {
+     "p": "blancas",
+     "desde": 25.031,
+     "hasta": 25.472
+    },
+    {
+     "p": "sobre",
+     "desde": 25.495,
+     "hasta": 25.774
+    },
+    {
+     "p": "fondo",
+     "desde": 25.82,
+     "hasta": 26.076
+    },
+    {
+     "p": "azul.",
+     "desde": 26.111,
+     "hasta": 26.621
+    }
+   ]
+  },
+  {
+   "texto": "Así se copiaron plantas y alzados durante décadas; por eso en inglés un plano es un blueprint.",
+   "desde": 26.888,
+   "hasta": 32.705,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 26.888,
+     "hasta": 27.155
+    },
+    {
+     "p": "se",
+     "desde": 27.225,
+     "hasta": 27.306
+    },
+    {
+     "p": "copiaron",
+     "desde": 27.353,
+     "hasta": 27.748
+    },
+    {
+     "p": "plantas",
+     "desde": 27.794,
+     "hasta": 28.189
+    },
+    {
+     "p": "y",
+     "desde": 28.247,
+     "hasta": 28.27
+    },
+    {
+     "p": "alzados",
+     "desde": 28.316,
+     "hasta": 28.804
+    },
+    {
+     "p": "durante",
+     "desde": 28.851,
+     "hasta": 29.257
+    },
+    {
+     "p": "décadas;",
+     "desde": 29.303,
+     "hasta": 29.953
+    },
+    {
+     "p": "por",
+     "desde": 30.371,
+     "hasta": 30.511
+    },
+    {
+     "p": "eso",
+     "desde": 30.569,
+     "hasta": 30.766
+    },
+    {
+     "p": "en",
+     "desde": 30.813,
+     "hasta": 30.871
+    },
+    {
+     "p": "inglés",
+     "desde": 30.94,
+     "hasta": 31.219
+    },
+    {
+     "p": "un",
+     "desde": 31.312,
+     "hasta": 31.381
+    },
+    {
+     "p": "plano",
+     "desde": 31.44,
+     "hasta": 31.73
+    },
+    {
+     "p": "es",
+     "desde": 31.776,
+     "hasta": 31.834
+    },
+    {
+     "p": "un",
+     "desde": 31.916,
+     "hasta": 31.974
+    },
+    {
+     "p": "blueprint.",
+     "desde": 32.009,
+     "hasta": 32.705
+    }
+   ]
+  },
+  {
+   "texto": "Hoy no hace falta sol: en danidemiguel punto com tienes una mesa de dibujo online y gratis.",
+   "desde": 33.019,
+   "hasta": 38.766,
+   "palabras": [
+    {
+     "p": "Hoy",
+     "desde": 33.019,
+     "hasta": 33.251
+    },
+    {
+     "p": "no",
+     "desde": 33.367,
+     "hasta": 33.425
+    },
+    {
+     "p": "hace",
+     "desde": 33.448,
+     "hasta": 33.611
+    },
+    {
+     "p": "falta",
+     "desde": 33.657,
+     "hasta": 33.959
+    },
+    {
+     "p": "sol:",
+     "desde": 34.017,
+     "hasta": 34.424
+    },
+    {
+     "p": "en",
+     "desde": 34.737,
+     "hasta": 34.876
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 34.958,
+     "hasta": 35.608
+    },
+    {
+     "p": "punto",
+     "desde": 35.677,
+     "hasta": 35.944
+    },
+    {
+     "p": "com",
+     "desde": 35.991,
+     "hasta": 36.188
+    },
+    {
+     "p": "tienes",
+     "desde": 36.304,
+     "hasta": 36.641
+    },
+    {
+     "p": "una",
+     "desde": 36.722,
+     "hasta": 36.838
+    },
+    {
+     "p": "mesa",
+     "desde": 36.885,
+     "hasta": 37.105
+    },
+    {
+     "p": "de",
+     "desde": 37.152,
+     "hasta": 37.222
+    },
+    {
+     "p": "dibujo",
+     "desde": 37.28,
+     "hasta": 37.628
+    },
+    {
+     "p": "online",
+     "desde": 37.651,
+     "hasta": 38.023
+    },
+    {
+     "p": "y",
+     "desde": 38.046,
+     "hasta": 38.069
+    },
+    {
+     "p": "gratis.",
+     "desde": 38.127,
+     "hasta": 38.766
+    }
+   ]
+  },
+  {
+   "texto": "¿Lo sabías? Comenta qué dato quieres el próximo domingo.",
+   "desde": 38.963,
+   "hasta": 42.771,
+   "palabras": [
+    {
+     "p": "¿Lo",
+     "desde": 38.963,
+     "hasta": 39.23
+    },
+    {
+     "p": "sabías?",
+     "desde": 39.265,
+     "hasta": 39.915
+    },
+    {
+     "p": "Comenta",
+     "desde": 40.147,
+     "hasta": 40.565
+    },
+    {
+     "p": "qué",
+     "desde": 40.646,
+     "hasta": 40.751
+    },
+    {
+     "p": "dato",
+     "desde": 40.797,
+     "hasta": 41.053
+    },
+    {
+     "p": "quieres",
+     "desde": 41.111,
+     "hasta": 41.413
+    },
+    {
+     "p": "el",
+     "desde": 41.482,
+     "hasta": 41.552
+    },
+    {
+     "p": "próximo",
+     "desde": 41.622,
+     "hasta": 42.051
+    },
+    {
+     "p": "domingo.",
+     "desde": 42.098,
+     "hasta": 42.771
+    }
+   ]
+  }
+ ]
+}
