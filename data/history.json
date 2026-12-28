@@ -1317,5 +1317,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261228-1058-video",
+  "local_date": "2026-12-28",
+  "created_at": "2026-12-28T09:58:09+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "interseccion_recta_plano",
+  "title": "Intersección recta-plano en diédrico, en 3 pasos",
+  "caption": "¿Te lías con la intersección de una recta y un plano en diédrico? 🚆 Practícalo en danidemiguel.com: el modo diédrico te saca las trazas solo. Plano de canto, cruce de trazas y punto I en 3 pasos. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7724289270244001814",
+  "status": "PROCESSING_UPLOAD",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
