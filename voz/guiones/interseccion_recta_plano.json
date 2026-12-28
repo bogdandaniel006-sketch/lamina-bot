@@ -1,0 +1,19 @@
+{
+  "titulo": "Intersección recta-plano en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "web": true,
+  "estilo_visual": "v3",
+  "descripcion_tiktok": "¿Te lías con la intersección de una recta y un plano en diédrico? 🚆 Practícalo en danidemiguel.com: el modo diédrico te saca las trazas solo. Plano de canto, cruce de trazas y punto I en 3 pasos. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Te lías con la intersección recta-plano en diédrico? Tres pasos. Guárdalo.",
+    "Error típico: el cruce de r dos primas con la traza vertical. No es.",
+    "Paso uno: plano de canto por r; traza vertical sobre r dos primas.",
+    "Paso dos: cruza trazas del mismo nombre; une en planta: i prima.",
+    "Paso tres: donde i prima corta a r prima, sube a r dos primas.",
+    "Truco: i dos primas es r dos primas; solo dibujas la planta.",
+    "El modo diédrico de danidemiguel punto com te saca las trazas solo. Gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}
