@@ -1,0 +1,561 @@
+{
+ "duracion": 40.96,
+ "frases": [
+  {
+   "texto": "¿Te lías con la intersección recta-plano en diédrico? Tres pasos. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 5.004,
+   "palabras": [
+    {
+     "p": "¿Te",
+     "desde": 0.0,
+     "hasta": 0.186
+    },
+    {
+     "p": "lías",
+     "desde": 0.221,
+     "hasta": 0.441
+    },
+    {
+     "p": "con",
+     "desde": 0.499,
+     "hasta": 0.604
+    },
+    {
+     "p": "la",
+     "desde": 0.639,
+     "hasta": 0.685
+    },
+    {
+     "p": "intersección",
+     "desde": 0.731,
+     "hasta": 1.451
+    },
+    {
+     "p": "recta-plano",
+     "desde": 1.567,
+     "hasta": 2.264
+    },
+    {
+     "p": "en",
+     "desde": 2.31,
+     "hasta": 2.368
+    },
+    {
+     "p": "diédrico?",
+     "desde": 2.426,
+     "hasta": 3.03
+    },
+    {
+     "p": "Tres",
+     "desde": 3.193,
+     "hasta": 3.46
+    },
+    {
+     "p": "pasos.",
+     "desde": 3.518,
+     "hasta": 4.087
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 4.249,
+     "hasta": 5.004
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: el cruce de r dos primas con la traza vertical. No es.",
+   "desde": 5.166,
+   "hasta": 10.054,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 5.166,
+     "hasta": 5.503
+    },
+    {
+     "p": "típico:",
+     "desde": 5.573,
+     "hasta": 6.095
+    },
+    {
+     "p": "el",
+     "desde": 6.235,
+     "hasta": 6.397
+    },
+    {
+     "p": "cruce",
+     "desde": 6.478,
+     "hasta": 6.803
+    },
+    {
+     "p": "de",
+     "desde": 6.873,
+     "hasta": 6.966
+    },
+    {
+     "p": "r",
+     "desde": 7.105,
+     "hasta": 7.163
+    },
+    {
+     "p": "dos",
+     "desde": 7.279,
+     "hasta": 7.442
+    },
+    {
+     "p": "primas",
+     "desde": 7.523,
+     "hasta": 7.86
+    },
+    {
+     "p": "con",
+     "desde": 7.93,
+     "hasta": 8.022
+    },
+    {
+     "p": "la",
+     "desde": 8.069,
+     "hasta": 8.139
+    },
+    {
+     "p": "traza",
+     "desde": 8.197,
+     "hasta": 8.499
+    },
+    {
+     "p": "vertical.",
+     "desde": 8.533,
+     "hasta": 9.172
+    },
+    {
+     "p": "No",
+     "desde": 9.485,
+     "hasta": 9.683
+    },
+    {
+     "p": "es.",
+     "desde": 9.741,
+     "hasta": 10.054
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: plano de canto por r; traza vertical sobre r dos primas.",
+   "desde": 10.252,
+   "hasta": 15.221,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 10.252,
+     "hasta": 10.6
+    },
+    {
+     "p": "uno:",
+     "desde": 10.681,
+     "hasta": 11.088
+    },
+    {
+     "p": "plano",
+     "desde": 11.227,
+     "hasta": 11.587
+    },
+    {
+     "p": "de",
+     "desde": 11.645,
+     "hasta": 11.714
+    },
+    {
+     "p": "canto",
+     "desde": 11.761,
+     "hasta": 12.063
+    },
+    {
+     "p": "por",
+     "desde": 12.121,
+     "hasta": 12.318
+    },
+    {
+     "p": "r;",
+     "desde": 12.481,
+     "hasta": 12.713
+    },
+    {
+     "p": "traza",
+     "desde": 12.829,
+     "hasta": 13.201
+    },
+    {
+     "p": "vertical",
+     "desde": 13.247,
+     "hasta": 13.7
+    },
+    {
+     "p": "sobre",
+     "desde": 13.769,
+     "hasta": 14.129
+    },
+    {
+     "p": "r",
+     "desde": 14.245,
+     "hasta": 14.292
+    },
+    {
+     "p": "dos",
+     "desde": 14.408,
+     "hasta": 14.571
+    },
+    {
+     "p": "primas.",
+     "desde": 14.629,
+     "hasta": 15.221
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: cruza trazas del mismo nombre; une en planta: i prima.",
+   "desde": 15.383,
+   "hasta": 20.549,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 15.383,
+     "hasta": 15.708
+    },
+    {
+     "p": "dos:",
+     "desde": 15.755,
+     "hasta": 16.184
+    },
+    {
+     "p": "cruza",
+     "desde": 16.347,
+     "hasta": 16.706
+    },
+    {
+     "p": "trazas",
+     "desde": 16.764,
+     "hasta": 17.159
+    },
+    {
+     "p": "del",
+     "desde": 17.229,
+     "hasta": 17.368
+    },
+    {
+     "p": "mismo",
+     "desde": 17.438,
+     "hasta": 17.728
+    },
+    {
+     "p": "nombre;",
+     "desde": 17.763,
+     "hasta": 18.262
+    },
+    {
+     "p": "une",
+     "desde": 18.46,
+     "hasta": 18.657
+    },
+    {
+     "p": "en",
+     "desde": 18.68,
+     "hasta": 18.738
+    },
+    {
+     "p": "planta:",
+     "desde": 18.819,
+     "hasta": 19.446
+    },
+    {
+     "p": "i",
+     "desde": 19.806,
+     "hasta": 19.922
+    },
+    {
+     "p": "prima.",
+     "desde": 19.992,
+     "hasta": 20.549
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: donde i prima corta a r prima, sube a r dos primas.",
+   "desde": 20.863,
+   "hasta": 25.925,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 20.863,
+     "hasta": 21.141
+    },
+    {
+     "p": "tres:",
+     "desde": 21.188,
+     "hasta": 21.734
+    },
+    {
+     "p": "donde",
+     "desde": 22.047,
+     "hasta": 22.372
+    },
+    {
+     "p": "i",
+     "desde": 22.442,
+     "hasta": 22.5
+    },
+    {
+     "p": "prima",
+     "desde": 22.581,
+     "hasta": 22.871
+    },
+    {
+     "p": "corta",
+     "desde": 22.929,
+     "hasta": 23.254
+    },
+    {
+     "p": "a",
+     "desde": 23.289,
+     "hasta": 23.313
+    },
+    {
+     "p": "r",
+     "desde": 23.475,
+     "hasta": 23.556
+    },
+    {
+     "p": "prima,",
+     "desde": 23.649,
+     "hasta": 24.195
+    },
+    {
+     "p": "sube",
+     "desde": 24.311,
+     "hasta": 24.636
+    },
+    {
+     "p": "a",
+     "desde": 24.694,
+     "hasta": 24.741
+    },
+    {
+     "p": "r",
+     "desde": 24.903,
+     "hasta": 24.984
+    },
+    {
+     "p": "dos",
+     "desde": 25.077,
+     "hasta": 25.251
+    },
+    {
+     "p": "primas.",
+     "desde": 25.333,
+     "hasta": 25.925
+    }
+   ]
+  },
+  {
+   "texto": "Truco: i dos primas es r dos primas; solo dibujas la planta.",
+   "desde": 26.285,
+   "hasta": 31.242,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 26.285,
+     "hasta": 26.83
+    },
+    {
+     "p": "i",
+     "desde": 27.028,
+     "hasta": 27.109
+    },
+    {
+     "p": "dos",
+     "desde": 27.179,
+     "hasta": 27.318
+    },
+    {
+     "p": "primas",
+     "desde": 27.388,
+     "hasta": 27.748
+    },
+    {
+     "p": "es",
+     "desde": 27.864,
+     "hasta": 28.038
+    },
+    {
+     "p": "r",
+     "desde": 28.456,
+     "hasta": 28.537
+    },
+    {
+     "p": "dos",
+     "desde": 28.653,
+     "hasta": 28.804
+    },
+    {
+     "p": "primas;",
+     "desde": 28.874,
+     "hasta": 29.489
+    },
+    {
+     "p": "solo",
+     "desde": 29.756,
+     "hasta": 30.0
+    },
+    {
+     "p": "dibujas",
+     "desde": 30.046,
+     "hasta": 30.429
+    },
+    {
+     "p": "la",
+     "desde": 30.499,
+     "hasta": 30.557
+    },
+    {
+     "p": "planta.",
+     "desde": 30.592,
+     "hasta": 31.242
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com te saca las trazas solo. Gratis.",
+   "desde": 31.509,
+   "hasta": 36.699,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 31.509,
+     "hasta": 31.672
+    },
+    {
+     "p": "modo",
+     "desde": 31.741,
+     "hasta": 31.962
+    },
+    {
+     "p": "diédrico",
+     "desde": 32.02,
+     "hasta": 32.577
+    },
+    {
+     "p": "de",
+     "desde": 32.635,
+     "hasta": 32.751
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 32.821,
+     "hasta": 33.518
+    },
+    {
+     "p": "punto",
+     "desde": 33.587,
+     "hasta": 33.854
+    },
+    {
+     "p": "com",
+     "desde": 33.912,
+     "hasta": 34.098
+    },
+    {
+     "p": "te",
+     "desde": 34.214,
+     "hasta": 34.342
+    },
+    {
+     "p": "saca",
+     "desde": 34.4,
+     "hasta": 34.667
+    },
+    {
+     "p": "las",
+     "desde": 34.714,
+     "hasta": 34.83
+    },
+    {
+     "p": "trazas",
+     "desde": 34.888,
+     "hasta": 35.26
+    },
+    {
+     "p": "solo.",
+     "desde": 35.283,
+     "hasta": 35.817
+    },
+    {
+     "p": "Gratis.",
+     "desde": 36.014,
+     "hasta": 36.699
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?",
+   "desde": 36.931,
+   "hasta": 40.96,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 36.931,
+     "hasta": 37.361
+    },
+    {
+     "p": "y",
+     "desde": 37.396,
+     "hasta": 37.419
+    },
+    {
+     "p": "comenta:",
+     "desde": 37.477,
+     "hasta": 38.069
+    },
+    {
+     "p": "¿qué",
+     "desde": 38.139,
+     "hasta": 38.417
+    },
+    {
+     "p": "paso",
+     "desde": 38.476,
+     "hasta": 38.731
+    },
+    {
+     "p": "te",
+     "desde": 38.777,
+     "hasta": 38.859
+    },
+    {
+     "p": "cuesta",
+     "desde": 38.893,
+     "hasta": 39.161
+    },
+    {
+     "p": "más?",
+     "desde": 39.195,
+     "hasta": 39.578
+    },
+    {
+     "p": "¿Qué",
+     "desde": 39.741,
+     "hasta": 39.985
+    },
+    {
+     "p": "tema",
+     "desde": 40.031,
+     "hasta": 40.229
+    },
+    {
+     "p": "quieres?",
+     "desde": 40.287,
+     "hasta": 40.96
+    }
+   ]
+  }
+ ]
+}
