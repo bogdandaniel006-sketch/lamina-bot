@@ -1347,5 +1347,20 @@
   "status": "PROCESSING_UPLOAD",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261229-1047-video",
+  "local_date": "2026-12-29",
+  "created_at": "2026-12-29T09:47:33+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "abatir_punto_diedrico",
+  "title": "Abatir un punto en diédrico, en 3 pasos",
+  "caption": "¿Te lías con los abatimientos en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone las trazas solo. Perpendicular a la charnela, paralela con la cota y giro con centro en M, en 3 pasos. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7724660074173597718",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
