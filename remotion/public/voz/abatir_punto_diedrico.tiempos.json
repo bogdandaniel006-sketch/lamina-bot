@@ -1,0 +1,551 @@
+{
+ "duracion": 42.168,
+ "frases": [
+  {
+   "texto": "¿Te lías con los abatimientos en diédrico? Tres pasos. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 4.737,
+   "palabras": [
+    {
+     "p": "¿Te",
+     "desde": 0.0,
+     "hasta": 0.197
+    },
+    {
+     "p": "lías",
+     "desde": 0.244,
+     "hasta": 0.499
+    },
+    {
+     "p": "con",
+     "desde": 0.557,
+     "hasta": 0.65
+    },
+    {
+     "p": "los",
+     "desde": 0.685,
+     "hasta": 0.813
+    },
+    {
+     "p": "abatimientos",
+     "desde": 0.871,
+     "hasta": 1.544
+    },
+    {
+     "p": "en",
+     "desde": 1.625,
+     "hasta": 1.718
+    },
+    {
+     "p": "diédrico?",
+     "desde": 1.788,
+     "hasta": 2.519
+    },
+    {
+     "p": "Tres",
+     "desde": 2.937,
+     "hasta": 3.204
+    },
+    {
+     "p": "pasos.",
+     "desde": 3.274,
+     "hasta": 3.913
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 4.075,
+     "hasta": 4.737
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: usar la cota como radio. Se queda corto.",
+   "desde": 4.853,
+   "hasta": 8.626,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.853,
+     "hasta": 5.201
+    },
+    {
+     "p": "típico:",
+     "desde": 5.283,
+     "hasta": 5.886
+    },
+    {
+     "p": "usar",
+     "desde": 6.002,
+     "hasta": 6.339
+    },
+    {
+     "p": "la",
+     "desde": 6.409,
+     "hasta": 6.478
+    },
+    {
+     "p": "cota",
+     "desde": 6.536,
+     "hasta": 6.769
+    },
+    {
+     "p": "como",
+     "desde": 6.815,
+     "hasta": 6.966
+    },
+    {
+     "p": "radio.",
+     "desde": 7.024,
+     "hasta": 7.558
+    },
+    {
+     "p": "Se",
+     "desde": 7.755,
+     "hasta": 7.86
+    },
+    {
+     "p": "queda",
+     "desde": 7.906,
+     "hasta": 8.092
+    },
+    {
+     "p": "corto.",
+     "desde": 8.139,
+     "hasta": 8.626
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: por A prima, perpendicular a la charnela, alfa prima. Corta en M.",
+   "desde": 8.986,
+   "hasta": 14.849,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 8.986,
+     "hasta": 9.276
+    },
+    {
+     "p": "uno:",
+     "desde": 9.358,
+     "hasta": 9.776
+    },
+    {
+     "p": "por",
+     "desde": 9.973,
+     "hasta": 10.159
+    },
+    {
+     "p": "A",
+     "desde": 10.205,
+     "hasta": 10.228
+    },
+    {
+     "p": "prima,",
+     "desde": 10.275,
+     "hasta": 10.693
+    },
+    {
+     "p": "perpendicular",
+     "desde": 10.751,
+     "hasta": 11.494
+    },
+    {
+     "p": "a",
+     "desde": 11.552,
+     "hasta": 11.575
+    },
+    {
+     "p": "la",
+     "desde": 11.622,
+     "hasta": 11.703
+    },
+    {
+     "p": "charnela,",
+     "desde": 11.773,
+     "hasta": 12.539
+    },
+    {
+     "p": "alfa",
+     "desde": 12.678,
+     "hasta": 13.096
+    },
+    {
+     "p": "prima.",
+     "desde": 13.142,
+     "hasta": 13.7
+    },
+    {
+     "p": "Corta",
+     "desde": 13.897,
+     "hasta": 14.303
+    },
+    {
+     "p": "en",
+     "desde": 14.338,
+     "hasta": 14.431
+    },
+    {
+     "p": "M.",
+     "desde": 14.489,
+     "hasta": 14.849
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: por A prima, paralela a la charnela; lleva ahí la cota de A.",
+   "desde": 15.116,
+   "hasta": 20.097,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 15.116,
+     "hasta": 15.488
+    },
+    {
+     "p": "dos:",
+     "desde": 15.534,
+     "hasta": 16.01
+    },
+    {
+     "p": "por",
+     "desde": 16.126,
+     "hasta": 16.277
+    },
+    {
+     "p": "A",
+     "desde": 16.324,
+     "hasta": 16.347
+    },
+    {
+     "p": "prima,",
+     "desde": 16.382,
+     "hasta": 16.881
+    },
+    {
+     "p": "paralela",
+     "desde": 17.02,
+     "hasta": 17.531
+    },
+    {
+     "p": "a",
+     "desde": 17.555,
+     "hasta": 17.578
+    },
+    {
+     "p": "la",
+     "desde": 17.636,
+     "hasta": 17.717
+    },
+    {
+     "p": "charnela;",
+     "desde": 17.775,
+     "hasta": 18.437
+    },
+    {
+     "p": "lleva",
+     "desde": 18.6,
+     "hasta": 18.925
+    },
+    {
+     "p": "ahí",
+     "desde": 18.948,
+     "hasta": 19.122
+    },
+    {
+     "p": "la",
+     "desde": 19.215,
+     "hasta": 19.273
+    },
+    {
+     "p": "cota",
+     "desde": 19.343,
+     "hasta": 19.621
+    },
+    {
+     "p": "de",
+     "desde": 19.668,
+     "hasta": 19.772
+    },
+    {
+     "p": "A.",
+     "desde": 19.842,
+     "hasta": 20.097
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: centro en M, gira esa marca hasta la perpendicular: A abatido.",
+   "desde": 20.585,
+   "hasta": 26.599,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 20.585,
+     "hasta": 20.887
+    },
+    {
+     "p": "tres:",
+     "desde": 20.933,
+     "hasta": 21.444
+    },
+    {
+     "p": "centro",
+     "desde": 21.932,
+     "hasta": 22.361
+    },
+    {
+     "p": "en",
+     "desde": 22.396,
+     "hasta": 22.501
+    },
+    {
+     "p": "M,",
+     "desde": 22.617,
+     "hasta": 22.977
+    },
+    {
+     "p": "gira",
+     "desde": 23.174,
+     "hasta": 23.441
+    },
+    {
+     "p": "esa",
+     "desde": 23.476,
+     "hasta": 23.65
+    },
+    {
+     "p": "marca",
+     "desde": 23.696,
+     "hasta": 23.952
+    },
+    {
+     "p": "hasta",
+     "desde": 23.975,
+     "hasta": 24.184
+    },
+    {
+     "p": "la",
+     "desde": 24.23,
+     "hasta": 24.288
+    },
+    {
+     "p": "perpendicular:",
+     "desde": 24.323,
+     "hasta": 25.182
+    },
+    {
+     "p": "A",
+     "desde": 25.763,
+     "hasta": 25.879
+    },
+    {
+     "p": "abatido.",
+     "desde": 25.914,
+     "hasta": 26.599
+    }
+   ]
+  },
+  {
+   "texto": "Truco: A abatido queda más lejos de la charnela que A prima.",
+   "desde": 27.017,
+   "hasta": 31.417,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 27.017,
+     "hasta": 27.597
+    },
+    {
+     "p": "A",
+     "desde": 27.864,
+     "hasta": 27.957
+    },
+    {
+     "p": "abatido",
+     "desde": 28.015,
+     "hasta": 28.491
+    },
+    {
+     "p": "queda",
+     "desde": 28.549,
+     "hasta": 28.747
+    },
+    {
+     "p": "más",
+     "desde": 28.793,
+     "hasta": 28.956
+    },
+    {
+     "p": "lejos",
+     "desde": 29.037,
+     "hasta": 29.339
+    },
+    {
+     "p": "de",
+     "desde": 29.385,
+     "hasta": 29.443
+    },
+    {
+     "p": "la",
+     "desde": 29.501,
+     "hasta": 29.571
+    },
+    {
+     "p": "charnela",
+     "desde": 29.617,
+     "hasta": 30.198
+    },
+    {
+     "p": "que",
+     "desde": 30.558,
+     "hasta": 30.72
+    },
+    {
+     "p": "A",
+     "desde": 30.802,
+     "hasta": 30.825
+    },
+    {
+     "p": "prima.",
+     "desde": 30.883,
+     "hasta": 31.417
+    }
+   ]
+  },
+  {
+   "texto": "El modo diédrico de danidemiguel punto com te pone las trazas solo. Gratis.",
+   "desde": 31.835,
+   "hasta": 37.57,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 31.835,
+     "hasta": 31.997
+    },
+    {
+     "p": "modo",
+     "desde": 32.056,
+     "hasta": 32.276
+    },
+    {
+     "p": "diédrico",
+     "desde": 32.346,
+     "hasta": 32.88
+    },
+    {
+     "p": "de",
+     "desde": 32.938,
+     "hasta": 33.031
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 33.112,
+     "hasta": 33.994
+    },
+    {
+     "p": "punto",
+     "desde": 34.354,
+     "hasta": 34.703
+    },
+    {
+     "p": "com",
+     "desde": 34.772,
+     "hasta": 35.016
+    },
+    {
+     "p": "te",
+     "desde": 35.155,
+     "hasta": 35.295
+    },
+    {
+     "p": "pone",
+     "desde": 35.341,
+     "hasta": 35.539
+    },
+    {
+     "p": "las",
+     "desde": 35.597,
+     "hasta": 35.724
+    },
+    {
+     "p": "trazas",
+     "desde": 35.771,
+     "hasta": 36.165
+    },
+    {
+     "p": "solo.",
+     "desde": 36.2,
+     "hasta": 36.699
+    },
+    {
+     "p": "Gratis.",
+     "desde": 36.862,
+     "hasta": 37.57
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?",
+   "desde": 37.93,
+   "hasta": 42.168,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 37.93,
+     "hasta": 38.325
+    },
+    {
+     "p": "y",
+     "desde": 38.371,
+     "hasta": 38.395
+    },
+    {
+     "p": "comenta:",
+     "desde": 38.441,
+     "hasta": 39.021
+    },
+    {
+     "p": "¿qué",
+     "desde": 39.254,
+     "hasta": 39.497
+    },
+    {
+     "p": "paso",
+     "desde": 39.556,
+     "hasta": 39.823
+    },
+    {
+     "p": "te",
+     "desde": 39.881,
+     "hasta": 39.95
+    },
+    {
+     "p": "cuesta",
+     "desde": 39.985,
+     "hasta": 40.264
+    },
+    {
+     "p": "más?",
+     "desde": 40.31,
+     "hasta": 40.658
+    },
+    {
+     "p": "¿Qué",
+     "desde": 40.821,
+     "hasta": 41.111
+    },
+    {
+     "p": "tema",
+     "desde": 41.169,
+     "hasta": 41.378
+    },
+    {
+     "p": "quieres?",
+     "desde": 41.436,
+     "hasta": 42.168
+    }
+   ]
+  }
+ ]
+}
