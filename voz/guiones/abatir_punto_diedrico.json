@@ -1,0 +1,19 @@
+{
+  "titulo": "Abatir un punto en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "web": true,
+  "estilo_visual": "v3",
+  "descripcion_tiktok": "¿Te lías con los abatimientos en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone las trazas solo. Perpendicular a la charnela, paralela con la cota y giro con centro en M, en 3 pasos. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Te lías con los abatimientos en diédrico? Tres pasos. Guárdalo.",
+    "Error típico: usar la cota como radio. Se queda corto.",
+    "Paso uno: por A prima, perpendicular a la charnela, alfa prima. Corta en M.",
+    "Paso dos: por A prima, paralela a la charnela; lleva ahí la cota de A.",
+    "Paso tres: centro en M, gira esa marca hasta la perpendicular: A abatido.",
+    "Truco: A abatido queda más lejos de la charnela que A prima.",
+    "El modo diédrico de danidemiguel punto com te pone las trazas solo. Gratis.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}
