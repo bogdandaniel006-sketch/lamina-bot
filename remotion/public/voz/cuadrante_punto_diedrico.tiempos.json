@@ -1,0 +1,551 @@
+{
+ "duracion": 49.413,
+ "frases": [
+  {
+   "texto": "¿Te lías leyendo un punto en diédrico? Tres pasos. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 4.772,
+   "palabras": [
+    {
+     "p": "¿Te",
+     "desde": 0.0,
+     "hasta": 0.163
+    },
+    {
+     "p": "lías",
+     "desde": 0.209,
+     "hasta": 0.534
+    },
+    {
+     "p": "leyendo",
+     "desde": 0.65,
+     "hasta": 1.068
+    },
+    {
+     "p": "un",
+     "desde": 1.103,
+     "hasta": 1.161
+    },
+    {
+     "p": "punto",
+     "desde": 1.231,
+     "hasta": 1.556
+    },
+    {
+     "p": "en",
+     "desde": 1.614,
+     "hasta": 1.695
+    },
+    {
+     "p": "diédrico?",
+     "desde": 1.753,
+     "hasta": 2.519
+    },
+    {
+     "p": "Tres",
+     "desde": 2.879,
+     "hasta": 3.181
+    },
+    {
+     "p": "pasos.",
+     "desde": 3.251,
+     "hasta": 3.889
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 4.052,
+     "hasta": 4.772
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: creer que debajo de la línea de tierra es negativo. En planta, delante.",
+   "desde": 4.911,
+   "hasta": 10.484,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.911,
+     "hasta": 5.283
+    },
+    {
+     "p": "típico:",
+     "desde": 5.364,
+     "hasta": 6.107
+    },
+    {
+     "p": "creer",
+     "desde": 6.304,
+     "hasta": 6.594
+    },
+    {
+     "p": "que",
+     "desde": 6.676,
+     "hasta": 6.745
+    },
+    {
+     "p": "debajo",
+     "desde": 6.803,
+     "hasta": 7.129
+    },
+    {
+     "p": "de",
+     "desde": 7.187,
+     "hasta": 7.245
+    },
+    {
+     "p": "la",
+     "desde": 7.291,
+     "hasta": 7.361
+    },
+    {
+     "p": "línea",
+     "desde": 7.407,
+     "hasta": 7.663
+    },
+    {
+     "p": "de",
+     "desde": 7.709,
+     "hasta": 7.779
+    },
+    {
+     "p": "tierra",
+     "desde": 7.825,
+     "hasta": 8.115
+    },
+    {
+     "p": "es",
+     "desde": 8.162,
+     "hasta": 8.231
+    },
+    {
+     "p": "negativo.",
+     "desde": 8.313,
+     "hasta": 9.079
+    },
+    {
+     "p": "En",
+     "desde": 9.311,
+     "hasta": 9.427
+    },
+    {
+     "p": "planta,",
+     "desde": 9.474,
+     "hasta": 9.81
+    },
+    {
+     "p": "delante.",
+     "desde": 9.834,
+     "hasta": 10.484
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: cota, de P dos primas a la línea. Arriba, positiva.",
+   "desde": 10.716,
+   "hasta": 15.534,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 10.716,
+     "hasta": 11.029
+    },
+    {
+     "p": "uno:",
+     "desde": 11.099,
+     "hasta": 11.54
+    },
+    {
+     "p": "cota,",
+     "desde": 11.738,
+     "hasta": 12.283
+    },
+    {
+     "p": "de",
+     "desde": 12.423,
+     "hasta": 12.516
+    },
+    {
+     "p": "P",
+     "desde": 12.597,
+     "hasta": 12.666
+    },
+    {
+     "p": "dos",
+     "desde": 12.829,
+     "hasta": 12.992
+    },
+    {
+     "p": "primas",
+     "desde": 13.073,
+     "hasta": 13.41
+    },
+    {
+     "p": "a",
+     "desde": 13.491,
+     "hasta": 13.514
+    },
+    {
+     "p": "la",
+     "desde": 13.56,
+     "hasta": 13.63
+    },
+    {
+     "p": "línea.",
+     "desde": 13.665,
+     "hasta": 14.199
+    },
+    {
+     "p": "Arriba,",
+     "desde": 14.362,
+     "hasta": 14.768
+    },
+    {
+     "p": "positiva.",
+     "desde": 14.791,
+     "hasta": 15.534
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: alejamiento, de P prima a la línea. Abajo, positivo.",
+   "desde": 15.697,
+   "hasta": 21.502,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 15.697,
+     "hasta": 15.999
+    },
+    {
+     "p": "dos:",
+     "desde": 16.045,
+     "hasta": 16.463
+    },
+    {
+     "p": "alejamiento,",
+     "desde": 16.603,
+     "hasta": 17.613
+    },
+    {
+     "p": "de",
+     "desde": 17.81,
+     "hasta": 17.915
+    },
+    {
+     "p": "P",
+     "desde": 17.984,
+     "hasta": 18.065
+    },
+    {
+     "p": "prima",
+     "desde": 18.205,
+     "hasta": 18.542
+    },
+    {
+     "p": "a",
+     "desde": 18.588,
+     "hasta": 18.611
+    },
+    {
+     "p": "la",
+     "desde": 18.669,
+     "hasta": 18.75
+    },
+    {
+     "p": "línea.",
+     "desde": 18.797,
+     "hasta": 19.354
+    },
+    {
+     "p": "Abajo,",
+     "desde": 19.668,
+     "hasta": 20.457
+    },
+    {
+     "p": "positivo.",
+     "desde": 20.62,
+     "hasta": 21.502
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: dos positivos, primer cuadrante; dos negativos, tercero. Mezclados: cota positiva, segundo; negativa, cuarto.",
+   "desde": 21.816,
+   "hasta": 33.008,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 21.816,
+     "hasta": 22.106
+    },
+    {
+     "p": "tres:",
+     "desde": 22.164,
+     "hasta": 22.686
+    },
+    {
+     "p": "dos",
+     "desde": 22.918,
+     "hasta": 23.104
+    },
+    {
+     "p": "positivos,",
+     "desde": 23.174,
+     "hasta": 23.975
+    },
+    {
+     "p": "primer",
+     "desde": 24.138,
+     "hasta": 24.474
+    },
+    {
+     "p": "cuadrante;",
+     "desde": 24.532,
+     "hasta": 25.229
+    },
+    {
+     "p": "dos",
+     "desde": 25.542,
+     "hasta": 25.74
+    },
+    {
+     "p": "negativos,",
+     "desde": 25.821,
+     "hasta": 26.576
+    },
+    {
+     "p": "tercero.",
+     "desde": 26.738,
+     "hasta": 27.539
+    },
+    {
+     "p": "Mezclados:",
+     "desde": 27.899,
+     "hasta": 28.828
+    },
+    {
+     "p": "cota",
+     "desde": 29.06,
+     "hasta": 29.327
+    },
+    {
+     "p": "positiva,",
+     "desde": 29.374,
+     "hasta": 30.163
+    },
+    {
+     "p": "segundo;",
+     "desde": 30.326,
+     "hasta": 31.104
+    },
+    {
+     "p": "negativa,",
+     "desde": 31.301,
+     "hasta": 32.125
+    },
+    {
+     "p": "cuarto.",
+     "desde": 32.288,
+     "hasta": 33.008
+    }
+   ]
+  },
+  {
+   "texto": "Truco: si las dos proyecciones coinciden, está en el segundo bisector.",
+   "desde": 33.495,
+   "hasta": 38.256,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 33.495,
+     "hasta": 34.192
+    },
+    {
+     "p": "si",
+     "desde": 34.354,
+     "hasta": 34.459
+    },
+    {
+     "p": "las",
+     "desde": 34.528,
+     "hasta": 34.668
+    },
+    {
+     "p": "dos",
+     "desde": 34.714,
+     "hasta": 34.854
+    },
+    {
+     "p": "proyecciones",
+     "desde": 34.923,
+     "hasta": 35.574
+    },
+    {
+     "p": "coinciden,",
+     "desde": 35.62,
+     "hasta": 36.34
+    },
+    {
+     "p": "está",
+     "desde": 36.502,
+     "hasta": 36.804
+    },
+    {
+     "p": "en",
+     "desde": 36.851,
+     "hasta": 36.909
+    },
+    {
+     "p": "el",
+     "desde": 36.99,
+     "hasta": 37.048
+    },
+    {
+     "p": "segundo",
+     "desde": 37.106,
+     "hasta": 37.478
+    },
+    {
+     "p": "bisector.",
+     "desde": 37.524,
+     "hasta": 38.256
+    }
+   ]
+  },
+  {
+   "texto": "Practícalo en danidemiguel punto com: el modo diédrico pone la línea de tierra.",
+   "desde": 38.674,
+   "hasta": 44.537,
+   "palabras": [
+    {
+     "p": "Practícalo",
+     "desde": 38.674,
+     "hasta": 39.3
+    },
+    {
+     "p": "en",
+     "desde": 39.347,
+     "hasta": 39.417
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 39.498,
+     "hasta": 40.16
+    },
+    {
+     "p": "punto",
+     "desde": 40.241,
+     "hasta": 40.566
+    },
+    {
+     "p": "com:",
+     "desde": 40.636,
+     "hasta": 41.123
+    },
+    {
+     "p": "el",
+     "desde": 41.483,
+     "hasta": 41.646
+    },
+    {
+     "p": "modo",
+     "desde": 41.715,
+     "hasta": 41.971
+    },
+    {
+     "p": "diédrico",
+     "desde": 42.04,
+     "hasta": 42.633
+    },
+    {
+     "p": "pone",
+     "desde": 42.946,
+     "hasta": 43.294
+    },
+    {
+     "p": "la",
+     "desde": 43.341,
+     "hasta": 43.422
+    },
+    {
+     "p": "línea",
+     "desde": 43.468,
+     "hasta": 43.805
+    },
+    {
+     "p": "de",
+     "desde": 43.852,
+     "hasta": 43.921
+    },
+    {
+     "p": "tierra.",
+     "desde": 43.968,
+     "hasta": 44.537
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?",
+   "desde": 44.955,
+   "hasta": 49.413,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 44.955,
+     "hasta": 45.465
+    },
+    {
+     "p": "y",
+     "desde": 45.523,
+     "hasta": 45.558
+    },
+    {
+     "p": "comenta:",
+     "desde": 45.628,
+     "hasta": 46.371
+    },
+    {
+     "p": "¿qué",
+     "desde": 46.568,
+     "hasta": 46.835
+    },
+    {
+     "p": "paso",
+     "desde": 46.905,
+     "hasta": 47.184
+    },
+    {
+     "p": "te",
+     "desde": 47.23,
+     "hasta": 47.311
+    },
+    {
+     "p": "cuesta",
+     "desde": 47.358,
+     "hasta": 47.636
+    },
+    {
+     "p": "más?",
+     "desde": 47.683,
+     "hasta": 48.066
+    },
+    {
+     "p": "¿Qué",
+     "desde": 48.229,
+     "hasta": 48.484
+    },
+    {
+     "p": "tema",
+     "desde": 48.542,
+     "hasta": 48.739
+    },
+    {
+     "p": "quieres?",
+     "desde": 48.786,
+     "hasta": 49.413
+    }
+   ]
+  }
+ ]
+}
