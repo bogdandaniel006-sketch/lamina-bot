@@ -1370,5 +1370,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20261230-1048-video",
+  "local_date": "2026-12-30",
+  "created_at": "2026-12-30T09:48:29+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "cuadrante_punto_diedrico",
+  "title": "Leer un punto en diédrico: cota, alejamiento y cuadrante, en 3 pasos",
+  "caption": "¿Te lías leyendo un punto en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone la línea de tierra solo. Cota, alejamiento y cuadrante en 3 pasos (y el truco del segundo bisector). Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7725031395877292054",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
