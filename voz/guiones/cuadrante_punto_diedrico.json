@@ -1,0 +1,19 @@
+{
+  "titulo": "Leer un punto en diédrico: cota, alejamiento y cuadrante, en 3 pasos",
+  "tipo": "guia",
+  "web": true,
+  "estilo_visual": "v3",
+  "descripcion_tiktok": "¿Te lías leyendo un punto en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone la línea de tierra solo. Cota, alejamiento y cuadrante en 3 pasos (y el truco del segundo bisector). Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Te lías leyendo un punto en diédrico? Tres pasos. Guárdalo.",
+    "Error típico: creer que debajo de la línea de tierra es negativo. En planta, delante.",
+    "Paso uno: cota, de P dos primas a la línea. Arriba, positiva.",
+    "Paso dos: alejamiento, de P prima a la línea. Abajo, positivo.",
+    "Paso tres: dos positivos, primer cuadrante; dos negativos, tercero. Mezclados: cota positiva, segundo; negativa, cuarto.",
+    "Truco: si las dos proyecciones coinciden, está en el segundo bisector.",
+    "Practícalo en danidemiguel punto com: el modo diédrico pone la línea de tierra.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Qué tema quieres?"
+  ]
+}

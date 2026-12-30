@@ -835,12 +835,15 @@ export const SubtitulosV3: React.FC<{ frases: FraseVoz[]; destacar?: string[] }>
  * sus colores, y los personajes hechos de otra manera»). Dibujo plano y moderno: sin contorno negro, formas redondeadas,
  * ropa en azules y blancos, cara sencilla (ojos de punto, cejas, mejillas). Origen en los pies; mide ~560 a escala 1.
  * ------------------------------------------------------------------------------------------------------------------ */
-export type TipoV3 = "lucia" | "marco" | "profe" | "nora";
+export type TipoV3 = "lucia" | "marco" | "profe" | "nora" | "hugo" | "abuela";
 const ESTILOS_V3: Record<TipoV3, { piel: string; pelo: string; camisa: string; detalle: string; pantalon: string; zapato: string }> = {
   lucia: { piel: "#f2c7a5", pelo: "#3b2a24", camisa: "#1f96f3", detalle: "#ffffff", pantalon: "#1d3557", zapato: "#ffffff" },
   marco: { piel: "#c98f65", pelo: "#1c1c24", camisa: "#ffffff", detalle: "#1f96f3", pantalon: "#5c6b80", zapato: "#1d3557" },
   profe: { piel: "#e8b894", pelo: "#b8bfc9", camisa: "#1d3557", detalle: "#74c0fc", pantalon: "#2b3a52", zapato: "#14213d" },
   nora: { piel: "#8d5a3b", pelo: "#14110f", camisa: "#74c0fc", detalle: "#1167b1", pantalon: "#ffffff", zapato: "#1f96f3" },
+  // añadidos el 30-dic-2026: Hugo (sudadera marino con capucha, flequillo) y la abuela (rebeca azul, moño blanco)
+  hugo: { piel: "#f0c29e", pelo: "#6b4a2f", camisa: "#1d4e89", detalle: "#ffffff", pantalon: "#9fb3c8", zapato: "#ffffff" },
+  abuela: { piel: "#f1cfb4", pelo: "#e3e8ef", camisa: "#3b82c4", detalle: "#ffffff", pantalon: "#1d3557", zapato: "#5c6b80" },
 };
 
 export const PersonajeV3: React.FC<{
@@ -894,16 +897,21 @@ export const PersonajeV3: React.FC<{
         {tipo === "marco" && <g><path d="M-30,-376 L0,-340 L30,-376" fill="none" stroke={c.detalle} strokeWidth={9} /><rect x={-55} y={-290} width={110} height={26} rx={13} fill={c.detalle} /></g>}
         {tipo === "profe" && <g><path d="M-26,-376 L0,-300 L26,-376 Z" fill="#ffffff" /><path d="M0,-350 L-10,-300 L0,-280 L10,-300 Z" fill={c.detalle} /></g>}
         {tipo === "nora" && <path d="M-80,-250 H84" stroke={c.detalle} strokeWidth={22} />}
+        {tipo === "hugo" && <g><path d="M-56,-378 Q0,-404 56,-378 Q34,-346 0,-348 Q-34,-346 -56,-378 Z" fill="#163e6e" /><path d="M-14,-350 v48 M14,-350 v48" stroke={c.detalle} strokeWidth={6} strokeLinecap="round" /><rect x={-56} y={-250} width={112} height={56} rx={20} fill="#163e6e" /></g>}
+        {tipo === "abuela" && <g><path d="M-30,-376 L0,-330 L30,-376 Z" fill="#ffffff" />{[-300, -260, -220].map((yb) => <circle key={yb} cx={0} cy={yb} r={7} fill={c.detalle} />)}<path d="M-82,-190 H86" stroke="#2f6fae" strokeWidth={14} /></g>}
         {/* cabeza */}
         <g transform="translate(0,-440)">
           <rect x={-18} y={40} width={36} height={40} fill={c.piel} />
           {tipo === "lucia" && <path d="M40,-40 Q110,-10 90,70 Q80,20 50,0 Z" fill={c.pelo} />}
           {tipo === "nora" && <circle cx={0} cy={-50} r={74} fill={c.pelo} />}
+          {tipo === "abuela" && <circle cx={-6} cy={-80} r={36} fill={c.pelo} />}
           <circle cx={0} cy={0} r={70} fill={c.piel} />
           {tipo === "lucia" && <path d="M-72,6 Q-80,-78 0,-78 Q76,-78 72,0 Q40,-40 -10,-36 Q-50,-30 -72,6 Z" fill={c.pelo} />}
           {tipo === "marco" && <path d="M-72,-4 Q-86,-60 -40,-74 Q-20,-96 10,-82 Q50,-96 66,-60 Q86,-40 72,-6 Q60,-40 30,-44 Q-20,-30 -72,-4 Z" fill={c.pelo} />}
           {tipo === "profe" && <g><path d="M-72,-6 Q-70,-50 -40,-62 L-58,-4 Z M72,-6 Q70,-50 40,-62 L58,-4 Z" fill={c.pelo} /><circle cx={-26} cy={-6} r={20} fill="none" stroke={V3.tinta} strokeWidth={5} /><circle cx={30} cy={-6} r={20} fill="none" stroke={V3.tinta} strokeWidth={5} /><path d="M-6,-6 h16" stroke={V3.tinta} strokeWidth={5} /></g>}
           {tipo === "nora" && <path d="M-70,-10 Q-60,-70 0,-72 Q60,-70 70,-10 Q30,-46 -70,-10 Z" fill={c.pelo} />}
+          {tipo === "hugo" && <path d="M-72,-2 Q-80,-74 0,-78 Q74,-76 72,-4 Q62,-30 34,-34 L14,-18 L-4,-34 Q-40,-32 -72,-2 Z" fill={c.pelo} />}
+          {tipo === "abuela" && <path d="M-72,4 Q-78,-72 0,-74 Q78,-72 72,4 Q64,-36 0,-44 Q-64,-36 -72,4 Z" fill={c.pelo} />}
           {/* cara (mira hacia +x) */}
           {parpadeo
             ? <path d="M-34,-4 h16 M24,-4 h16" stroke={V3.tinta} strokeWidth={5} strokeLinecap="round" />
