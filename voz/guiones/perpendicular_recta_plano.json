@@ -1,0 +1,19 @@
+{
+  "titulo": "Recta perpendicular a un plano en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "web": true,
+  "estilo_visual": "v3",
+  "descripcion_tiktok": "¿Te piden una recta perpendicular a un plano en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te nombra las trazas solo. Cada proyección, perpendicular a su traza, y el pie con un plano de canto. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Una recta perpendicular a un plano en diédrico? Tres pasos. Guárdalo.",
+    "Error típico: hacerla perpendicular a la línea de tierra. Es a las trazas.",
+    "Paso uno: por P dos primas, erre dos primas perpendicular a la traza vertical.",
+    "Paso dos: por P prima, erre prima perpendicular a la traza horizontal.",
+    "Paso tres: el pie, con un plano de canto por erre e intersección.",
+    "Truco: la de máxima pendiente solo es perpendicular en planta; esta, en las dos.",
+    "En danidemiguel punto com, el modo diédrico nombra las trazas solo.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres?"
+  ]
+}
