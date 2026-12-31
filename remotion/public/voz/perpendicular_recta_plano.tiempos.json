@@ -1,0 +1,561 @@
+{
+ "duracion": 45.047,
+ "frases": [
+  {
+   "texto": "¿Una recta perpendicular a un plano en diédrico? Tres pasos. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 5.108,
+   "palabras": [
+    {
+     "p": "¿Una",
+     "desde": 0.0,
+     "hasta": 0.302
+    },
+    {
+     "p": "recta",
+     "desde": 0.418,
+     "hasta": 0.813
+    },
+    {
+     "p": "perpendicular",
+     "desde": 0.871,
+     "hasta": 1.625
+    },
+    {
+     "p": "a",
+     "desde": 1.672,
+     "hasta": 1.695
+    },
+    {
+     "p": "un",
+     "desde": 1.765,
+     "hasta": 1.834
+    },
+    {
+     "p": "plano",
+     "desde": 1.904,
+     "hasta": 2.194
+    },
+    {
+     "p": "en",
+     "desde": 2.229,
+     "hasta": 2.276
+    },
+    {
+     "p": "diédrico?",
+     "desde": 2.345,
+     "hasta": 3.007
+    },
+    {
+     "p": "Tres",
+     "desde": 3.274,
+     "hasta": 3.576
+    },
+    {
+     "p": "pasos.",
+     "desde": 3.634,
+     "hasta": 4.249
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 4.481,
+     "hasta": 5.108
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: hacerla perpendicular a la línea de tierra. Es a las trazas.",
+   "desde": 5.271,
+   "hasta": 10.762,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 5.271,
+     "hasta": 5.619
+    },
+    {
+     "p": "típico:",
+     "desde": 5.7,
+     "hasta": 6.293
+    },
+    {
+     "p": "hacerla",
+     "desde": 6.525,
+     "hasta": 6.989
+    },
+    {
+     "p": "perpendicular",
+     "desde": 7.047,
+     "hasta": 7.802
+    },
+    {
+     "p": "a",
+     "desde": 7.999,
+     "hasta": 8.092
+    },
+    {
+     "p": "la",
+     "desde": 8.162,
+     "hasta": 8.243
+    },
+    {
+     "p": "línea",
+     "desde": 8.301,
+     "hasta": 8.673
+    },
+    {
+     "p": "de",
+     "desde": 8.731,
+     "hasta": 8.8
+    },
+    {
+     "p": "tierra.",
+     "desde": 8.858,
+     "hasta": 9.369
+    },
+    {
+     "p": "Es",
+     "desde": 9.683,
+     "hasta": 9.88
+    },
+    {
+     "p": "a",
+     "desde": 9.938,
+     "hasta": 9.961
+    },
+    {
+     "p": "las",
+     "desde": 10.008,
+     "hasta": 10.124
+    },
+    {
+     "p": "trazas.",
+     "desde": 10.17,
+     "hasta": 10.762
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: por P dos primas, erre dos primas perpendicular a la traza vertical.",
+   "desde": 11.029,
+   "hasta": 17.183,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 11.029,
+     "hasta": 11.355
+    },
+    {
+     "p": "uno:",
+     "desde": 11.436,
+     "hasta": 11.831
+    },
+    {
+     "p": "por",
+     "desde": 11.97,
+     "hasta": 12.19
+    },
+    {
+     "p": "P",
+     "desde": 12.307,
+     "hasta": 12.388
+    },
+    {
+     "p": "dos",
+     "desde": 12.748,
+     "hasta": 12.98
+    },
+    {
+     "p": "primas,",
+     "desde": 13.05,
+     "hasta": 13.665
+    },
+    {
+     "p": "erre",
+     "desde": 13.897,
+     "hasta": 14.211
+    },
+    {
+     "p": "dos",
+     "desde": 14.257,
+     "hasta": 14.42
+    },
+    {
+     "p": "primas",
+     "desde": 14.478,
+     "hasta": 14.838
+    },
+    {
+     "p": "perpendicular",
+     "desde": 14.907,
+     "hasta": 15.662
+    },
+    {
+     "p": "a",
+     "desde": 15.824,
+     "hasta": 15.906
+    },
+    {
+     "p": "la",
+     "desde": 15.975,
+     "hasta": 16.057
+    },
+    {
+     "p": "traza",
+     "desde": 16.126,
+     "hasta": 16.475
+    },
+    {
+     "p": "vertical.",
+     "desde": 16.521,
+     "hasta": 17.183
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: por P prima, erre prima perpendicular a la traza horizontal.",
+   "desde": 17.601,
+   "hasta": 22.918,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 17.601,
+     "hasta": 17.926
+    },
+    {
+     "p": "dos:",
+     "desde": 17.984,
+     "hasta": 18.402
+    },
+    {
+     "p": "por",
+     "desde": 18.599,
+     "hasta": 18.785
+    },
+    {
+     "p": "P",
+     "desde": 18.866,
+     "hasta": 18.924
+    },
+    {
+     "p": "prima,",
+     "desde": 19.041,
+     "hasta": 19.586
+    },
+    {
+     "p": "erre",
+     "desde": 19.818,
+     "hasta": 20.167
+    },
+    {
+     "p": "prima",
+     "desde": 20.248,
+     "hasta": 20.596
+    },
+    {
+     "p": "perpendicular",
+     "desde": 20.678,
+     "hasta": 21.455
+    },
+    {
+     "p": "a",
+     "desde": 21.514,
+     "hasta": 21.537
+    },
+    {
+     "p": "la",
+     "desde": 21.583,
+     "hasta": 21.653
+    },
+    {
+     "p": "traza",
+     "desde": 21.711,
+     "hasta": 22.036
+    },
+    {
+     "p": "horizontal.",
+     "desde": 22.059,
+     "hasta": 22.918
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: el pie, con un plano de canto por erre e intersección.",
+   "desde": 23.232,
+   "hasta": 28.271,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 23.232,
+     "hasta": 23.58
+    },
+    {
+     "p": "tres:",
+     "desde": 23.638,
+     "hasta": 24.195
+    },
+    {
+     "p": "el",
+     "desde": 24.509,
+     "hasta": 24.625
+    },
+    {
+     "p": "pie,",
+     "desde": 24.695,
+     "hasta": 25.113
+    },
+    {
+     "p": "con",
+     "desde": 25.275,
+     "hasta": 25.403
+    },
+    {
+     "p": "un",
+     "desde": 25.461,
+     "hasta": 25.507
+    },
+    {
+     "p": "plano",
+     "desde": 25.554,
+     "hasta": 25.821
+    },
+    {
+     "p": "de",
+     "desde": 25.867,
+     "hasta": 25.937
+    },
+    {
+     "p": "canto",
+     "desde": 25.983,
+     "hasta": 26.297
+    },
+    {
+     "p": "por",
+     "desde": 26.366,
+     "hasta": 26.517
+    },
+    {
+     "p": "erre",
+     "desde": 26.575,
+     "hasta": 26.901
+    },
+    {
+     "p": "e",
+     "desde": 27.063,
+     "hasta": 27.179
+    },
+    {
+     "p": "intersección.",
+     "desde": 27.237,
+     "hasta": 28.271
+    }
+   ]
+  },
+  {
+   "texto": "Truco: la de máxima pendiente solo es perpendicular en planta; esta, en las dos.",
+   "desde": 28.932,
+   "hasta": 34.702,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 28.932,
+     "hasta": 29.582
+    },
+    {
+     "p": "la",
+     "desde": 30.0,
+     "hasta": 30.093
+    },
+    {
+     "p": "de",
+     "desde": 30.14,
+     "hasta": 30.198
+    },
+    {
+     "p": "máxima",
+     "desde": 30.256,
+     "hasta": 30.616
+    },
+    {
+     "p": "pendiente",
+     "desde": 30.651,
+     "hasta": 31.115
+    },
+    {
+     "p": "solo",
+     "desde": 31.185,
+     "hasta": 31.405
+    },
+    {
+     "p": "es",
+     "desde": 31.428,
+     "hasta": 31.475
+    },
+    {
+     "p": "perpendicular",
+     "desde": 31.545,
+     "hasta": 32.171
+    },
+    {
+     "p": "en",
+     "desde": 32.23,
+     "hasta": 32.276
+    },
+    {
+     "p": "planta;",
+     "desde": 32.311,
+     "hasta": 32.868
+    },
+    {
+     "p": "esta,",
+     "desde": 33.135,
+     "hasta": 33.692
+    },
+    {
+     "p": "en",
+     "desde": 33.925,
+     "hasta": 34.006
+    },
+    {
+     "p": "las",
+     "desde": 34.064,
+     "hasta": 34.226
+    },
+    {
+     "p": "dos.",
+     "desde": 34.284,
+     "hasta": 34.702
+    }
+   ]
+  },
+  {
+   "texto": "En danidemiguel punto com, el modo diédrico nombra las trazas solo.",
+   "desde": 35.364,
+   "hasta": 40.194,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 35.364,
+     "hasta": 35.538
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 35.596,
+     "hasta": 36.258
+    },
+    {
+     "p": "punto",
+     "desde": 36.351,
+     "hasta": 36.641
+    },
+    {
+     "p": "com,",
+     "desde": 36.699,
+     "hasta": 37.094
+    },
+    {
+     "p": "el",
+     "desde": 37.407,
+     "hasta": 37.558
+    },
+    {
+     "p": "modo",
+     "desde": 37.628,
+     "hasta": 37.86
+    },
+    {
+     "p": "diédrico",
+     "desde": 37.918,
+     "hasta": 38.533
+    },
+    {
+     "p": "nombra",
+     "desde": 38.65,
+     "hasta": 38.986
+    },
+    {
+     "p": "las",
+     "desde": 39.044,
+     "hasta": 39.195
+    },
+    {
+     "p": "trazas",
+     "desde": 39.265,
+     "hasta": 39.683
+    },
+    {
+     "p": "solo.",
+     "desde": 39.718,
+     "hasta": 40.194
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres?",
+   "desde": 40.774,
+   "hasta": 45.047,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 40.774,
+     "hasta": 41.18
+    },
+    {
+     "p": "y",
+     "desde": 41.227,
+     "hasta": 41.25
+    },
+    {
+     "p": "comenta:",
+     "desde": 41.308,
+     "hasta": 41.889
+    },
+    {
+     "p": "¿qué",
+     "desde": 42.156,
+     "hasta": 42.388
+    },
+    {
+     "p": "paso",
+     "desde": 42.446,
+     "hasta": 42.69
+    },
+    {
+     "p": "te",
+     "desde": 42.736,
+     "hasta": 42.806
+    },
+    {
+     "p": "cuesta",
+     "desde": 42.852,
+     "hasta": 43.119
+    },
+    {
+     "p": "más?",
+     "desde": 43.166,
+     "hasta": 43.549
+    },
+    {
+     "p": "¿Y",
+     "desde": 43.63,
+     "hasta": 43.862
+    },
+    {
+     "p": "qué",
+     "desde": 43.955,
+     "hasta": 44.06
+    },
+    {
+     "p": "tema",
+     "desde": 44.118,
+     "hasta": 44.327
+    },
+    {
+     "p": "quieres?",
+     "desde": 44.373,
+     "hasta": 45.047
+    }
+   ]
+  }
+ ]
+}
