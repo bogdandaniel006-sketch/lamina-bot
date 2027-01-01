@@ -1424,5 +1424,20 @@
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "metrics": null
+ },
+ {
+  "id": "20270101-1046-video",
+  "local_date": "2027-01-01",
+  "created_at": "2027-01-01T09:46:37+00:00",
+  "format": "video",
+  "tipo": "guia",
+  "guion": "cambio_plano_diedrico",
+  "title": "Cambio de plano en diédrico, en 3 pasos",
+  "caption": "¿Te lías con el cambio de plano en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone la línea de tierra sola. Nueva LT, perpendicular por P' y llevas la cota, que es lo que se conserva. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "texts": [],
+  "publish_id": "v_inbox_file~v2.7725773107495208982",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "metrics": null
  }
 ]
