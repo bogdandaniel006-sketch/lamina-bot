@@ -1,0 +1,561 @@
+{
+ "duracion": 43.329,
+ "frases": [
+  {
+   "texto": "¿Cambio de plano en diédrico? Tres pasos. Guárdalo.",
+   "desde": 0.0,
+   "hasta": 4.516,
+   "palabras": [
+    {
+     "p": "¿Cambio",
+     "desde": 0.0,
+     "hasta": 0.406
+    },
+    {
+     "p": "de",
+     "desde": 0.453,
+     "hasta": 0.522
+    },
+    {
+     "p": "plano",
+     "desde": 0.58,
+     "hasta": 0.836
+    },
+    {
+     "p": "en",
+     "desde": 0.882,
+     "hasta": 0.94
+    },
+    {
+     "p": "diédrico?",
+     "desde": 0.998,
+     "hasta": 1.707
+    },
+    {
+     "p": "Tres",
+     "desde": 2.368,
+     "hasta": 2.659
+    },
+    {
+     "p": "pasos.",
+     "desde": 2.717,
+     "hasta": 3.39
+    },
+    {
+     "p": "Guárdalo.",
+     "desde": 3.808,
+     "hasta": 4.516
+    }
+   ]
+  },
+  {
+   "texto": "Error típico: llevar el alejamiento. Cambias el vertical: se conserva la cota.",
+   "desde": 4.748,
+   "hasta": 11.111,
+   "palabras": [
+    {
+     "p": "Error",
+     "desde": 4.748,
+     "hasta": 5.108
+    },
+    {
+     "p": "típico:",
+     "desde": 5.19,
+     "hasta": 5.956
+    },
+    {
+     "p": "llevar",
+     "desde": 6.223,
+     "hasta": 6.594
+    },
+    {
+     "p": "el",
+     "desde": 6.664,
+     "hasta": 6.722
+    },
+    {
+     "p": "alejamiento.",
+     "desde": 6.792,
+     "hasta": 7.686
+    },
+    {
+     "p": "Cambias",
+     "desde": 8.104,
+     "hasta": 8.545
+    },
+    {
+     "p": "el",
+     "desde": 8.615,
+     "hasta": 8.684
+    },
+    {
+     "p": "vertical:",
+     "desde": 8.731,
+     "hasta": 9.532
+    },
+    {
+     "p": "se",
+     "desde": 9.764,
+     "hasta": 9.903
+    },
+    {
+     "p": "conserva",
+     "desde": 9.961,
+     "hasta": 10.437
+    },
+    {
+     "p": "la",
+     "desde": 10.472,
+     "hasta": 10.53
+    },
+    {
+     "p": "cota.",
+     "desde": 10.577,
+     "hasta": 11.111
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno: dibuja la nueva línea de tierra. La planta no se mueve.",
+   "desde": 11.273,
+   "hasta": 16.358,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 11.273,
+     "hasta": 11.622
+    },
+    {
+     "p": "uno:",
+     "desde": 11.68,
+     "hasta": 12.237
+    },
+    {
+     "p": "dibuja",
+     "desde": 12.434,
+     "hasta": 12.852
+    },
+    {
+     "p": "la",
+     "desde": 12.922,
+     "hasta": 13.003
+    },
+    {
+     "p": "nueva",
+     "desde": 13.05,
+     "hasta": 13.317
+    },
+    {
+     "p": "línea",
+     "desde": 13.363,
+     "hasta": 13.653
+    },
+    {
+     "p": "de",
+     "desde": 13.7,
+     "hasta": 13.769
+    },
+    {
+     "p": "tierra.",
+     "desde": 13.816,
+     "hasta": 14.362
+    },
+    {
+     "p": "La",
+     "desde": 14.779,
+     "hasta": 14.919
+    },
+    {
+     "p": "planta",
+     "desde": 14.965,
+     "hasta": 15.372
+    },
+    {
+     "p": "no",
+     "desde": 15.488,
+     "hasta": 15.604
+    },
+    {
+     "p": "se",
+     "desde": 15.673,
+     "hasta": 15.778
+    },
+    {
+     "p": "mueve.",
+     "desde": 15.824,
+     "hasta": 16.358
+    }
+   ]
+  },
+  {
+   "texto": "Paso dos: por P prima, perpendicular a la nueva línea de tierra.",
+   "desde": 16.521,
+   "hasta": 21.281,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 16.521,
+     "hasta": 16.834
+    },
+    {
+     "p": "dos:",
+     "desde": 16.893,
+     "hasta": 17.461
+    },
+    {
+     "p": "por",
+     "desde": 17.694,
+     "hasta": 17.879
+    },
+    {
+     "p": "P",
+     "desde": 17.995,
+     "hasta": 18.065
+    },
+    {
+     "p": "prima,",
+     "desde": 18.228,
+     "hasta": 18.692
+    },
+    {
+     "p": "perpendicular",
+     "desde": 18.808,
+     "hasta": 19.714
+    },
+    {
+     "p": "a",
+     "desde": 19.783,
+     "hasta": 19.807
+    },
+    {
+     "p": "la",
+     "desde": 19.853,
+     "hasta": 19.934
+    },
+    {
+     "p": "nueva",
+     "desde": 19.981,
+     "hasta": 20.259
+    },
+    {
+     "p": "línea",
+     "desde": 20.306,
+     "hasta": 20.596
+    },
+    {
+     "p": "de",
+     "desde": 20.654,
+     "hasta": 20.712
+    },
+    {
+     "p": "tierra.",
+     "desde": 20.77,
+     "hasta": 21.281
+    }
+   ]
+  },
+  {
+   "texto": "Paso tres: sobre ella, lleva la cota de P: sale el nuevo P dos primas.",
+   "desde": 21.478,
+   "hasta": 27.353,
+   "palabras": [
+    {
+     "p": "Paso",
+     "desde": 21.478,
+     "hasta": 21.757
+    },
+    {
+     "p": "tres:",
+     "desde": 21.815,
+     "hasta": 22.338
+    },
+    {
+     "p": "sobre",
+     "desde": 22.756,
+     "hasta": 23.057
+    },
+    {
+     "p": "ella,",
+     "desde": 23.092,
+     "hasta": 23.557
+    },
+    {
+     "p": "lleva",
+     "desde": 23.696,
+     "hasta": 23.986
+    },
+    {
+     "p": "la",
+     "desde": 24.021,
+     "hasta": 24.079
+    },
+    {
+     "p": "cota",
+     "desde": 24.126,
+     "hasta": 24.334
+    },
+    {
+     "p": "de",
+     "desde": 24.381,
+     "hasta": 24.451
+    },
+    {
+     "p": "P:",
+     "desde": 24.509,
+     "hasta": 24.996
+    },
+    {
+     "p": "sale",
+     "desde": 25.31,
+     "hasta": 25.646
+    },
+    {
+     "p": "el",
+     "desde": 25.681,
+     "hasta": 25.786
+    },
+    {
+     "p": "nuevo",
+     "desde": 25.902,
+     "hasta": 26.227
+    },
+    {
+     "p": "P",
+     "desde": 26.297,
+     "hasta": 26.355
+    },
+    {
+     "p": "dos",
+     "desde": 26.517,
+     "hasta": 26.691
+    },
+    {
+     "p": "primas.",
+     "desde": 26.761,
+     "hasta": 27.353
+    }
+   ]
+  },
+  {
+   "texto": "Truco: línea nueva paralela a erre prima, y la recta sale en verdadera magnitud.",
+   "desde": 27.516,
+   "hasta": 33.39,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 27.516,
+     "hasta": 28.189
+    },
+    {
+     "p": "línea",
+     "desde": 28.386,
+     "hasta": 28.723
+    },
+    {
+     "p": "nueva",
+     "desde": 28.781,
+     "hasta": 29.106
+    },
+    {
+     "p": "paralela",
+     "desde": 29.164,
+     "hasta": 29.756
+    },
+    {
+     "p": "a",
+     "desde": 29.872,
+     "hasta": 29.989
+    },
+    {
+     "p": "erre",
+     "desde": 30.047,
+     "hasta": 30.267
+    },
+    {
+     "p": "prima,",
+     "desde": 30.314,
+     "hasta": 30.801
+    },
+    {
+     "p": "y",
+     "desde": 30.999,
+     "hasta": 31.08
+    },
+    {
+     "p": "la",
+     "desde": 31.161,
+     "hasta": 31.231
+    },
+    {
+     "p": "recta",
+     "desde": 31.3,
+     "hasta": 31.637
+    },
+    {
+     "p": "sale",
+     "desde": 31.707,
+     "hasta": 31.962
+    },
+    {
+     "p": "en",
+     "desde": 31.985,
+     "hasta": 32.044
+    },
+    {
+     "p": "verdadera",
+     "desde": 32.113,
+     "hasta": 32.624
+    },
+    {
+     "p": "magnitud.",
+     "desde": 32.67,
+     "hasta": 33.39
+    }
+   ]
+  },
+  {
+   "texto": "Practícalo en danidemiguel punto com: el modo diédrico te pone la línea de tierra.",
+   "desde": 33.704,
+   "hasta": 38.975,
+   "palabras": [
+    {
+     "p": "Practícalo",
+     "desde": 33.704,
+     "hasta": 34.4
+    },
+    {
+     "p": "en",
+     "desde": 34.458,
+     "hasta": 34.528
+    },
+    {
+     "p": "danidemiguel",
+     "desde": 34.598,
+     "hasta": 35.329
+    },
+    {
+     "p": "punto",
+     "desde": 35.41,
+     "hasta": 35.759
+    },
+    {
+     "p": "com:",
+     "desde": 35.817,
+     "hasta": 36.223
+    },
+    {
+     "p": "el",
+     "desde": 36.456,
+     "hasta": 36.583
+    },
+    {
+     "p": "modo",
+     "desde": 36.653,
+     "hasta": 36.874
+    },
+    {
+     "p": "diédrico",
+     "desde": 36.932,
+     "hasta": 37.419
+    },
+    {
+     "p": "te",
+     "desde": 37.477,
+     "hasta": 37.57
+    },
+    {
+     "p": "pone",
+     "desde": 37.628,
+     "hasta": 37.872
+    },
+    {
+     "p": "la",
+     "desde": 37.918,
+     "hasta": 38.0
+    },
+    {
+     "p": "línea",
+     "desde": 38.058,
+     "hasta": 38.302
+    },
+    {
+     "p": "de",
+     "desde": 38.36,
+     "hasta": 38.429
+    },
+    {
+     "p": "tierra.",
+     "desde": 38.487,
+     "hasta": 38.975
+    }
+   ]
+  },
+  {
+   "texto": "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres?",
+   "desde": 39.288,
+   "hasta": 43.329,
+   "palabras": [
+    {
+     "p": "Guárdalo",
+     "desde": 39.288,
+     "hasta": 39.764
+    },
+    {
+     "p": "y",
+     "desde": 39.811,
+     "hasta": 39.846
+    },
+    {
+     "p": "comenta:",
+     "desde": 39.892,
+     "hasta": 40.507
+    },
+    {
+     "p": "¿qué",
+     "desde": 40.624,
+     "hasta": 40.844
+    },
+    {
+     "p": "paso",
+     "desde": 40.891,
+     "hasta": 41.111
+    },
+    {
+     "p": "te",
+     "desde": 41.169,
+     "hasta": 41.239
+    },
+    {
+     "p": "cuesta",
+     "desde": 41.285,
+     "hasta": 41.529
+    },
+    {
+     "p": "más?",
+     "desde": 41.576,
+     "hasta": 41.924
+    },
+    {
+     "p": "¿Y",
+     "desde": 41.994,
+     "hasta": 42.237
+    },
+    {
+     "p": "qué",
+     "desde": 42.319,
+     "hasta": 42.4
+    },
+    {
+     "p": "tema",
+     "desde": 42.446,
+     "hasta": 42.644
+    },
+    {
+     "p": "quieres?",
+     "desde": 42.69,
+     "hasta": 43.329
+    }
+   ]
+  }
+ ]
+}
