@@ -1,0 +1,19 @@
+{
+  "titulo": "Cambio de plano en diédrico, en 3 pasos",
+  "tipo": "guia",
+  "web": true,
+  "estilo_visual": "v3",
+  "descripcion_tiktok": "¿Te lías con el cambio de plano en diédrico? 📐 Practícalo en danidemiguel.com: el modo diédrico te pone la línea de tierra sola. Nueva LT, perpendicular por P' y llevas la cota, que es lo que se conserva. Guárdalo y comenta qué paso te cuesta más y qué tema quieres para el próximo vídeo 👇 #diedrico #dibujotecnico #PAU #selectividad #bachillerato",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Cambio de plano en diédrico? Tres pasos. Guárdalo.",
+    "Error típico: llevar el alejamiento. Cambias el vertical: se conserva la cota.",
+    "Paso uno: dibuja la nueva línea de tierra. La planta no se mueve.",
+    "Paso dos: por P prima, perpendicular a la nueva línea de tierra.",
+    "Paso tres: sobre ella, lleva la cota de P: sale el nuevo P dos primas.",
+    "Truco: línea nueva paralela a erre prima, y la recta sale en verdadera magnitud.",
+    "Practícalo en danidemiguel punto com: el modo diédrico te pone la línea de tierra.",
+    "Guárdalo y comenta: ¿qué paso te cuesta más? ¿Y qué tema quieres?"
+  ]
+}
